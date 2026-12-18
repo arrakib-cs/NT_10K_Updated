@@ -1,0 +1,24 @@
+{
+  "exit_code": 0,
+  "key": "e05057e085b20c9e328fa1004955a9f5f803de23725f90464cddc4dd0c7737b8",
+  "outputs": {
+    "03_SEC_Evidence/Review_instructions.md": "29542857005529bbbe17f41270c17381e8012650c42bb76aa7d1fa470df34d6f",
+    "03_SEC_Evidence/S1_amendments.csv": "c7c9b50238e29738c776859a9b76f1d70fed6a25d263da87514f2bb6783ce575",
+    "03_SEC_Evidence/S1_asof.csv": "42d732742b0cd88a6d46b3294b026cadcc2333655f1433e1ee090f37552f5344",
+    "03_SEC_Evidence/S1_history_coverage.csv": "b1975a596023372b849446d34cab99b17e5522ad30cdfac73fd686475becf92f",
+    "03_SEC_Evidence/S1_roa.csv": "b32bac393043f98a130a01d1f8d317da71067f1d2d61dc3da4c5013a074501d3",
+    "03_SEC_Evidence/S1_sample_flow.csv": "a0f6ff918e1e06bbd25c459977a544da471307e9c490d6142b41b0697a384da5",
+    "03_SEC_Evidence/review_strata.csv": "ef8e701c8c56329e56316ae7c3eba91a3cb33ce1bcfc76be08c79293e8f24630",
+    "16_Reproducibility/Evidence_guide.md": "fc3e4e14d310da7e7052b7a3ed5c1e82854a9f7e2b87eaefd6d9edf4347a42e4",
+    "16_Reproducibility/data_dictionary.csv": "2d8f38db1617653c909f297db9076c1a424b46103dd486e189ce80985ab250d1",
+    "16_Reproducibility/protocol.md": "bee4173a57d283c1a8242192e7d8fee8d8566a7e92e88887da42c4fd80310355",
+    "17_Independent_Audit/archive_rules.csv": "fc582b1b03152280f44f9dd864acc69a7462f6e548b2c288a1c930acf04e728e",
+    "17_Independent_Audit/precision_and_decisions.csv": "9a64dea95e49bf3c82431d43d43c317aff29e7667b5496da03e516d5a44b966c",
+    "18_Professor_Submission/START_HERE.md": "99d651f4e40a994f1e28c499ad450da2e3c5ebff4ab7e65c0b5b0a3a12dca71a",
+    "private/COORDINATOR.md": "98abc49e82caa030c94a9317120f7cd6f5670a560b4855ddf74235cdc4a57cce",
+    "private/local_manifest.csv": "b49f47dd5b7f48d095198208a808e1f9a78b36fc4c18fb6df6ef3637f3bf4419"
+  },
+  "seconds": 25.184687400003895,
+  "stage": "release",
+  "utc": "2026-12-18T19:45:36.886276+00:00"
+}

@@ -1,0 +1,17 @@
+field,unit,n,prior_year,reissued,differing_value,amended
+assets,USD,10276,9150,642,103,642
+capex,USD,4117,3743,268,13,268
+cash,USD,8550,7580,501,19,501
+cash_sti,USD,113,100,5,0,5
+current_assets,USD,9564,8544,601,72,601
+current_debt,USD,319,283,12,3,12
+current_liabilities,USD,9618,8592,592,108,592
+equity,USD,4499,4039,299,92,299
+liabilities,USD,8660,7718,562,143,562
+long_debt,USD,1355,1210,90,6,90
+net_income,USD,10299,9136,619,172,619
+operating_cash_flow,USD,9313,8282,589,82,589
+operating_income,USD,8462,7585,517,105,517
+rd,USD,2617,2363,127,9,127
+retained_earnings,USD,9534,8516,588,195,588
+sales,USD,6701,5983,411,47,411

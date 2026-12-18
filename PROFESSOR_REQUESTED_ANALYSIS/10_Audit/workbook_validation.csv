@@ -1,0 +1,96 @@
+workbook,worksheet,rows,cells
+Research_Tables.xlsx,01 Sample and coverage,10,60
+Research_Tables.xlsx,02 Timeliness,8,56
+Research_Tables.xlsx,03 Trust Score,5,35
+Research_Tables.xlsx,04 Component correlations,6,42
+Research_Tables.xlsx,05 Equal-weight configurations,8,48
+Research_Tables.xlsx,06 Old and new information,6,36
+Research_Tables.xlsx,07 Adding single components,4,24
+Research_Tables.xlsx,08 With and without Timeliness,8,48
+Research_Tables.xlsx,09 With and without Credibilit,8,48
+Research_Tables.xlsx,10 With and without Integrity,8,48
+Research_Tables.xlsx,11 Composite scores by learner,15,135
+Research_Tables.xlsx,12 Separate features by learne,15,135
+Research_Tables.xlsx,13 Twelve component additions,12,84
+Research_Tables.xlsx,14 Expanding-window validation,8,40
+Research_Tables.xlsx,15 Classification at 0.50,8,64
+Research_Tables.xlsx,16 Paired log loss comparisons,12,60
+Research_Tables.xlsx,17 Pooled probability models,12,84
+Research_Tables.xlsx,18 Within-firm sensitivity,8,48
+Variable_Definitions.xlsx,Variable definitions,190,1330
+Variable_Definitions.xlsx,Training bounds,112,1120
+Variable_Definitions.xlsx,Descriptive bounds,10,90
+With_Without_Timeliness.xlsx,Remove Timeliness,630,11340
+With_Without_Timeliness.xlsx,Paired levels,60,2700
+With_Without_Credibility.xlsx,Remove Credibility,630,11340
+With_Without_Credibility.xlsx,Paired levels,60,2700
+With_Without_Integrity.xlsx,Remove Integrity,630,11340
+With_Without_Integrity.xlsx,Paired levels,60,2700
+ALL_ML_RESULTS.xlsx,All primary fits,377,16965
+ALL_ML_RESULTS.xlsx,Recalibration and stacking,18,756
+ALL_ML_RESULTS.xlsx,Post CV,54,2160
+ALL_ML_RESULTS.xlsx,Post comparisons,189,1512
+ALL_ML_RESULTS.xlsx,Post intervals,378,2268
+ALL_ML_RESULTS.xlsx,Archive replay,505,10100
+Old_vs_New_ML_Results.xlsx,Old and new,120,5400
+Old_vs_New_ML_Results.xlsx,Target changes,45,2025
+Old_vs_New_ML_Results.xlsx,Differences,3150,56700
+Individual_Components_Results.xlsx,Individual,60,2700
+Individual_Components_Results.xlsx,Average contribution,90,720
+M0_M7_Composite_Ablations.xlsx,Composite M0-M7,120,5400
+M0_M7_Composite_Ablations.xlsx,Available cases,8,360
+M0_M7_Separate_Feature_Ablations.xlsx,Separate M0-M7,120,5400
+Incremental_Component_Comparisons.xlsx,Average contribution,90,720
+Incremental_Component_Comparisons.xlsx,Twelve additions,7560,136080
+Cross_Validation_Results.xlsx,Cross validation,1131,45240
+Cross_Validation_Results.xlsx,Tuning,87,435
+Cross_Validation_Results.xlsx,Post CV,54,2160
+Statistical_Comparison_Results.xlsx,Paired contrasts,11424,205632
+Statistical_Comparison_Results.xlsx,Confidence intervals,7917,47502
+Statistical_Comparison_Results.xlsx,Post comparisons,189,1512
+Statistical_Comparison_Results.xlsx,Post intervals,378,2268
+ALL_ECONOMETRIC_RESULTS.xlsx,Econometric results,123,2583
+Regression_Comparisons.xlsx,Repeat panel,24,504
+Regression_Comparisons.xlsx,Pooled versus within,26,546
+Robustness_Results.xlsx,Robustness,42,882
+Robustness_Results.xlsx,History windows,9,405
+Robustness_Results.xlsx,Target changes,45,2025
+NT10K_ALL_FINAL_RESULTS.xlsx,Executive summary,6,36
+NT10K_ALL_FINAL_RESULTS.xlsx,Sample statistics,10,110
+NT10K_ALL_FINAL_RESULTS.xlsx,Old Timeliness,12,288
+NT10K_ALL_FINAL_RESULTS.xlsx,New Timeliness,27,648
+NT10K_ALL_FINAL_RESULTS.xlsx,Old Trust Score,9,216
+NT10K_ALL_FINAL_RESULTS.xlsx,New Trust Score,27,648
+NT10K_ALL_FINAL_RESULTS.xlsx,Component correlations,27,756
+NT10K_ALL_FINAL_RESULTS.xlsx,Configuration formulas,8,48
+NT10K_ALL_FINAL_RESULTS.xlsx,Composite M0-M7,120,5400
+NT10K_ALL_FINAL_RESULTS.xlsx,Separate M0-M7,120,5400
+NT10K_ALL_FINAL_RESULTS.xlsx,Old and new,120,5400
+NT10K_ALL_FINAL_RESULTS.xlsx,Remove Timeliness,630,11340
+NT10K_ALL_FINAL_RESULTS.xlsx,Remove Credibility,630,11340
+NT10K_ALL_FINAL_RESULTS.xlsx,Remove Integrity,630,11340
+NT10K_ALL_FINAL_RESULTS.xlsx,Twelve additions,7560,136080
+NT10K_ALL_FINAL_RESULTS.xlsx,Average contribution,90,720
+NT10K_ALL_FINAL_RESULTS.xlsx,Logistic regression,23,1035
+NT10K_ALL_FINAL_RESULTS.xlsx,LASSO,23,1035
+NT10K_ALL_FINAL_RESULTS.xlsx,Random forest,23,1035
+NT10K_ALL_FINAL_RESULTS.xlsx,XGBoost,23,1035
+NT10K_ALL_FINAL_RESULTS.xlsx,Additional models,285,12825
+NT10K_ALL_FINAL_RESULTS.xlsx,Cross validation,1131,45240
+NT10K_ALL_FINAL_RESULTS.xlsx,Tuning,87,435
+NT10K_ALL_FINAL_RESULTS.xlsx,Classification,377,6032
+NT10K_ALL_FINAL_RESULTS.xlsx,Confidence intervals,7917,47502
+NT10K_ALL_FINAL_RESULTS.xlsx,Paired contrasts,11424,205632
+NT10K_ALL_FINAL_RESULTS.xlsx,Econometric results,123,2583
+NT10K_ALL_FINAL_RESULTS.xlsx,Robustness,42,882
+NT10K_ALL_FINAL_RESULTS.xlsx,History windows,9,405
+NT10K_ALL_FINAL_RESULTS.xlsx,Available cases,8,360
+NT10K_ALL_FINAL_RESULTS.xlsx,Target changes,45,2025
+NT10K_ALL_FINAL_RESULTS.xlsx,Recalibration and stacking,18,756
+NT10K_ALL_FINAL_RESULTS.xlsx,Post CV,54,2160
+NT10K_ALL_FINAL_RESULTS.xlsx,Post comparisons,189,1512
+NT10K_ALL_FINAL_RESULTS.xlsx,Post intervals,378,2268
+NT10K_ALL_FINAL_RESULTS.xlsx,Archive replay,505,10100
+NT10K_ALL_FINAL_RESULTS.xlsx,Data coverage,9,90
+NT10K_ALL_FINAL_RESULTS.xlsx,Validation limitations,12,36
+NT10K_ALL_FINAL_RESULTS.xlsx,Variable definitions,190,1330

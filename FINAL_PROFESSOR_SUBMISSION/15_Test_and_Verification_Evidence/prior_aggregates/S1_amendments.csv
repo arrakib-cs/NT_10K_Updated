@@ -1,0 +1,9 @@
+role,aligned,sequence,cover_change,text_change,n
+annual_amendment,True,same_or_later,unknown,unknown,80
+annual_amendment,False,same_or_later,unknown,unknown,16
+annual_amendment,True,same_or_later,False,unknown,11
+annual_amendment,True,unknown,unknown,unknown,4
+notice_amendment,True,same_or_later,unknown,True,2
+annual_amendment,False,earlier,unknown,unknown,1
+annual_amendment,True,earlier,unknown,unknown,1
+notice_amendment,True,same_or_later,unknown,unknown,1

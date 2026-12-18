@@ -1,0 +1,9 @@
+role,state,n,statements,dated
+notice,absent,204,63,1
+notice,observed,38,17,3
+notice,unknown_conflict,9,19,4
+notice,unknown_scope,125,25,0
+notice,unusable,9,0,0
+notice_amendment,absent,1,1,0
+notice_amendment,unknown_scope,1,1,0
+notice_amendment,unusable,1,0,0

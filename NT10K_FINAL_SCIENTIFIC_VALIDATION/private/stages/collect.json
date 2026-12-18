@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "key": "ed44e7182966531e8ab6efc4db9093a3256db83f4731ea4cc1cef1809d88f0c2",
+  "outputs": {
+    "03_SEC_Evidence/additional.csv": "b175418819af4484be4a3c34581a3698dfa265d9fa146260b12cb443ba49630d",
+    "03_SEC_Evidence/collection.csv": "cb18be59c016fb2c4aece7df1a054415f1890d5097211f77a2bc903060babf73",
+    "03_SEC_Evidence/evidence.csv": "8320472a88a57df241fdfc3d8bc2fe9d5c37691f1fcb22986a47dfd99c0b8482",
+    "private/new_headers.csv": "e0f3abd4a58b21f561d30c4a19ce93c639f1e862b311bd52dcd2fadb6202d40c",
+    "private/supplement_plan.csv": "ad51ff87090f885f4e6114a370fbb5cddf725bc5c0e54cd3e1142611c260180e"
+  },
+  "seconds": 5.37122420000378,
+  "stage": "collect",
+  "utc": "2026-12-18T19:41:15.420844+00:00"
+}

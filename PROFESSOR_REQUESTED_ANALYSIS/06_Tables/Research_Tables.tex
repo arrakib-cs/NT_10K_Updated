@@ -1,0 +1,288 @@
+% Include booktabs and graphicx
+\begin{table}[htbp]\centering\small
+\caption{Sample and coverage}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Group & n & Firms & Old Y & New Y & T known \\\midrule
+Source & 7460 & 2522 & 3626 & 2401 & 4389 \\
+Archive & 7393 & 2522 & 3585 & 2371 & 4338 \\
+SEC leads & 5001 & 1987 & 2457 & 1633 & 3102 \\
+Aligned period and date & 4979 & 1975 & 2443 & 1619 & 3095 \\
+Metadata pair & 4858 & 1948 & 2368 & 1561 & 3018 \\
+Document pair & 36 & 36 & 21 & 11 & 25 \\
+Screen & 5861 & 2096 & 2558 & 1470 & 3751 \\
+Matched & 2283 & 938 & 1070 & 644 & 2283 \\
+Train & 2049 & 887 & 965 & 573 & 2049 \\
+Test & 222 & 133 & 97 & 66 & 222 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Counts overlap. Old Y uses nominal dates and New Y uses rolled dates. Neither is a legal finding.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Timeliness}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrr}\toprule
+Version & n & mean & sd & p25 & median & p75 \\\midrule
+Stored & 2283 & 0.5944 & 0.3679 & 0.3333 & 0.6667 & 1.0000 \\
+As-of old & 2283 & 0.2638 & 0.2888 & 0.0000 & 0.0000 & 0.6667 \\
+V2 & 2283 & 0.5641 & 0.3655 & 0.3333 & 0.5000 & 1.0000 \\
+1 year & 1014 & 0.7465 & 0.4352 & 0.0000 & 1.0000 & 1.0000 \\
+3 years & 1916 & 0.7650 & 0.3704 & 0.5000 & 1.0000 & 1.0000 \\
+5 years & 2081 & 0.7680 & 0.3425 & 0.5000 & 1.0000 & 1.0000 \\
+All prior & 2283 & 0.7753 & 0.3170 & 0.6000 & 1.0000 & 1.0000 \\
+Decay & 2283 & 0.7718 & 0.3282 & 0.5798 & 1.0000 & 1.0000 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Within the 2,283 matched notices. Short windows exclude missing histories. Stored T is for diagnostics only.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Trust Score}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrr}\toprule
+Version & n & mean & sd & p25 & median & p75 \\\midrule
+Stored T & 2283 & 0.4023 & 0.1881 & 0.2642 & 0.4094 & 0.5358 \\
+As-of old & 2283 & 0.3465 & 0.2200 & 0.1545 & 0.3030 & 0.5152 \\
+V2 T & 2283 & 0.3448 & 0.1607 & 0.2333 & 0.3500 & 0.4550 \\
+New & 2283 & 0.4187 & 0.1491 & 0.3450 & 0.4250 & 0.5000 \\
+Change & 2283 & 0.0722 & 0.2087 & -0.0902 & 0.1156 & 0.2466 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Within the 2,283 matched notices. Short windows exclude missing histories. Stored T is for diagnostics only.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Component correlations}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrr}\toprule
+Field & C & Old T & New T & I & Old M1 & M1 \\\midrule
+C & 1.0000 & 0.0084 & 0.0122 & 0.2537 & 0.4477 & 0.5458 \\
+Old T & 0.0084 & 1.0000 & 0.0734 & -0.0121 & 0.8340 & 0.0532 \\
+New T & 0.0122 & 0.0734 & 1.0000 & -0.0216 & 0.0582 & 0.7406 \\
+I & 0.2537 & -0.0121 & -0.0216 & 1.0000 & 0.4228 & 0.5111 \\
+Old M1 & 0.4477 & 0.8340 & 0.0582 & 0.4228 & 1.0000 & 0.4129 \\
+M1 & 0.5458 & 0.0532 & 0.7406 & 0.5111 & 0.4129 & 1.0000 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Pearson correlations on 2,283 matched records. Scores use retrospective references.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Equal-weight configurations}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Model & Formula & In & Out & Usable & Missing \\\midrule
+M0 & Baseline & None & CTI & 5861 & 0 \\
+M1 & MM((C+T+I)/3) & CTI & None & 2283 & 3578 \\
+M2 & MM((C+I)/2) & CI & T & 3635 & 2226 \\
+M3 & MM((T+I)/2) & TI & C & 3736 & 2125 \\
+M4 & MM((C+T)/2) & CT & I & 2283 & 3578 \\
+M5 & MM(C) & C & TI & 3635 & 2226 \\
+M6 & MM(T) & T & CI & 3751 & 2110 \\
+M7 & MM(I) & I & CT & 5840 & 21 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize MM denotes outer MinMax scaling. Letters denote individually normalized inputs. M0 has no numeric score.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Old and new information}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Model & AUC & PR area & Loss & Brier & CV loss \\\midrule
+Baseline & 0.5528 & 0.3427 & 0.6069 & 0.2082 & 0.5646 \\
+Old T & 0.5449 & 0.3330 & 0.6077 & 0.2085 & 0.5647 \\
+New T & 0.5877 & 0.3606 & 0.6031 & 0.2067 & 0.5613 \\
+Old M1 & 0.5451 & 0.3327 & 0.6080 & 0.2086 & 0.5646 \\
+New M1 & 0.5881 & 0.3779 & 0.6014 & 0.2059 & 0.5632 \\
+Separate & 0.5885 & 0.3577 & 0.6031 & 0.2067 & 0.5619 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Structured ridge. The old measure uses as-of counts. Every row uses 2,049 training and 222 evaluation observations.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Adding single components}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Model & AUC & PR area & Loss & Brier & CV loss \\\midrule
+Baseline & 0.5528 & 0.3427 & 0.6069 & 0.2082 & 0.5646 \\
+C only & 0.5538 & 0.3437 & 0.6067 & 0.2081 & 0.5650 \\
+T only & 0.5877 & 0.3606 & 0.6031 & 0.2067 & 0.5613 \\
+I only & 0.5556 & 0.3440 & 0.6070 & 0.2083 & 0.5647 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Ridge on an identical control set. PR area is trapezoidal. Average precision is separate in the workbook.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{With and without Timeliness}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Metric & M2 & M1 & Change & Low & High \\\midrule
+AUC & 0.5540 & 0.5881 & 0.0341 & -0.0462 & 0.1147 \\
+PR area & 0.3430 & 0.3779 & 0.0349 & -0.0306 & 0.1079 \\
+AP & 0.3525 & 0.3887 & 0.0362 & -0.0310 & 0.1037 \\
+brier & 0.2083 & 0.2059 & -0.0024 & -0.0065 & 0.0014 \\
+Log loss & 0.6071 & 0.6014 & -0.0056 & -0.0157 & 0.0035 \\
+Hits / 100 & 3.9640 & 3.6036 & -0.3604 & -2.3811 & 1.8484 \\
+intercept & 0.6556 & 0.7314 & 0.0758 & -1.7340 & 2.0795 \\
+slope & 1.5175 & 1.6020 & 0.0845 & -1.7487 & 2.0474 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Full M1 less the reduced composite. Lower loss is favorable. Limits are paired issuer percentiles at 95\%.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{With and without Credibility}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Metric & M3 & M1 & Change & Low & High \\\midrule
+AUC & 0.5648 & 0.5881 & 0.0233 & -0.0125 & 0.0631 \\
+PR area & 0.3678 & 0.3779 & 0.0101 & -0.0253 & 0.0438 \\
+AP & 0.3787 & 0.3887 & 0.0100 & -0.0254 & 0.0435 \\
+brier & 0.2065 & 0.2059 & -0.0006 & -0.0025 & 0.0014 \\
+Log loss & 0.6030 & 0.6014 & -0.0015 & -0.0066 & 0.0035 \\
+Hits / 100 & 5.0450 & 3.6036 & -1.4414 & -2.7275 & 0.5584 \\
+intercept & 0.4134 & 0.7314 & 0.3180 & -0.2935 & 0.9595 \\
+slope & 1.2788 & 1.6020 & 0.3231 & -0.2836 & 0.9542 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Full M1 less the reduced composite. Lower loss is favorable. Limits are paired issuer percentiles at 95\%.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{With and without Integrity}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Metric & M4 & M1 & Change & Low & High \\\midrule
+AUC & 0.6020 & 0.5881 & -0.0139 & -0.0521 & 0.0240 \\
+PR area & 0.3717 & 0.3779 & 0.0061 & -0.0278 & 0.0461 \\
+AP & 0.3828 & 0.3887 & 0.0059 & -0.0291 & 0.0443 \\
+brier & 0.2057 & 0.2059 & 0.0002 & -0.0020 & 0.0021 \\
+Log loss & 0.6008 & 0.6014 & 0.0006 & -0.0048 & 0.0055 \\
+Hits / 100 & 4.5045 & 3.6036 & -0.9009 & -2.0492 & 1.4530 \\
+intercept & 0.6557 & 0.7314 & 0.0758 & -0.5733 & 0.6545 \\
+slope & 1.5167 & 1.6020 & 0.0852 & -0.5676 & 0.6725 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Full M1 less the reduced composite. Lower loss is favorable. Limits are paired issuer percentiles at 95\%.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Composite scores by learner}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrrr}\toprule
+Learner & M0 & M1 & M2 & M3 & M4 & M5 & M6 & M7 \\\midrule
+Cat & 0.6114 & 0.5993 & 0.6110 & 0.6033 & 0.5999 & 0.6110 & 0.6036 & 0.6104 \\
+Chars & 0.5983 & 0.5988 & 0.5987 & 0.5984 & 0.5986 & 0.5985 & 0.5981 & 0.5986 \\
+EN & 0.6064 & 0.6016 & 0.6065 & 0.6028 & 0.6009 & 0.6064 & 0.6029 & 0.6066 \\
+ET & 0.6081 & 0.6056 & 0.6074 & 0.6045 & 0.6042 & 0.6078 & 0.6039 & 0.6079 \\
+GAM & 0.6076 & 0.6015 & 0.6074 & 0.6028 & 0.6027 & 0.6071 & 0.6055 & 0.6080 \\
+Hist & 0.6326 & 0.6043 & 0.6384 & 0.6312 & 0.6225 & 0.6344 & 0.6278 & 0.6379 \\
+Lasso & 0.6058 & 0.6013 & 0.6058 & 0.6023 & 0.6007 & 0.6058 & 0.6025 & 0.6058 \\
+LGBM & 0.6198 & 0.6026 & 0.6238 & 0.6117 & 0.6067 & 0.6211 & 0.6144 & 0.6203 \\
+Logit & 0.6071 & 0.6014 & 0.6073 & 0.6032 & 0.6007 & 0.6070 & 0.6032 & 0.6072 \\
+RF & 0.6091 & 0.5999 & 0.6103 & 0.6027 & 0.6020 & 0.6096 & 0.6039 & 0.6115 \\
+Ridge & 0.6069 & 0.6014 & 0.6071 & 0.6030 & 0.6008 & 0.6067 & 0.6031 & 0.6070 \\
+SVM & 0.6095 & 0.6083 & 0.6095 & 0.6080 & 0.6079 & 0.6096 & 0.6077 & 0.6095 \\
+Strong & 0.5991 & 0.5997 & 0.5997 & 0.5992 & 0.5993 & 0.5995 & 0.5988 & 0.5995 \\
+Words & 0.5989 & 0.5994 & 0.5994 & 0.5990 & 0.5992 & 0.5992 & 0.5986 & 0.5992 \\
+XGB & 0.6133 & 0.6008 & 0.6183 & 0.6084 & 0.6074 & 0.6168 & 0.6140 & 0.6163 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Matched log loss. All 222 evaluation notices enter every cell. Chars and Words add text to control and history fields.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Separate features by learner}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrrr}\toprule
+Learner & M0 & M1 & M2 & M3 & M4 & M5 & M6 & M7 \\\midrule
+Cat & 0.6114 & 0.6045 & 0.6119 & 0.6058 & 0.6062 & 0.6110 & 0.6036 & 0.6104 \\
+Chars & 0.5983 & 0.5983 & 0.5987 & 0.5984 & 0.5982 & 0.5985 & 0.5981 & 0.5986 \\
+EN & 0.6064 & 0.6030 & 0.6065 & 0.6030 & 0.6029 & 0.6064 & 0.6029 & 0.6066 \\
+ET & 0.6081 & 0.6026 & 0.6069 & 0.6027 & 0.6025 & 0.6078 & 0.6039 & 0.6079 \\
+GAM & 0.6076 & 0.6056 & 0.6075 & 0.6059 & 0.6052 & 0.6071 & 0.6055 & 0.6080 \\
+Hist & 0.6326 & 0.6251 & 0.6367 & 0.6233 & 0.6268 & 0.6344 & 0.6278 & 0.6379 \\
+Lasso & 0.6058 & 0.6025 & 0.6058 & 0.6025 & 0.6025 & 0.6058 & 0.6025 & 0.6058 \\
+LGBM & 0.6198 & 0.6132 & 0.6224 & 0.6155 & 0.6154 & 0.6211 & 0.6144 & 0.6203 \\
+Logit & 0.6071 & 0.6032 & 0.6071 & 0.6034 & 0.6032 & 0.6070 & 0.6032 & 0.6072 \\
+RF & 0.6091 & 0.6040 & 0.6089 & 0.6024 & 0.6034 & 0.6096 & 0.6039 & 0.6115 \\
+Ridge & 0.6069 & 0.6031 & 0.6068 & 0.6032 & 0.6030 & 0.6067 & 0.6031 & 0.6070 \\
+SVM & 0.6095 & 0.6077 & 0.6096 & 0.6078 & 0.6076 & 0.6096 & 0.6077 & 0.6095 \\
+Strong & 0.5991 & 0.5993 & 0.5997 & 0.5990 & 0.5991 & 0.5995 & 0.5988 & 0.5995 \\
+Words & 0.5989 & 0.5991 & 0.5993 & 0.5990 & 0.5989 & 0.5992 & 0.5986 & 0.5992 \\
+XGB & 0.6133 & 0.6106 & 0.6185 & 0.6105 & 0.6126 & 0.6168 & 0.6140 & 0.6163 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Matched log loss. All 222 evaluation notices enter every cell. Chars and Words add text to control and history fields.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Twelve component additions}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrr}\toprule
+Add & From & To & Loss $\Delta$ & Low & High & Holm p \\\midrule
+C & M0 & M5 & -0.0001 & -0.0003 & 1.1e-05 & 1.0000 \\
+C & M3 & M1 & -0.0015 & -0.0066 & 0.0035 & 1.0000 \\
+C & M6 & M4 & -0.0023 & -0.0082 & 0.0036 & 1.0000 \\
+C & M7 & M2 & 2.8e-05 & -0.0007 & 0.0007 & 1.0000 \\
+I & M0 & M7 & 0.0002 & -0.0007 & 0.0011 & 1.0000 \\
+I & M4 & M1 & 0.0006 & -0.0048 & 0.0055 & 1.0000 \\
+I & M5 & M2 & 0.0003 & -0.0002 & 0.0008 & 1.0000 \\
+I & M6 & M3 & -0.0001 & -0.0064 & 0.0060 & 1.0000 \\
+T & M0 & M6 & -0.0038 & -0.0158 & 0.0079 & 1.0000 \\
+T & M2 & M1 & -0.0056 & -0.0157 & 0.0035 & 1.0000 \\
+T & M5 & M4 & -0.0059 & -0.0166 & 0.0048 & 1.0000 \\
+T & M7 & M3 & -0.0041 & -0.0165 & 0.0077 & 1.0000 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Structured ridge. Larger configuration less smaller. Pointwise 95\% limits. Holm covers the full learner and family.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Expanding-window validation}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrr}\toprule
+Model & 2010--12 & 2013--15 & 2016--19 & Mean \\\midrule
+M0 & 0.5268 & 0.5788 & 0.5881 & 0.5646 \\
+M1 & 0.5293 & 0.5753 & 0.5851 & 0.5632 \\
+M2 & 0.5269 & 0.5790 & 0.5882 & 0.5647 \\
+M3 & 0.5319 & 0.5724 & 0.5831 & 0.5625 \\
+M4 & 0.5274 & 0.5738 & 0.5858 & 0.5623 \\
+M5 & 0.5261 & 0.5805 & 0.5884 & 0.5650 \\
+M6 & 0.5302 & 0.5701 & 0.5836 & 0.5613 \\
+M7 & 0.5266 & 0.5788 & 0.5886 & 0.5647 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Validation log loss for composite ridge. Each block receives the same weight. Training outcomes precede the seven-day embargo.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Classification at 0.50}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrr}\toprule
+Model & TN & FP & FN & TP & Acc. & Recall & Spec. \\\midrule
+M0 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M1 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M2 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M3 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M4 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M5 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M6 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+M7 & 156 & 0 & 66 & 0 & 0.7027 & 0.0000 & 1.0000 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Composite ridge. Zero predicted positives make positive precision undefined. The archived software convention records zero.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Paired log loss comparisons}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrr}\toprule
+Comparison & Loss $\Delta$ & Low & High & Holm p \\\midrule
+Full A & -0.0055 & -0.0153 & 0.0036 & 1.0000 \\
+Full B & -0.0038 & -0.0156 & 0.0079 & 1.0000 \\
+update T & -0.0046 & -0.0170 & 0.0068 & 1.0000 \\
+update M1 & -0.0066 & -0.0167 & 0.0031 & 1.0000 \\
+old T & 0.0009 & -0.0005 & 0.0023 & 1.0000 \\
+old M1 & 0.0011 & -0.0002 & 0.0025 & 1.0000 \\
+update V2 & -5.2e-05 & -0.0058 & 0.0057 & 1.0000 \\
+update V2 T & -0.0002 & -0.0095 & 0.0089 & 1.0000 \\
+separate vs composite & 0.0016 & -0.0058 & 0.0095 & 1.0000 \\
+label M0 & -0.0751 & -0.1368 & -0.0136 & 1.0000 \\
+label old M1 & -0.0726 & -0.1354 & -0.0088 & 1.0000 \\
+label M1 & -0.0719 & -0.1339 & -0.0102 & 1.0000 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Update uses new less old. Label changes affect training and evaluation targets and prevalence. The two outcomes have different meanings.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Pooled probability models}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrr}\toprule
+Term & N & Slope & SE & Low & High & Holm p \\\midrule
+M1 & 2283 & -0.2210 & 0.0726 & -0.3634 & -0.0786 & 0.1862 \\
+M2 & 2283 & 0.0115 & 0.0672 & -0.1204 & 0.1434 & 1.0000 \\
+M3 & 2283 & -0.2255 & 0.0595 & -0.3424 & -0.1087 & 0.0141 \\
+M4 & 2283 & -0.2129 & 0.0578 & -0.3263 & -0.0994 & 0.0206 \\
+M5 & 2283 & 0.0037 & 0.0561 & -0.1064 & 0.1137 & 1.0000 \\
+M6 & 2283 & -0.1453 & 0.0328 & -0.2096 & -0.0810 & 0.0010 \\
+M7 & 2283 & 0.0129 & 0.0595 & -0.1038 & 0.1296 & 1.0000 \\
+Old T & 2283 & -0.0045 & 0.0364 & -0.0760 & 0.0670 & 1.0000 \\
+New T & 2283 & -0.1453 & 0.0328 & -0.2096 & -0.0810 & 0.0010 \\
+Old M1 & 2283 & 0.0002 & 0.0481 & -0.0942 & 0.0946 & 1.0000 \\
+T\_V2 & 2283 & -0.1337 & 0.0285 & -0.1897 & -0.0777 & 0.0003 \\
+V2 CTI & 2283 & -0.2323 & 0.0670 & -0.3639 & -0.1008 & 0.0446 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Industry and year indicators with firm-clustered standard errors. M0 is the control-only model, reported in the workbook.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Within-firm sensitivity}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrr}\toprule
+Model & Term & N & Slope & Low & High \\\midrule
+LPM & M1 & 1873 & -0.2862 & -0.4468 & -0.1256 \\
+within & M1 & 1873 & 0.8203 & 0.5183 & 1.1224 \\
+LPM & M2 & 1873 & -0.0066 & -0.1564 & 0.1432 \\
+within & M2 & 1873 & 0.0300 & -0.2109 & 0.2709 \\
+LPM & Old M1 & 1873 & -0.0451 & -0.1598 & 0.0696 \\
+within & Old M1 & 1873 & 0.0064 & -0.1732 & 0.1860 \\
+LPM & Frozen T & 1873 & -0.1195 & -0.2617 & 0.0228 \\
+within & Frozen T & 1873 & 0.0461 & -0.3245 & 0.4167 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Same 528 repeat issuers. Within models remove issuer means and include year effects. Frozen T uses the first observed eligible history.
+\end{table}

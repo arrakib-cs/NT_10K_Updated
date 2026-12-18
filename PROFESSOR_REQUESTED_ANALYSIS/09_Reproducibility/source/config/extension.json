@@ -1,0 +1,40 @@
+{
+  "version":"NT10K-P2-proposal",
+  "proposal_date":"2026-12-17",
+  "state":"SEALED_PENDING_EVIDENCE_AND_INDEPENDENT_TIMESTAMP",
+  "future_design":{
+    "supersedes":"P1 layer definitions only for a future, independently locked evaluation",
+    "population":"Domestic original annual NT 10-K notices, identified at first public dissemination and unresolved then. Verify issuer continuity and scope. Preserve competing exits and incomplete coverage.",
+    "target":"Missed applicable verified filing deadline, including an extension only where eligibility and calendar are certified. Deadline must still be ahead at origin.",
+    "clock":"Public NT dissemination in America/New_York. Non-notice inputs must be strictly earlier and prior outcomes mature. No later revisions.",
+    "cohort":"P1 proposed 2027-2029 accrual with 365 days of follow-up. Defer to a new untouched window if development and independent timestamp are incomplete before accrual.",
+    "primary":"B4 minus B3 paired mean log loss. Lower is better. Test zero difference against a two-sided alternative. Report coverage and calendar sensitivity.",
+    "model":"Ridge logistic with training medians, missingness indicators and standardization. Select C from [0.01, 0.1, 1] by equal-weight mean expanding-window log loss. Use the first minimum. No recalibration in primary comparison.",
+    "uncertainty":"4999 paired issuer resamples. Pointwise 95% interval for the primary comparison and Holm for secondary adjacent-layer tests. Preserve predictions before outcomes.",
+    "layers":{
+      "B0":"Unconditional proportion of verified and mature prior misses.",
+      "B1":"Add earlier reporting history, exposure time and mature delays, verified outcomes and missing history flags.",
+      "B2":"Add as-published log assets, profit, leverage, liquidity, auditor, industry and applicable regime.",
+      "B3":"Add observable notice representation, reason indicators, timing and conditions.",
+      "B4":"Add only the independently validated equal-weight TS_PRIMARY = MinMax((C + T + I)/3) with prior-only T and training-only normalization. Keep T in B1 and evaluate C and I separately as overlap diagnostics. Require complete components.",
+      "B5":"Add frozen textual representations with documented corpus and training cutoff.",
+      "B6":"Combine eligible base learners using strictly out-of-time development predictions under a locked rule."
+    },
+    "common_requirements":["verified issuer and notice", "public dissemination clock", "independent deadline and follow-up", "out-of-time development labels", "identical paired eligibility and origins", "frozen feature and measurement contract", "independent timestamp and saved forecast hashes"]
+  },
+  "exploratory":{
+    "schedule":[2007,2010,2013,2016,2020,2025],
+    "embargo_days":7,
+    "rolling_years":7,
+    "near_jaccard":0.8,
+    "min_df":4,
+    "word_terms":3000,
+    "char_terms":3500,
+    "svd_components":16,
+    "ridge_C":[0.1,1.0],
+    "tree_depth":[4,8],
+    "leaves":[5,11],
+    "stack":["Ridge_clean","Ridge_words","Ridge_chars","ExtraTrees","Histogram"],
+    "bootstrap_draws":1000
+  }
+}

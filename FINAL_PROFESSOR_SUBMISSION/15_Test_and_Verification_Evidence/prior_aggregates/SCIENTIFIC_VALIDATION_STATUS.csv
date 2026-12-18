@@ -1,0 +1,12 @@
+domain,disposition,requirement_or_evidence,reference
+Software and matching,Computationally resolved,"Full test cases, source locks and grouped metrics",tests
+Historical arithmetic,Computationally resolved,Least squares check and numeric formula comparisons,reversal_recomputed
+Content and discrimination,Partially resolved,High overlap. Revise only after the reader pilot,overlap
+Reader agreement,Requires independent human judgment,Two independent raters and third adjudicator,reader_status
+Verified commitments,Requires independent human judgment,"Adjudicate dates, revisions, annual pair, eligibility and coverage",commitment_flow
+Timeliness,Requires authorized data,Prior obligation register with signed legal evidence and mature outcomes,history_coverage
+Financial and market tests,Requires authorized data,"Dated original statements or licensed vintages, dissemination, security mappings, calendar, returns and factors",prior S1 gates
+Duration and competing exits,Requires authorized data,"Continuous observation, actual event or censor date and exit reasons",prior S1 gates
+Construct and weights,Requires a research decision,"Lock constructs, denominator overlap rules and validation design",item_sensitivity
+Incremental test,Requires future observations,Independent registration and later sealed predictions,paired
+Validated measures,Requires independent human judgment,Zero scientifically verified score distributions,diagnostics

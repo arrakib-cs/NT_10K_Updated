@@ -1,0 +1,12 @@
+historical_status,inferred_days,SEC_lead,SEC_disagree,sec_pair,status_candidate,n
+collapsed_firm_year,90.0,False,False,False,,3
+retained,60.0,False,False,False,,31
+retained,60.0,True,False,False,,51
+retained,60.0,True,False,True,unknown,1
+retained,75.0,False,False,False,,196
+retained,75.0,True,False,False,,402
+retained,75.0,True,False,True,accelerated,3
+retained,75.0,True,False,True,large,1
+retained,90.0,False,False,False,,94
+retained,90.0,True,False,False,,111
+retained,90.0,True,False,True,regular,1

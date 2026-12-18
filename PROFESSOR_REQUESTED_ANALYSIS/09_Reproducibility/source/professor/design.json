@@ -1,0 +1,33 @@
+{
+  "formula": "MinMax(equal mean of training-normalized component(s))",
+  "C_I": "Frozen P1",
+  "T_old": "Count penalty. Archive values quarantined. Forecast comparator reconstructs prior count using strictly earlier annual NT periods only.",
+  "T_new": "All unique prior mature conditional opportunities. One, three, five and decay alternatives secondary. No promise incorporation.",
+  "seed": 104729,
+  "half_life": 1095,
+  "embargo_days": 7,
+  "folds": [
+    [
+      2010,
+      2013
+    ],
+    [
+      2013,
+      2016
+    ],
+    [
+      2016,
+      2020
+    ],
+    [
+      2020,
+      2025
+    ]
+  ],
+  "target": "P1 late on main. Nominal sensitivity isolated.",
+  "primary": "Ridge loss, structured score-free controls, M1 vs M0. Also report all 12 edges for each family. Same baseline-selected setting per algorithm at every edge. No holdout tuning.",
+  "grid": "src.ml.primary.estimator indices 0,1. Logit fixed. TF-IDF ridge C .03,.3. Select minimum equal-window mean validation log loss on M0. Use same setting across both families.",
+  "bootstrap": 2000,
+  "holm": "Within learner and family across edges and metrics. Additional global adjustment across matched comparisons.",
+  "lock": "Local design before new fits. All historical outcomes have previously been examined."
+}

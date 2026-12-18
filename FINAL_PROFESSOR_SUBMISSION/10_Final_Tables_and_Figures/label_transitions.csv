@@ -1,0 +1,49 @@
+historical_status,confidence,main,old,late,inferred_late,n
+collapsed_firm_year,metadata provisional,True,0,0,0,6
+collapsed_firm_year,metadata provisional,True,1,0,0,2
+collapsed_firm_year,metadata provisional,True,1,1,1,5
+collapsed_firm_year,supplied only,False,0,0,0,3
+collapsed_firm_year,supplied only,False,1,0,0,2
+collapsed_firm_year,supplied only,False,1,1,0,3
+collapsed_firm_year,supplied only,False,1,1,1,3
+collapsed_firm_year,supplied only,True,0,0,0,11
+collapsed_firm_year,supplied only,True,1,0,0,2
+collapsed_firm_year,supplied only,True,1,1,1,6
+missing_text,metadata provisional,False,0,0,0,1
+missing_text,metadata provisional,False,1,1,1,1
+missing_text,metadata provisional,True,0,0,0,4
+missing_text,metadata provisional,True,1,0,0,2
+missing_text,metadata provisional,True,1,1,1,8
+missing_text,paired documents provisional,True,1,0,0,1
+missing_text,supplied only,False,1,0,0,1
+missing_text,supplied only,True,0,0,0,1
+missing_text,supplied only,True,1,0,0,1
+missing_text,supplied only,True,1,1,1,4
+retained,metadata provisional,False,0,0,0,313
+retained,metadata provisional,False,0,0,1,4
+retained,metadata provisional,False,1,0,0,77
+retained,metadata provisional,False,1,0,1,1
+retained,metadata provisional,False,1,1,0,243
+retained,metadata provisional,False,1,1,1,330
+retained,metadata provisional,True,0,0,0,2134
+retained,metadata provisional,True,0,0,1,14
+retained,metadata provisional,True,1,0,0,714
+retained,metadata provisional,True,1,0,1,1
+retained,metadata provisional,True,1,1,1,964
+retained,paired documents provisional,False,0,0,0,3
+retained,paired documents provisional,False,1,0,0,1
+retained,paired documents provisional,False,1,1,0,2
+retained,paired documents provisional,False,1,1,1,4
+retained,paired documents provisional,True,0,0,0,12
+retained,paired documents provisional,True,1,0,0,8
+retained,paired documents provisional,True,1,1,1,5
+retained,supplied only,False,0,0,0,205
+retained,supplied only,False,0,0,1,2
+retained,supplied only,False,1,0,0,54
+retained,supplied only,False,1,0,1,1
+retained,supplied only,False,1,1,0,144
+retained,supplied only,False,1,1,1,201
+retained,supplied only,True,0,0,0,1112
+retained,supplied only,True,0,0,1,9
+retained,supplied only,True,1,0,0,357
+retained,supplied only,True,1,1,1,478

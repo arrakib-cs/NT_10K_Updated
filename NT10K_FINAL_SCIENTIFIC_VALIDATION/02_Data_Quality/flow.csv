@@ -1,0 +1,12 @@
+step,lost,n,firms,positive
+Source,0,7460,2522,2401
+Annual sequence,21,7439,2517,2391
+Supported term,340,7099,2400,2055
+After ordinary or same day,198,6901,2348,2055
+Outside relief window,84,6817,2333,2010
+No SEC date clash,0,6817,2333,2010
+Notice by limit,294,6523,2226,1734
+Box B assumed,662,5861,2096,1470
+C observed,2226,3635,1634,939
+I observed,0,3635,1634,939
+T observed,1352,2283,938,644

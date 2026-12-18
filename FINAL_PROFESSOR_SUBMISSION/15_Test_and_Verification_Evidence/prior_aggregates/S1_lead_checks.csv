@@ -1,0 +1,6 @@
+field,leads,comparable,agree,disagree,unknown
+regulatory_box,44,10,9,1,34
+horizon_S1,44,3,3,0,41
+forecast_S1,44,41,41,0,3
+severity_S1,44,41,41,0,3
+candidate_actual,44,36,36,0,8

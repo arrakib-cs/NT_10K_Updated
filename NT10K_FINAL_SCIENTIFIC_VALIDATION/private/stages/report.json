@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "key": "706e8f4d6e8ff03b6c4a8c75d481bb639351821fbe706ee97f57a03f7dc73139",
+  "outputs": {
+    "01_Executive_Summary/01_Professor_Executive_Summary.docx": "105d6ae6fbdc2fd949a9f7fd510ddd581b9d6ad5cc013a469ea958bf96cd7baa",
+    "04_Trust_Score_Methodology/04_Reconstructed_Trust_Score_Methodology.docx": "0965099209ad35749cfeac3ca040cb5c5dc7a79a5c760f39051e039b1cf9f279",
+    "05_Timeliness_Validation/03_Reconstructed_Timeliness_Methodology.docx": "f0d087e50c54e733e629f12fc175369b46557a55e08d2515c29fc082c1e49534",
+    "06_Credibility_Validation/05_Credibility_Validation_Report.docx": "1468599fbdbe2a4499e6a4574c2871d660495ee42f960d1e24f993f4180ab787",
+    "07_Integrity_Validation/06_Integrity_Validation_Report.docx": "65585928e7a45588645afe6e2f4d1178ff394c958580a9acc575fca5372d22f4",
+    "08_Construct_Validation/07_Construct_Validation_Report.docx": "6a02929ff48b288b07ca1cf59f9dbb1f00772d401fba858203f81f423ae3ea8d",
+    "10_Machine_Learning/08_Machine_Learning_Methodology.docx": "b118d730a60eaad1bbbe9d37aa94cdf6907064211d9c58bea4c2fa314eacea30",
+    "12_Statistical_Tests/09_Statistical_Results_Interpretation.docx": "3c83570686dd6571b50c26b357d0d8129434616570b506f8fe19ec5bfd6b5da0",
+    "15_Manuscript/02_Final_Research_Manuscript.docx": "a723c74f0a1b8b2725dbfbb12def7c0bceb533ea153ab3b7915d410495bde0e4",
+    "17_Independent_Audit/10_Research_Limitations_and_Remaining_Issues.docx": "088113d8b8fba579e99492213e0b7cdcb9e5b80763b2ab7484868748e2eb0f1f",
+    "17_Independent_Audit/documents.csv": "1de3f75ac60bda56382692df16119c1c4e391680b80d006043922ab67200cc2b",
+    "17_Independent_Audit/word_checks.csv": "d1ee45449aa9bc1c1ff3c359f1a82731a41c782d67282201ad828ee198ee44f0",
+    "18_Professor_Submission/11_Professor_Requested_Analysis_Response.docx": "9562eedf3eb82de214b3fb6fc79cefe0df0e6d8e522c663d3d91cff708662a4a",
+    "18_Professor_Submission/Draft_email.md": "70577ee9c3ba82f349291157341e108c616ab2d1e8fe07896123b789f12971ce"
+  },
+  "seconds": 4.14755399999558,
+  "stage": "report",
+  "utc": "2026-12-18T19:45:07.202783+00:00"
+}

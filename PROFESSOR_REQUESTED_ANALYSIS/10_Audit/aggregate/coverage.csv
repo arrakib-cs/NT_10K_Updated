@@ -1,0 +1,10 @@
+main,history_state,n,opportunities,success,failure,missing,ordinary,ordinary_success,overlap
+False,all visible usable,343,884,678,206,0,884,27,884
+False,invalid origin,1,0,0,0,0,0,0,0
+False,no earlier NT,654,0,0,0,0,0,0,0
+False,none usable,306,0,0,0,513,372,34,0
+False,partial,295,750,606,144,739,1345,80,750
+True,all visible usable,2974,8591,6442,2149,0,8591,72,8591
+True,no earlier NT,1875,0,0,0,0,0,0,0
+True,none usable,235,0,0,0,346,239,20,0
+True,partial,777,2968,2218,750,1236,3971,170,2968

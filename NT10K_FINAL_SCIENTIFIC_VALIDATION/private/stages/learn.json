@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "key": "edcc911638368d25c8dd35d7b02cbf5f7e886db70a832bcc1a0cbe4ee494b49a",
+  "outputs": {
+    "10_Machine_Learning/bounds.csv": "c3af65092e0f998297b0ebc14240b4deed4fd5d57c9fd03e8ca93f8e0f34722b",
+    "10_Machine_Learning/folds.csv": "2fae774ccfdd7e2c6474fcec6d07bec1f9ea4c429059ec39d1eba62a8074acb7",
+    "10_Machine_Learning/grid.csv": "1e0f4be01e6394f76f840fabfd370b7aff93a39187565c16cad474443f1a0291",
+    "private/fold_predictions.csv": "65fe8cff40f0d5ba2f02d202cee0c18c6e8f63120aa1aa6fcb79164aa4a250e2",
+    "private/metrics_raw.csv": "8383ca2ccb9c04a61e13949da177d6fefe7d06fdbb7cf92fd92098904883225a"
+  },
+  "seconds": 24.31304390000878,
+  "stage": "learn",
+  "utc": "2026-12-18T19:36:44.210730+00:00"
+}

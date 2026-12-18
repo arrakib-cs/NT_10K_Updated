@@ -1,0 +1,16 @@
+check,comparisons,max_abs_difference,passed
+reliability,7460,0.0,True
+legacy shape,7459,0.0,True
+conditional,7460,0.0,True
+nominal,7460,0.0,True
+window rescan,14920,0.0,True
+training bounds M1,222,0.0,True
+training bounds M2,222,0.0,True
+training bounds M3,222,0.0,True
+training bounds M4,222,0.0,True
+training bounds M5,222,0.0,True
+training bounds M6,222,0.0,True
+training bounds M7,222,0.0,True
+training bounds Old,222,0.0,True
+predictions,1131,2.220446049250313e-16,True
+supplement_predictions,54,1.1102230246251565e-16,True

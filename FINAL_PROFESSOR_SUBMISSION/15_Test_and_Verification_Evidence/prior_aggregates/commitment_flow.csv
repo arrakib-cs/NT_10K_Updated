@@ -1,0 +1,12 @@
+role,kind,rows,distinct_notices,dated,comparable,by_target,unresolved
+notice,Part_II,385,385,0,0,0.0,385
+notice,conditional,4,4,0,0,0.0,4
+notice,expectation,61,57,14,8,6.0,61
+notice,explicit,4,4,0,0,0.0,4
+notice,negation,26,22,2,0,0.0,26
+notice,no_detected_claim,181,181,0,0,0.0,181
+notice,rule_language,127,125,6,0,0.0,127
+notice,unusable,9,9,0,0,0.0,9
+notice_amendment,Part_II,3,3,0,0,0.0,3
+notice_amendment,rule_language,2,2,0,0,0.0,2
+notice_amendment,unusable,1,1,0,0,0.0,1

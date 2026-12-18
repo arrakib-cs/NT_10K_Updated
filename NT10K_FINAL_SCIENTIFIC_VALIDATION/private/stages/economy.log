@@ -1,0 +1,7 @@
+                spec   model     n  estimate        se
+91                M1     LPM  1873 -0.286230  0.081758
+93                M1  within  1873  0.820341  0.153736
+107  TRUST_SCORE_OLD     LPM  1873 -0.045109  0.058384
+109  TRUST_SCORE_OLD  within  1873  0.006388  0.091431
+111      fixed_score     LPM  1873 -0.119458  0.072399
+113      fixed_score  within  1873  0.046112  0.188666

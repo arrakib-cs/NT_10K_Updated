@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-12-18T06:23:09.659726+00:00",
+  "scope": "Historical S1 adjudication and method development only. No candidate from this historical frame can enter confirmatory evaluation. No automatic activation. Independent timestamp and external review remain outstanding.",
+  "design_sha256": "4273758e645bd10485f1288540c131d85aa3c91ce9c64d50e323181c4bd7044e",
+  "frame": "cc730517857c87b8c576c2d8c1e94e66cd52943266f5605c4785df8014b031e5",
+  "batches": "f62e962ac2b184a234fe013f32749ca8037300a17ee98689c788a23e24f4c2fa",
+  "prior": "077de2b3c43c0f1c963b39f4f13c685c9cd7e8bd0d2a8165265f492e8d7e8143",
+  "issues": 62,
+  "supplement": "Preserve M1, estimate PPML on supplied nonnegative delay with the same lag ranks and issuer clusters, compare all eight scores on common samples. Separate contextual cues from severity. Never infer filing deadlines from observed delay. All new adjudication outcomes remain outside prediction."
+}

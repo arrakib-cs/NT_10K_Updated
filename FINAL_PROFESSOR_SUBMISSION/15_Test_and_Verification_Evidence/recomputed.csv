@@ -1,0 +1,6 @@
+check,n,max_abs_error,status
+LPM slope and issuer SE,1873,1.7208456881689926e-15,passed
+within slope and issuer SE,1873,4.440892098500626e-16,passed
+raw probability AUC loss Brier,33,6.812040931336583e-10,passed
+paired point differences,145,4.996003610813204e-16,passed
+conditional arithmetic,7460,0.0,passed

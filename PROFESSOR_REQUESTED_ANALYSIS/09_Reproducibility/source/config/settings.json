@@ -1,0 +1,13 @@
+{
+  "seed": 104729,
+  "raw": "data/raw/merged_in_.csv",
+  "inputs": {
+    "data/raw/merged_in_.csv":"dd44c37df10003b6adac46ebc67429d4ae4dd42af8aa79b45a141ff5deff9761",
+    "data/dictionaries/LM_MasterDictionary.csv":"686bb45fff069d2f6d00e4bf56a9bda25af82127862aae95646f01f13358d7af",
+    "data/reference/car_data.csv":"6a73c32563746e210e1ae0be40d7ebc56e042d64fd45124b71723cd13bd89d6a",
+    "data/reference/gvkey_cik_crosswalk.csv":"637c71f6f2388f65f6773b1769a426c421ebcaf879c6d72269e4e87a45f745ed"
+  },
+  "regular_forms": ["10-K","10KSB","10-K405","10KSB40"],
+  "crisis_years": [2008,2009,2020,2021],
+  "proxy_days": 15
+}

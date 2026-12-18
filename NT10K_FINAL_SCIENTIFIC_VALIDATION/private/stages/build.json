@@ -1,0 +1,25 @@
+{
+  "exit_code": 0,
+  "key": "879cf882de35e100e9d649ede7ee00c743a48fe760e5524bf6edbf5f85fce259",
+  "outputs": {
+    "02_Data_Quality/attrition.csv": "bde821e60f3e71c542cb14cbaed7ce291b03e02dcdd1f53e121be4fe125049b1",
+    "02_Data_Quality/finances.csv": "34ed52c84657fa8c7bd8e314ca9f0ca2caad428b05ed84579a4954287c4e4487",
+    "02_Data_Quality/flow.csv": "9b79f319f46ed6b8131098661e8b1873d992df438edfbaf27c3140b657423a51",
+    "02_Data_Quality/identity.csv": "fbc6dc6cf26668fafb67e1a75ad07f3de57e7b5368b2ce1937cb10acb4697c58",
+    "02_Data_Quality/transitions.csv": "d9853fd6daab2bc427fd3ece4ef99eeecc26240cc0fcd9d27c2b3feb0572b23c",
+    "03_SEC_Evidence/sec_universe.csv": "4b1a74d7f52265d53a1ceb74094aa2f92434ed0b50320317a0d423e504a2c380",
+    "05_Timeliness_Validation/coverage.csv": "7909ef641cfcb7466c76571c2e9f681dc2850b6ba14680121e83f8dba264827f",
+    "05_Timeliness_Validation/distribution.csv": "9e13907e601ee50c6af951b9f79c2dd2b76f8e845a451017de34deb7bbf7c195",
+    "05_Timeliness_Validation/stability.csv": "70d3b7ed2f082c24bff44aaf540c03d7a9ee89df578dec1045dfa7eecf17db8f",
+    "16_Reproducibility/Dictionary.csv": "cf37b0e963cb1d556adf07890742b81fd4558b9df50fb570c69ab6c9e745b698",
+    "private/Corrected_Outcome_Labels.csv": "f1ee315bab244fa0b7c3ab3880ea68c925751e4ec78cd1e921cc535c4bdcee6c",
+    "private/Feature_Availability_Ledger.csv": "cbdd5bbce42c5ae6dbaed91dccfa7d812c5f3ddb4ca67feea8dd78770935b626",
+    "private/Final_Analysis_Dataset.csv": "ae54a5a046d251c2bd7a3ae23c5ab664e56a65a6b5678831bdc9971da801202f",
+    "private/Final_Analysis_Dataset.parquet": "98003fc42fba8b63999a16796129de0aab402fcb129f194645a41ae3b4171e74",
+    "private/Historical_Timeliness_Evidence.csv": "9915636bdf53cf0387fabca068a39126449d2ef44f00358c348fd098cc76e72f",
+    "private/Trust_Score_Components.csv": "69ded4a5a6eb6611634547eac333fb49ae62c32df7f2b15c7f99b6351fcdb444"
+  },
+  "seconds": 28.127727399987634,
+  "stage": "build",
+  "utc": "2026-12-18T19:36:13.319907+00:00"
+}

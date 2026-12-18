@@ -1,0 +1,20 @@
+file,sheet,rows,checked_data_cells
+08_Econometric_Results.xlsx,Estimates,98,1764
+08_Econometric_Results.xlsx,Link checks,8,88
+08_Econometric_Results.xlsx,Selection,2,12
+08_Econometric_Results.xlsx,Falsification,6,48
+08_Econometric_Results.xlsx,Archived CAR,8,144
+08_Econometric_Results.xlsx,Scale,14,196
+08_Econometric_Results.xlsx,Coverage,48,576
+08_Econometric_Results.xlsx,Labels,4,56
+08_Econometric_Results.xlsx,Transitions,48,336
+08_Econometric_Results.xlsx,Robustness,12,72
+09_Machine_Learning_Results.xlsx,Performance,41,1148
+09_Machine_Learning_Results.xlsx,Paired changes,145,1305
+09_Machine_Learning_Results.xlsx,Intervals,165,1155
+09_Machine_Learning_Results.xlsx,Training bounds,35,350
+09_Machine_Learning_Results.xlsx,Development,102,1122
+09_Machine_Learning_Results.xlsx,Issuer overlap,24,240
+09_Machine_Learning_Results.xlsx,Cohorts,15,90
+09_Machine_Learning_Results.xlsx,Scores,14,140
+09_Machine_Learning_Results.xlsx,Grouped proof,253,2024

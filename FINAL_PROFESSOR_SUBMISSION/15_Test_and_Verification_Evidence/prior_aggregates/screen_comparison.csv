@@ -1,0 +1,8 @@
+field,first,second,n,first_positive,second_positive,both,disagree
+plans,C_plan,claim,7436,3241,1776,1197,2623
+actors,I_owner,owner_act,7436,473,1693,299,1568
+context plans,plan_local,claim,7436,3704,1776,1591,2298
+context actors,actor_action,owner_act,7436,1261,1693,1066,822
+context cause,cause_issue,causal_issue,7436,628,2537,576,2013
+conditionality,filing_conditional,condition,7436,69,740,47,715
+dictionary uncertainty,lm_uncertainty_share,condition,7436,3518,740,513,3232

@@ -1,0 +1,18 @@
+{
+  "exit_code": 0,
+  "key": "4ae1bea5936fc3968440f4f79a5beca12926300ce60c104fad806e294ca53be3",
+  "outputs": {
+    "03_SEC_Evidence/Review_instructions.md": "29542857005529bbbe17f41270c17381e8012650c42bb76aa7d1fa470df34d6f",
+    "03_SEC_Evidence/S1_amendments.csv": "c7c9b50238e29738c776859a9b76f1d70fed6a25d263da87514f2bb6783ce575",
+    "03_SEC_Evidence/S1_asof.csv": "42d732742b0cd88a6d46b3294b026cadcc2333655f1433e1ee090f37552f5344",
+    "03_SEC_Evidence/S1_history_coverage.csv": "b1975a596023372b849446d34cab99b17e5522ad30cdfac73fd686475becf92f",
+    "03_SEC_Evidence/S1_roa.csv": "b32bac393043f98a130a01d1f8d317da71067f1d2d61dc3da4c5013a074501d3",
+    "03_SEC_Evidence/S1_sample_flow.csv": "a0f6ff918e1e06bbd25c459977a544da471307e9c490d6142b41b0697a384da5",
+    "03_SEC_Evidence/review_strata.csv": "ef8e701c8c56329e56316ae7c3eba91a3cb33ce1bcfc76be08c79293e8f24630",
+    "12_Statistical_Tests/refit.csv": "19c0fb0b8b9b9caf9b56e901e3b55092d6e7ec82f753d7f8459b07725d4ccb0a",
+    "private/refit_draws.csv": "3894b93ad355a56927692b77b7651d29d124fce6e8581bb7663a6dea6d945715"
+  },
+  "seconds": 54.525915999984136,
+  "stage": "refit",
+  "utc": "2026-12-18T19:43:20.848180+00:00"
+}

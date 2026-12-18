@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "key": "92546c59a24af73c2a6d796be5c39ddf930dd6bf866800cc4d8e2f78b7a4ac1c",
+  "outputs": {
+    "16_Reproducibility/environment.csv": "c49a70e02756e9f96d9c47691d81256c2652246f52f4ccc8907dba48df9c8da3",
+    "17_Independent_Audit/previous_proof.csv": "1b5a52ffad0384519b4567e00b17931110e15fa97e7772032c06a8a55f1e98cf",
+    "17_Independent_Audit/prior_archives.csv": "e95b20f7cd1e058c42ac6234c798e8eb4665edab337152b810ca08f87d36f817"
+  },
+  "seconds": 2.5191949000000022,
+  "stage": "core",
+  "utc": "2026-12-18T19:41:10.016549+00:00"
+}

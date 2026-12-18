@@ -1,0 +1,68 @@
+{
+  "phase": "TRUST_SCORE_V2",
+  "release": "2.0.1",
+  "population": "NT 10-K",
+  "prior_zip": "575eca8c79770e6644eb6aa8a3274dbc76d0ebd6f8792052b10984bfee41f3a8",
+  "objective": "Predefined observable content. Never select by filing outcomes.",
+  "confirmatory_access": false,
+  "versions": {
+    "V1": "legacy arithmetic only",
+    "V2": "current equal-weight proxy",
+    "V3": "ordinal checklists and verified T1 T2 T3",
+    "V4": "requires validated language",
+    "V5": "requires validated language and history"
+  },
+  "grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "fallback": "missing",
+  "seed": 104729,
+  "bootstrap": 2000,
+  "annotation_draws": 1000,
+  "reporting_windows": [
+    "1",
+    "3",
+    "5",
+    "all",
+    "decay"
+  ],
+  "decay_days": 1095,
+  "dev": [
+    [
+      2010,
+      2013
+    ],
+    [
+      2013,
+      2016
+    ],
+    [
+      2016,
+      2020
+    ]
+  ],
+  "evaluation": [
+    2020,
+    2025
+  ],
+  "C": [
+    0.03,
+    0.1,
+    0.3,
+    1
+  ],
+  "fold_loss": "mean log loss equal fold weights",
+  "methods": [
+    "rebuilt binary",
+    "LM lexical screen",
+    "S1 contextual",
+    "clauses 2.0.1"
+  ],
+  "allow_promote": false,
+  "T": "complete verified five-year register for T1 T2 T3 as candidate sensitivity. No adoption.",
+  "data_lock": "S1 only. No automatic entry of new evidence."
+}

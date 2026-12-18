@@ -1,0 +1,5 @@
+scope,n,original,rolled,inferred_count,rolled_with_inference,became_on_time,became_late,metadata_pairs,document_pairs,future_financial_period,future_latest_notice,after_status,verified
+all,7460,3626,2401,894,2041,1225,0,4858,36,4853,6687,7388,0
+archive,7393,3585,2371,891,2014,1214,0,4828,35,4818,6623,7322,0
+main,5861,2558,1470,155,1494,1088,0,3880,26,3717,5315,5798,0
+assumed,6817,3220,2010,411,1866,1210,0,4473,32,4365,6166,6746,0

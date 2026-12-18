@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "NT10K_FINAL_PROFESSOR_SUBMISSION.zip": "c8cc62036bac4864ff57734369dfdf5511bda86b57c4dba67fc8fd24f95eec5c",
+    "NT10K_TrustScore_V2_Independent_Audit.zip": "403db9f903e472aae7bc61a9bd42f5163f299a5561c9c127631db3255d8b96db",
+    "TRUST_SCORE_V2/private/forecasts.csv": "b649a09417c290369387321ec21c7ed2ddaa239b58f4d61ea4360d592f131791",
+    "data/processed/10_events.csv": "07e0f5ad9cb6f8a1d934452b8498461f2f6edd401402f9be8dd92f8d186bf3c5",
+    "output/audit/extension/predictions.csv": "13be5f1fdca88b7ce71545faf68da3017238fa081b771dddfbc6ddf241235567",
+    "output/audit/primary/private_predictions.csv": "5b1fe6c723f4329db462fc23d0b7a9c1e70aa00ab478eab5102512c706bb198d",
+    "output/audit/verification/sec_candidates.csv": "949a9f4ba309220a6dee6290b891b092c9ac8eb316b2cc0e660888f280d17175",
+    "output/historical/ml/heldout_predictions.csv": "c1a078b27959c094dbb84db5815f5518efcb8590c25d8f8c988dc9a35264378a",
+    "output/next/private/matched_predictions.csv": "2dd2f490c2230fd22bf58334b75bc65d5d71fc8d048a98d7fe5ffef928f90141",
+    "output/study/manifest.json": "dc74df4f3c0539dab55cb10884549b6f396540935baa3a4c1dfff97c1ff8ce47",
+    "output/study/private/document_inspection.csv": "e653ca4e582c2074db1a1ca3ac72bd284107d8248e407a25ed69b50b5cdd8e8b",
+    "output/study/private/expanded_predictions.csv": "4c66c17935408fb81f91589f7522c120007ffba467ac862916b302d46595d1d4",
+    "output/submission/private/labels.csv": "c50b32f37df89c68b367bb4e7ff021fc460fd116137f15f21e1f992184797fa1",
+    "output/submission/private/predictions.csv": "c6829dc2cbb85da51c7ac1e546b826cfa149102fcba7db2e453f5ec8e542b9e0",
+    "output/submission/private/signals.csv": "7b43ea626cb4e19354ec906c3c1602f72faf18b45bf9ef78a56f89ecefeb97d8",
+    "output/tables/benchmarks/predictions.csv": "dee6c4ef7404deee9d7ee0e93397651b9c5a2e086678d8f51061efdbdefa3f89",
+    "output/tables/ml/earlier_predictions.csv": "93f3c0489914d6424e46c24446269a3782e8cb8f834dc5e3b1775caa077a4e08",
+    "output/tables/ml/predictions.csv": "baf5b366dcde79057a4bf3ce06955573a3f1eedb00829c013562d3c74b23395b",
+    "professor/design.json": "5d35d66c4071e2318c9c031c7ecc3f2bf698e03fdaabea506526213b61e1d2ac",
+    "professor/parquet.lock": "ba2dff14beb82ad2a3bf701153db6ecaee218725752c1900258c12158046eb78",
+    "requirements.txt": "057297aac258e44ae5b1eb5719979e213e60859ae2ec874e38569897e2377555"
+  },
+  "python": "3.12.10",
+  "release_status": "historical provisional",
+  "restricted_outputs": {
+    "Data_Dictionary.csv": "60246ebbdf8fecf2a66e29b169d79a718a6df1b9c801c1337aa8d7171ddc05a3",
+    "Final_Analysis_Dataset.csv": "39b335123c6c89c6f3230efca5ffad3e3b6e9359c2543fc103e57b167474d6fa",
+    "Final_Analysis_Dataset.parquet": "a8d9b1e74866871b583a30f7a0e59bce8dfd6307f47da8c258bb2cc35115b6ff",
+    "Old_vs_New_Timeliness.csv": "ff7326aa5a2ba3f130bb044bb7276263adccbe394d125beb6a4599f7431a4d55",
+    "Old_vs_New_Trust_Score.csv": "975363b9de1afcca9c14f9d4ef2437ba904b9ea1f543ae556d036e1876726c0d",
+    "Trust_Score_Components.csv": "fec68f865a0da682ae8736752b59b3c6f62de9e2cb347f79b47d5d543747c2da",
+    "gvkey_differences.csv": "419588e1d711f1a9ce3d4404fc8018c8bd1a8e7ecf6d366a55daea0407eac253",
+    "predictions.csv": "e4855f7e8e7dff6c8d8cadcb156cb6f997095f65fe0ca0b26e9713f2a98d787e",
+    "supplement_predictions.csv": "88255021930305dd457e879c71be4e865f7ae600805495a0c483929a9f0e7516",
+    "training_scaled_holdout.csv": "f1026b185e41b75bd94304e838371efb7cfd46d6e1e409ef27a235180f81e493"
+  },
+  "seed": 104729
+}

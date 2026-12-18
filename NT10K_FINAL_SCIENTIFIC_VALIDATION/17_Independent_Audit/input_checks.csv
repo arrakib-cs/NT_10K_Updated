@@ -1,0 +1,12 @@
+check,n
+duplicate source ID,0
+duplicate firm period rows,46
+shared annual date rows,59
+firms linked to multiple candidate CIKs,0
+candidate CIKs linked to multiple firms,0
+no candidate accession,2459
+stored count penalty differs on matched,1794
+new differs from P1 including missing,1
+signed outcomes,0
+prior date violations,0
+first observed with new score,0

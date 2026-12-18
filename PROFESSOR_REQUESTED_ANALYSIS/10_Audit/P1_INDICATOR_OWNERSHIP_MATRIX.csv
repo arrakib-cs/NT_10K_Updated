@@ -1,0 +1,41 @@
+item,signal,domain,also_used_by,conceptual_family,flagged,nominal_domain_weight,policy
+C1,claim,C,none,filing and limits,1727,0.05,retain
+C1,claim_subject,C,none,filing and limits,1531,0.05,retain
+C1,claim_object,C,I5,filing and limits,1727,0.05,retain and disclose
+C1,horizon,C,none,filing and limits,240,0.05,retain
+C2,issue,C,I1,cause and specificity,4682,0.05,retain and disclose
+C2,specific_issue,C,none,cause and specificity,914,0.05,retain
+C2,detail_anchor,C,none,cause and specificity,18,0.05,retain
+C2,quantified_issue,C,none,cause and specificity,18,0.05,retain
+C3,checkable,C,none,agency and verification,2464,0.05,retain
+C3,owner_act,C,I2,agency and verification,86,0.05,retain and disclose
+C3,testable_time,C,none,agency and verification,187,0.05,retain
+C3,checkpoint,C,none,agency and verification,3,0.05,retain
+C4,linked_pair,C,none,coverage and alignment,669,0.05,retain
+C4,same_actor,C,none,coverage and alignment,0,0.05,retain
+C4,ordered_work,C,none,coverage and alignment,0,0.05,retain
+C4,consistent_target,C,none,coverage and alignment,60,0.05,retain
+C5,limit,C,none,filing and limits,1288,0.05,retain
+C5,dependency,C,none,filing and limits,29,0.05,retain
+C5,condition_object,C,none,filing and limits,25,0.05,retain
+C5,conditional_path,C,none,filing and limits,25,0.05,retain
+I1,issue,I,C2,cause and specificity,4682,0.05,retain and disclose
+I1,causal_issue,I,I5,cause and specificity,845,0.05,retain and disclose
+I1,specific_cause,I,none,cause and specificity,79,0.05,retain
+I1,cause_consequence,I,none,cause and specificity,674,0.05,retain
+I2,actor,I,none,agency and verification,86,0.05,retain
+I2,owner_act,I,C3,agency and verification,86,0.05,retain and disclose
+I2,owner_object,I,I5,agency and verification,86,0.05,retain and disclose
+I2,responsible_stage,I,none,agency and verification,17,0.05,retain
+I3,response,I,none,agency and verification,11,0.05,retain
+I3,repair_object,I,none,agency and verification,11,0.05,retain
+I3,assigned_repair,I,none,agency and verification,1,0.05,retain
+I3,repair_status,I,none,agency and verification,4,0.05,retain
+I4,open,I,none,coverage and alignment,3161,0.05,retain
+I4,progress,I,none,coverage and alignment,609,0.05,retain
+I4,stage_object,I,I5,coverage and alignment,3441,0.05,retain and disclose
+I4,remaining_step,I,none,coverage and alignment,1492,0.05,retain
+I5,causal_issue,I,I1,coverage and alignment,845,0.05,retain and disclose
+I5,owner_object,I,I2,coverage and alignment,86,0.05,retain and disclose
+I5,stage_object,I,I4,coverage and alignment,3441,0.05,retain and disclose
+I5,claim_object,I,C1,coverage and alignment,1727,0.05,retain and disclose

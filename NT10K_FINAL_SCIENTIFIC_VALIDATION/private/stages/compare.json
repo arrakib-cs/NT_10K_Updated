@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "key": "f743b211733dc01595cf39af7f3601f6cf48470f0d25f87de9925909a0fcb241",
+  "outputs": {
+    "12_Statistical_Tests/calendar.csv": "8d08215da04b24e68c13e1abe30019891749b3aeab7166392e1d76cb9c186089",
+    "12_Statistical_Tests/intervals.csv": "83bda804ba48eab7cf9028fda044f1c5b72911565355e8b8adc8bb15de374b86",
+    "12_Statistical_Tests/marginal.csv": "cd4e56850bfc34573489405acdddff064fbc6c6817da8024d870208733aa904c",
+    "12_Statistical_Tests/pairs.csv": "ca0b6b9edbc7d04e0a084e3c00e5c2570e6cc52c9a76d78eb4367c97d990df35",
+    "12_Statistical_Tests/primary.csv": "ef92e38418cdb7497924600fab6ae9d7fbf021f86ebd625bef57c9a0fa59448a"
+  },
+  "seconds": 45.726885100011714,
+  "stage": "compare",
+  "utc": "2026-12-18T19:42:26.260757+00:00"
+}

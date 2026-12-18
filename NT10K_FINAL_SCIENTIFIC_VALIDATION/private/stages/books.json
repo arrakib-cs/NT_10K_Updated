@@ -1,0 +1,33 @@
+{
+  "exit_code": 0,
+  "key": "e2a7f402d4bb0d0506e384ecc4085c9fcd650750a41b8ab1956aab78b69d30da",
+  "outputs": {
+    "13_Tables/ALL_ECONOMETRIC_RESULTS.xlsx": "5a7b774c8740e2294f582e51bcdd3af9077fc05ee02266fd3d7ff43c1bf16402",
+    "13_Tables/ALL_ML_RESULTS.xlsx": "3e535ef1cff831f73d5c67363af0ce2eecdec0706f3aa5beee28e08e6c1eeddf",
+    "13_Tables/All_Trust_Score_Alternatives.xlsx": "4256c42fcbfdc6f666f42498a2a8c43907b85331a1ab870c92c645ef2626854f",
+    "13_Tables/Calibration_Results.xlsx": "ffab6fd6bd74e6072d9a0186fd2fa6a2a1c969e7456927a4e7fbb71db006c9cd",
+    "13_Tables/Cold_Start_Prediction.xlsx": "cbe7f2213e469a2702c7987abf73a18154f198a8f9fdf4300a95f8305e523982",
+    "13_Tables/Data_Quality_Audit.xlsx": "823b6787726aa6ecd284af64ffc1d572c84435ee1a2254e5b47c7dcf17519062",
+    "13_Tables/Final_Research_Issue_Ledger.xlsx": "d05f9118394128f6562173decf391b53d4da8290069b6cc486d6b4ded758807b",
+    "13_Tables/Incremental_Component_Comparisons.xlsx": "12c0e7f4f3bafdfa8654d8e9ee7831194ceb45495e0600ef717ac0991d8e0659",
+    "13_Tables/Individual_Component_Results.xlsx": "7b55b61aab6471e620fcabc2f01bb36efb913ca0b66d9049f82caf560d48d435",
+    "13_Tables/M0_M7_Composite_Ablations.xlsx": "ccd40a8b05554dbc9ca43103538a9d2d2a500582931bbb4b289f2df7d8be6b7c",
+    "13_Tables/M0_M7_Separate_Feature_Ablations.xlsx": "d18e3f9690c8a9a907ac4314ca0f3236b95272bf4c5616c71bc4463e68ef359c",
+    "13_Tables/ML_Model_Benchmark.xlsx": "63f298850f24142329ba6cb0624530876a273e59ceeb91334c14661aa49e0dc3",
+    "13_Tables/NT10K_ALL_FINAL_RESULTS.xlsx": "d3fb9d88e2112905a5a79e997e71dad5fe611b6608301b7b6bf3ff3d01af3bf2",
+    "13_Tables/Old_vs_New_Timeliness.xlsx": "2d5dddec8fb6e54c6a8a11f9f971284536d394fbf34d134420be579c6e33380e",
+    "13_Tables/Old_vs_New_Trust_Score.xlsx": "29e31178f82c5713f1a4d786414f70d470bb0e90eb2a5197704ec65b85bc4865",
+    "13_Tables/Robustness_Results.xlsx": "1e2def322c19694e6c0a86afe05276c611590c510e5ba9168e340b7cb5aeca13",
+    "13_Tables/Statistical_Comparison_Results.xlsx": "7d75b2dc80df24bb996192a882aca3aaae86aa5dc9bd403754ec63d62b6188b3",
+    "13_Tables/Temporal_Validation_Results.xlsx": "85da3cc5e79a03cf3f658b8282b7e70747c7714f47604a9b500b565a80721416",
+    "13_Tables/Trust_Score_Descriptive_Statistics.xlsx": "42183c6f04fb8ded62021370ad9c7ca991099ac341d3effc724f241fe86cc572",
+    "13_Tables/With_Without_Credibility.xlsx": "9f95d94f91b20404cb3fcfd57aa3251402c56e04d6eef785a093f5c592af284f",
+    "13_Tables/With_Without_Integrity.xlsx": "3d021618b153cbdf137c781459c8bd51abef930f5a2fbd28139b63c8fa82af17",
+    "13_Tables/With_Without_Timeliness.xlsx": "89219ac9a631cdcdc210563cc939d56bae818d298b9537e35658811d57843182",
+    "17_Independent_Audit/precision_and_decisions.csv": "9a64dea95e49bf3c82431d43d43c317aff29e7667b5496da03e516d5a44b966c",
+    "17_Independent_Audit/workbook_checks.csv": "466a83d240b44c6e9bed8862fbffd75b0d8376e0c81dd2dbe27f6780cb0a0e5d"
+  },
+  "seconds": 28.744181700021727,
+  "stage": "books",
+  "utc": "2026-12-18T19:44:31.578617+00:00"
+}

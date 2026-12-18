@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "key": "a9126322bb5ff326cf2190850d8f1bf1cc97d53f7ea8f64cf132d0bd2c33a968",
+  "outputs": {
+    "11_Econometrics/econometrics.csv": "e6c7c89ea5b4377d49277a137ed6b0eb39899f6b7dd0a9a243ad16787f7bfa00",
+    "11_Econometrics/feedback.csv": "dcbab03fd174b28d649308801aa3137923a0a2991cc5d6538e33be9e0165b3a0",
+    "11_Econometrics/influence.csv": "7e5a72bb3b7ea065970f58069d45d7340b8733bc89ae7bff36bea5a8068d5607",
+    "11_Econometrics/market_replay.csv": "9d5a81eb8637236f77199e37c8b39c5bfd5bd831669b3c3cbc90aff4f07e335d",
+    "11_Econometrics/sensitivity.csv": "69e8eb90421ece9b8143c33dc7a45806031a22b8b3a82ffd792fce1101cb0bba"
+  },
+  "seconds": 14.489590899989707,
+  "stage": "economy",
+  "utc": "2026-12-18T19:43:35.482026+00:00"
+}

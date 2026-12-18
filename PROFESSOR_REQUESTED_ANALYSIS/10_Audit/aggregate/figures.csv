@@ -1,0 +1,19 @@
+number,title,note
+1,Historical count penalty and filing reliability,"2,283 matched observations. Bins span 0.05. The count penalty uses visible prior periods."
+2,How the equal-weight score changes,"2,283 matched observations. Bins span 0.05. The count penalty uses visible prior periods."
+3,Raw component distributions,"2,283 matched observations. Bins span 0.05. The count penalty uses visible prior periods."
+4,Correlations on identical observations,Pearson correlations. Components are raw and composites use retrospective bounds.
+5,Change in Timeliness by notice year,Reliability version minus count version. Matched notices only. Yearly sample sizes vary.
+6,Change in Trust Score by notice year,Reliability version minus count version. Matched notices only. Yearly sample sizes vary.
+7,ROC curves,"Structured ridge, 222 evaluation notices. Dashed line shows the reference."
+8,Precision and recall,"Structured ridge, 222 evaluation notices. Dashed line shows the reference."
+9,No positive classifications at the 0.50 threshold,Counts for structured ridge on 222 observations. Ranking metrics use continuous risks.
+10,Calibration by predicted risk,"Structured ridge, 222 evaluation notices. Five equal-frequency groups per model."
+11,Count-based and reliability scores across learners,Lower log loss is preferable. Algorithms use identical outcomes and test rows.
+12,Eight ridge configurations,Composite and separate features coincide when only one component is added.
+13,Adding Timeliness to the two-component score,Full M1 minus M2. Negative favors inclusion. Pointwise 95% issuer intervals.
+14,Adding Credibility to the two-component score,Full M1 minus M3. Negative favors inclusion. Pointwise 95% issuer intervals.
+15,Adding Integrity to the two-component score,Full M1 minus M4. Negative favors inclusion. Pointwise 95% issuer intervals.
+16,All twelve one-component additions,Structured ridge. Negative favors the larger configuration. Pointwise 95% issuer intervals.
+17,M1 discrimination and uncertainty,"2,000 paired issuer resamples. Intervals condition on trained models."
+18,Coverage depends on observable history,"Available among 5,861 screened notices. Verified T has no signed denominator."

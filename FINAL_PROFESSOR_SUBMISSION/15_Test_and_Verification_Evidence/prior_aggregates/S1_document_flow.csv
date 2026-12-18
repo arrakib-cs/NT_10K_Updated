@@ -1,0 +1,23 @@
+role,form,receipt,core_match,filename_match,clock,aligned,n
+annual_amendment,10-K/A,present,True,False,missing,False,1
+annual_amendment,10-K/A,present,True,True,agrees,True,67
+annual_amendment,10-K/A,present,True,True,missing,False,9
+annual_amendment,10KSB/A,present,True,False,missing,False,1
+annual_amendment,10KSB/A,present,True,True,agrees,True,29
+annual_amendment,10KSB/A,present,True,True,missing,False,4
+annual_amendment,10KSB/A,quarantine,False,False,unavailable,False,1
+annual_amendment,10KSB40/A,present,True,True,missing,False,1
+notice,NT 10-K,present,True,False,missing,False,16
+notice,NT 10-K,present,True,True,agrees,True,323
+notice,NT 10-K,present,True,True,missing,False,46
+notice_amendment,NT 10-K/A,present,True,True,agrees,True,3
+original,10-K,present,True,False,missing,False,3
+original,10-K,present,True,True,agrees,True,208
+original,10-K,present,True,True,missing,False,14
+original,10-K405,present,True,False,missing,False,1
+original,10-K405,present,True,True,missing,False,3
+original,10KSB,present,True,False,missing,False,6
+original,10KSB,present,True,True,agrees,True,86
+original,10KSB,present,True,True,missing,False,20
+original,10KSB40,present,True,False,missing,False,2
+original,10KSB40,present,True,True,missing,False,3

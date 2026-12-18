@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "key": "97ac628ede676f5fa08ae2023ba37a4da075216bece79cd566b9462c0bf4fa1a",
+  "outputs": {
+    "private/charts.png": "5f4c92c3a558cf202b1662a1e46a968a479d38688687db27de0f1ad67ad09de7",
+    "private/preview.png": "ae0bac86aec87f89deb1f73c672c8bb0db2d31e91e04963001ac4faa25b7416c"
+  },
+  "seconds": 4.145226499997079,
+  "stage": "preview",
+  "utc": "2026-12-18T19:45:11.621006+00:00"
+}

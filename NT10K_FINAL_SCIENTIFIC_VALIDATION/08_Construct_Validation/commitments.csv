@@ -1,0 +1,6 @@
+kind,statements,notices,dated,testable,provisional_met
+conditional,21,21,1,0,0.0
+expectation,703,690,185,140,104.0
+explicit,15,15,1,0,0.0
+negative,1205,1157,0,0,0.0
+rule,1030,1029,0,0,0.0

@@ -1,0 +1,9 @@
+Model,Formula,In,Out,Usable,Missing
+M0,Baseline,None,CTI,5861,0
+M1,MM((C+T+I)/3),CTI,None,2283,3578
+M2,MM((C+I)/2),CI,T,3635,2226
+M3,MM((T+I)/2),TI,C,3736,2125
+M4,MM((C+T)/2),CT,I,2283,3578
+M5,MM(C),C,TI,3635,2226
+M6,MM(T),T,CI,3751,2110
+M7,MM(I),I,CT,5840,21

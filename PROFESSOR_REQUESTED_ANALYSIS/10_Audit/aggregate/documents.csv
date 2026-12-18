@@ -1,0 +1,9 @@
+role,core_match,aligned,n
+annual_amendment,False,False,1
+annual_amendment,True,False,16
+annual_amendment,True,True,96
+notice,True,False,62
+notice,True,True,323
+notice_amendment,True,True,3
+original,True,False,52
+original,True,True,294

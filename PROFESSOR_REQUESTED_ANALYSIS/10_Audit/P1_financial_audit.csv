@@ -1,0 +1,43 @@
+variable,populated,later_linked_period,period_scope,original_public_time,accession_status,mapping,restatement,units_currency,denominator,authorized_for_prediction
+at,7460,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+sale,6178,4093.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+firm_age,7460,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+sprate,4763,3123.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+rd2at,7460,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+ebitdp2at,7422,4830.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+tobQ,7316,4769.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+leverage2at,7456,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+leverage2at2,7460,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+Cash2at,7460,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+MKCAP,7317,4770.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+M2B,7242,4705.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+capx2at,7406,4815.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+altz,5959,3952.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+ROA1,7443,4846.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+ROA2,7443,4846.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+ROE,4515,2905.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+LntobQ,7316,4769.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+LNMKCAP,7317,4770.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+LNTA,7460,4853.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+LNSALES,6178,4093.0,linked financial row,unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_firm_age,7265,4746.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_sprate,4681,3072.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_at,7094,4649.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_lnta,7094,4649.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_ebitdp2at,7048,4620.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_tobq,6936,4550.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_ROA1,7084,4642.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_ROA2,7084,4642.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_ROE,4662,2967.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_leverage2at,7090,4649.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_leverage2at2,7094,4649.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_Cash2at,7094,4649.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_capx2at,7041,4613.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+lag_altz,5713,3785.0,"linked row only, lag origin unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+CURR_PRICE_CLOSE,2811,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+CURR_TSO,2617,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+CURR_TSO_MC,2882,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+PRIORQU_TSO_MARKCAP,5675,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+exchg,7460,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+big4,7460,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False
+IS_ACCEL_FILER,7460,,"vendor field, vintage unresolved",unverified,unverified,unreviewed,unknown,unverified,unverified,False

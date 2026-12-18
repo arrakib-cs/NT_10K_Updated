@@ -1,0 +1,26 @@
+case,synthetic_text,expected,passed,detected,dated,accountability,repair,progress,state
+tax,"We expect to file the tax return by May 4, 2022.",no filing,True,0,0,0.0,0.0,0.0,unknown_scope
+auditor,"We expect to file our annual report. The auditor will submit its review by May 4, 2022.",undated,True,1,0,0.0,0.0,0.0,unknown_scope
+meeting,"The auditor attended a meeting, and inventory reconciliation remains outstanding.",unassigned,True,0,0,0.0,0.0,0.5,absent
+contradiction,The controller completed inventory testing. The controller did not complete inventory testing.,conflict,True,0,0,0.25,0.0,0.0,unknown_conflict
+passive,Inventory testing was completed by the controller.,attributed,True,0,0,1.0,0.0,0.5,absent
+passive_negation,Inventory testing was not completed by the controller.,unassigned,True,0,0,0.0,0.0,0.5,absent
+actor_switch,"The auditor attended a meeting, and the controller reconciled inventory.",controller only,True,0,0,1.0,1.0,0.5,absent
+passive_filing,"The annual report will be filed by May 4, 2022.",dated,True,1,1,0.0,0.0,0.0,not_applicable_screen
+unrelated_day,"We intend to file our annual report after the audit scheduled for completion by May 4, 2022.",undated,True,1,0,0.0,0.0,0.0,absent
+relative,We plan to file our Form 10-K within ten days.,relative,True,1,0,0.0,0.0,0.0,not_applicable_screen
+no_year,We expect to file our annual report by May 4.,ambiguous,True,1,0,0.0,0.0,0.0,unknown_conflict
+revision,"We expect to file our annual report by May 4, 2022. We now expect to file our annual report by May 7, 2022.",revision,True,2,2,0.0,0.0,0.0,unknown_conflict
+negation,"We do not expect to file our annual report by May 4, 2022.",negative,True,1,0,0.0,0.0,0.0,unknown_scope
+withdrawal,"We withdraw our commitment to file the annual report by May 4, 2022.",withdrawal,True,1,0,0.0,0.0,0.0,unknown_conflict
+conditional,"If testing is complete, we will file our annual report by May 4, 2022.",conditional,True,1,1,0.0,0.0,0.0,absent
+other,"We plan to file a Form 8-K by May 4, 2022.",no filing,True,0,0,0.0,0.0,0.0,unknown_scope
+quarterly,"We expect to file our quarterly report by May 4, 2022.",no filing,True,0,0,0.0,0.0,0.0,unknown_scope
+remediation,The controller attended a meeting and a tax return was corrected.,unassigned,True,0,0,0.0,0.0,0.0,unknown_scope
+duplicate,The controller completed inventory testing. The controller completed inventory testing.,same,True,0,0,1.0,0.0,0.5,absent
+boilerplate,The controller completed inventory testing. Without unreasonable effort or expense.,same,True,0,0,1.0,0.0,0.5,absent
+paraphrase,The controller finished inventory testing.,same,True,0,0,1.0,0.0,0.5,absent
+irrelevant,The controller completed inventory testing. Our office has a blue door.,same,True,0,0,1.0,0.0,0.5,absent
+severity,The controller completed inventory testing. The firm faces bankruptcy.,same,True,0,0,1.0,0.0,0.5,absent
+verbose,The controller has now successfully completed the inventory testing.,same,True,0,0,1.0,0.0,0.5,absent
+missing,,unusable,True,0,0,,,,unusable

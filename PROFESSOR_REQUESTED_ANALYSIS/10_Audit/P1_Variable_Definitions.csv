@@ -1,0 +1,48 @@
+variable,definition
+source_record_id,Private unique supplied observation. Preserve repeated firms and periods
+notice_date,Supplied NT 10-K date. Exact dissemination timestamp unavailable
+report_period,Supplied fiscal end
+nominal,Period plus supplied DeadlineDays in calendar days
+ordinary,Nominal rolled to next open business day if closed
+notice_limit,First open business day strictly after ordinary
+conditional_end,Ordinary plus 15 calendar days rolled forward if closed
+provided_actual_date,Supplied annual match. Annual form and sequence checked separately
+original_supplied,"Permitted annual form family and ordered period, notice, supplied match and nonempty issuer"
+days_ordinary,Supplied match minus ordinary in calendar days
+days_conditional,Supplied match minus conditional end in calendar days
+duration,Supplied match minus notice in calendar days
+old,Supplied match more than 15 days after nominal
+late,Supplied match strictly after conditional end. Provisional target
+inferred_days,Unique different historical term compatible with a notice on the due date or next business day
+inferred_late,Alternative screen with inferred_days when present. No substitution in main
+regime_sensitive,Candidate historical terms give different conditional labels
+screen,"Valid supplied sequence, possible term, nonnegative ordinary delay, no flagged relief or metadata date conflict"
+main,Screen plus notice no later than limit and Part II B equals one
+applicable_deadline,Reserved for reviewed applicable date. Missing throughout
+days_applicable,Original date minus verified applicable deadline. Missing throughout
+extension_miss,Reviewed eligible missed extension. Missing throughout
+verified_actual,Signed original observation date. Missing throughout
+unresolved,No independent legal resolution
+confidence,"Mechanical document lead, metadata lead or supplied only"
+label_source,Local events plus calendar scenario
+prior_count,Distinct prior annual NT periods visible before current date and earlier fiscal end
+prior_known,Unique prior periods with unique matured supplied annual matches passing main
+prior_open,Prior count less prior known. Includes exclusions and uncertain links
+prior_last,Most recent qualifying proxy by notice chronology
+prior_delay,Average prior qualifying ordinary delay in days
+C,"Mean C1 through C5, strict missing rule"
+I,Mean I1 through I5
+T,One minus average late over prior known. Missing with no such records
+T_lag,Same calculation omitting last qualifying prior notice
+A1,"Average C1 C2 C3 C5 only in prespecified single-position screen, otherwise C"
+M1,Outer MinMax of the equal mean of separately normalized C T I
+B2 reliability,"One minus fitted conditional screen risk, chronological cross-fitting for B6"
+severity,Any inherited severity dictionary match. Separate binary covariate
+template,Inherited boilerplate dictionary match
+words,Natural log of one plus supplied narrative word count
+ff12,Supplied industry group for descriptive models only
+year,Calendar year of notice
+testable,One unambiguous dated nonrevised affirmative position without condition and a supplied ordered match
+provisional_met,Supplied annual date on or before testable stated target
+verified_met,Independent fulfillment reserved and empty
+captured_per_100,Cases caught per 100 notices under fractional top tenth allocation with split boundary ties

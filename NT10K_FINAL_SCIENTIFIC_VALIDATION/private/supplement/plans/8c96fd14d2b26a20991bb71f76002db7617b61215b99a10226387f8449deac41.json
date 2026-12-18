@@ -1,0 +1,74 @@
+[
+  {
+    "key": "0001337013/0001628280-24-011063",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1337013/0001628280-24-011063.txt"
+  },
+  {
+    "key": "0001337013/0001628280-24-015511",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1337013/0001628280-24-015511.txt"
+  },
+  {
+    "key": "0001572386/0001493152-22-008233",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1572386/0001493152-22-008233.txt"
+  },
+  {
+    "key": "0001572386/0001493152-22-009515",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1572386/0001493152-22-009515.txt"
+  },
+  {
+    "key": "0001383088/0001477932-22-009561",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1383088/0001477932-22-009561.txt"
+  },
+  {
+    "key": "0001383088/0001477932-23-000200",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1383088/0001477932-23-000200.txt"
+  },
+  {
+    "key": "0001424768/0001493152-23-010407",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1424768/0001493152-23-010407.txt"
+  },
+  {
+    "key": "0001424768/0001493152-23-012257",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1424768/0001493152-23-012257.txt"
+  },
+  {
+    "key": "0001449792/0001493152-24-012853",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1449792/0001493152-24-012853.txt"
+  },
+  {
+    "key": "0001449792/0001493152-24-029269",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1449792/0001493152-24-029269.txt"
+  },
+  {
+    "key": "0001514946/0001096906-22-000699",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1514946/0001096906-22-000699.txt"
+  },
+  {
+    "key": "0001514946/0001096906-22-000886",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1514946/0001096906-22-000886.txt"
+  }
+]
