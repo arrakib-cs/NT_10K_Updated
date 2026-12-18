@@ -1,5 +1,7 @@
 # How sensitive is the association to the adjustment set?
 
+**Primary result.** With supplied historical financial ranks, an interquartile increase in M1 is associated with 7.25 percentage points less delay above the supplied threshold. The within-firm sign reverses. On the same 3,154 observations the pooled slope is −0.2351 versus +0.5436 after firm and year effects. The mechanical history update is a serious rival explanation. [Primary models and feedback](PRIMARY_ECON.md) report denominators, intervals and limitations. [Tables 5–13](../output/final/exhibits/index.html#T05) show all configurations. Financial release dates are uncertified. The earlier individual cue estimates below are secondary.
+
 The primary historical estimand is the adjusted difference in the probability of the supplied delay screen between notices with and without a filing-expectation cue. An expectation cue can include hedging. The comparison is observational and conditions on supplied matches. All results are exploratory. Intervals below are pointwise 95% firm-cluster intervals in percentage points.
 
 |Model|n|Estimate and interval|
@@ -17,4 +19,4 @@ The temporal placebo associates the current cue with the most recent known prior
 
 The verified panel does not support deadline regressions, managerial performance, time-to-event estimates or competing-risk incidence. No substitution of unmatched outcomes or universal censoring dates was made. See [survival methods](SURVIVAL.md) and [risk sets](COMPETING_RISKS.md).
 
-*Evaluation 20261218T045102954265Z · [Dashboard](../output/final/dashboard.html) · [Audit](FINAL_RESEARCH_AUDIT.md)*
+*Evaluation 20261218T053714602874Z · [Dashboard](../output/final/dashboard.html) · [Audit](FINAL_RESEARCH_AUDIT.md)*

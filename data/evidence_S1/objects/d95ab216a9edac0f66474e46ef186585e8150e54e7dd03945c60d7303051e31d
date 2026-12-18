@@ -1,0 +1,179 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ MJY4IJNaG6YmXaDevo14JAiqVKywzP4vGC80YfbB7YUJB1wHh7b60X1YOT75oyB/
+ 0NlzOIWRW62vDxU6Eo+DCA==
+
+<SEC-DOCUMENT>/in/edgar/work/20000727/0001094891-00-000479/0001094891-00-000479.txt : 20000921
+<SEC-HEADER>0001094891-00-000479.hdr.sgml : 20000921
+ACCESSION NUMBER:		0001094891-00-000479
+CONFORMED SUBMISSION TYPE:	10-K/A
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20000131
+FILED AS OF DATE:		20000727
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			RESEARCH PARTNERS INTERNATIONAL INC
+		CENTRAL INDEX KEY:			0000814774
+		STANDARD INDUSTRIAL CLASSIFICATION:	 [6211
+]		IRS NUMBER:				133414302
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0131
+</COMPANY-DATA>
+
+		FILING VALUES:
+			FORM TYPE:		10-K/A
+			SEC ACT:		
+			SEC FILE NUMBER:	000-21105
+			FILM NUMBER:		679524
+</FILING-VALUES>
+
+			BUSINESS ADDRESS:	
+				STREET 1:		ONE STATE STREET PLAZA
+				STREET 2:		24TH FLOOR
+				CITY:			NEW YORK
+				STATE:			NY
+				ZIP:			10004
+				BUSINESS PHONE:		2125093800
+</BUSINESS-ADDRESS>
+
+				MAIL ADDRESS:	
+					STREET 1:		ONE STATE STREET PLAZA
+					STREET 2:		24TH FLOOR
+					CITY:			NEW YORK
+					STATE:			NY
+					ZIP:			10004
+</MAIL-ADDRESS>
+
+					FORMER COMPANY:	
+						FORMER CONFORMED NAME:	GKN HOLDING CORP
+						DATE OF NAME CHANGE:	19940617
+</FORMER-COMPANY>
+</FILER>
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-K/A
+<SEQUENCE>1
+<FILENAME>0001.txt
+<DESCRIPTION>AMENDMENT NO. 1 TO ANNUAL REPORT ON FORM 10-K
+<TEXT>
+
+
+                UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+                             Washington, D.C. 20549
+
+                                   FORM 10-K/A
+                                (Amendment No. 1)
+
+[X]  Annual report pursuant to Section 13 or 15(d) of the Securities Exchange
+     Act of 1934
+
+For the fiscal year ended January 31, 2000
+                                       or
+
+[ ] Transition report pursuant to Section 13 or 15(d) of the Securities
+    Exchange Act of 1934
+
+For the transition period from ________ to ________
+
+                         Commission file number 0-21105
+
+                      RESEARCH PARTNERS INTERNATIONAL, INC.
+             (Exact name of registrant as specified in its charter)
+
+Delaware                                                    13-3414302
+- --------                                                    ----------
+(State or other jurisdiction of                            (I.R.S. Employer
+incorporation or organization)                             Identification No.)
+
+One State Street Plaza, New York, New York                       10004
+- ------------------------------------------                       -----
+(Address of principal executive offices)                       (Zip Code)
+
+(212) 208-6500
+- ---------------
+(Registrant's telephone number, including area code)
+
+The Registrant hereby amends Exhibit 27, Financial Data Schedule BD, of its
+Annual Report on Form 10-K for the fiscal year ended January 31, 2000 as set
+forth in the attached exhibit.
+<PAGE>
+                                   SIGNATURES
+
+Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange
+Act of 1934, the registrant has duly caused this report to be signed on its
+behalf by the undersigned, thereunto duly authorized.
+
+Date:    July 26, 2000                Research Partners International, Inc.
+
+                                            /s/ Robert M. Rosenberg
+                                      By:___________________________________
+                                            Robert M. Rosenberg
+                                            Chief Financial Officer
+
+
+
+
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-27
+<SEQUENCE>2
+<FILENAME>0002.txt
+<DESCRIPTION>FINANCIAL DATA SCHEDULE BD
+<TEXT>
+
+<TABLE> <S> <C>
+
+
+<ARTICLE>                                     BD
+
+<S>                                                 <C>
+<PERIOD-TYPE>                                          12-MOS
+<FISCAL-YEAR-END>                                 JAN-31-2000
+<PERIOD-END>                                      JAN-31-2000
+<CASH>                                              7,747,000
+<RECEIVABLES>                                      12,216,000
+<SECURITIES-RESALE>                                         0
+<SECURITIES-BORROWED>                                       0
+<INSTRUMENTS-OWNED>                                 5,273,000
+<PP&E>                                              2,529,000
+<TOTAL-ASSETS>                                     42,200,000
+<SHORT-TERM>                                                0
+<PAYABLES>                                                  0
+<REPOS-SOLD>                                                0
+<SECURITIES-LOANED>                                         0
+<INSTRUMENTS-SOLD>                                  1,677,000
+<LONG-TERM>                                                 0
+<PREFERRED-MANDATORY>                                       0
+<PREFERRED>                                                 0
+<COMMON>                                                1,000
+<OTHER-SE>                                         26,950,000
+<TOTAL-LIABILITY-AND-EQUITY>                       42,200,000
+<TRADING-REVENUE>                                   6,582,000
+<INTEREST-DIVIDENDS>                                1,588,000
+<COMMISSIONS>                                      48,211,000
+<INVESTMENT-BANKING-REVENUES>                       3,192,000
+<FEE-REVENUE>                                       3,264,000
+<INTEREST-EXPENSE>                                          0
+<COMPENSATION>                                     38,386,000
+<INCOME-PRETAX>                                    10,744,000
+<INCOME-PRE-EXTRAORDINARY>                                  0
+<EXTRAORDINARY>                                             0
+<CHANGES>                                                   0
+<NET-INCOME>                                        4,855,000
+<EPS-BASIC>                                            0.57
+<EPS-DILUTED>                                            0.56
+
+
+</TABLE>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

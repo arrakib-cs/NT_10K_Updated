@@ -1,0 +1,563 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ TbNLMFID+8sLvOJ+t+dhj5ZXxyCuFLXYdO2odWCSS1zX102LCAQB45GHr28YLVCo
+ hPmHpnjoLIptPXr4yh/IwA==
+
+<SEC-DOCUMENT>0001017951-05-000431.txt : 20050928
+<SEC-HEADER>0001017951-05-000431.hdr.sgml : 20050928
+<ACCEPTANCE-DATETIME>20050928154003
+ACCESSION NUMBER:		0001017951-05-000431
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20050630
+FILED AS OF DATE:		20050928
+DATE AS OF CHANGE:		20050928
+EFFECTIVENESS DATE:		20050928
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			HOST AMERICA CORP
+		CENTRAL INDEX KEY:			0000809012
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-EATING PLACES [5812]
+		IRS NUMBER:				061168423
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0630
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-16196
+		FILM NUMBER:		051108094
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2 BROADWAY
+		CITY:			HAMDEN
+		STATE:			CT
+		ZIP:			06518
+		BUSINESS PHONE:		2032484100
+
+	MAIL ADDRESS:	
+		STREET 1:		2 BROADWAY
+		CITY:			HAMDEN
+		STATE:			CT
+		ZIP:			06518
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	UNIVERSITY DINING SERVICES INC
+		DATE OF NAME CHANGE:	19961221
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>ntk_0605.htm
+<DESCRIPTION>FORM 12B-25 FOR FORM 10-K DATED JUNE 30, 2005
+<TEXT>
+<html>
+<head>
+<title>Host America Corporation Form 12b-25 for Form 10-K dated June 30, 2005</title>
+</head>
+<body>
+<div>
+<div><font size="3" face="Times New Roman"></font>
+<hr size="3" width="100%" noshade color="black" align="left" />
+</div>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="3" face="Times New Roman">U.S. SECURITIES AND EXCHANGE COMMISSION<br />
+WASHINGTON, D.C. 20549</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="5" face="Times New Roman">FORM 12b-25</font></b></p>
+
+<p><font size="1" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="3" face="Times New Roman">Commission File Number&nbsp;&nbsp;</font></b> <b><font size="2">0-16196</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<div align="center"><font size="3" face="Times New Roman"></font>
+<hr size="1" width="17%" noshade color="black" align="center" />
+</div>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="3" face="Times New Roman">NOTIFICATION OF LATE FILING</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<div align="center">
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td></td>
+<td valign="bottom"></td>
+<td></td>
+<td valign="bottom"></td>
+<td></td>
+<td valign="bottom"></td>
+<td></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">(Check&nbsp;One):</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" face="Wingdings">x</font><font size="2">&nbsp;&nbsp;Form 10-K and Form 10-KSB</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Form 20-F</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Form 11-K</font></p>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Form 10-Q and Form 10-QSB</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Form N-SAR</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+</tr>
+</table>
+</div>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">For Period Ended:&nbsp;&nbsp;<u>June&nbsp;30, 2005</u></font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Transition Report on Form 10-K<br />
+</font><font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Transition Report on Form 20-F<br />
+</font> <font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Transition Report on Form 11-K<br />
+</font> <font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Transition Report on Form 10-Q<br />
+</font> <font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;Transition Report on Form N-SAR<br />
+ For the Transition Period Ended:</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><b><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nothing in this form shall be construed to imply that the Commission has verified any information contained herein.</font></b></p>
+
+<p><b><font size="2" face="Times New Roman"></font></b></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If the notification relates to a portion of the filing checked above, identify the Item(s) to which the notification
+relates:</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="2" face="Times New Roman">PART I<br />
+ REGISTRANT INFORMATION</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="5" face="Times New Roman">Host America Corporation<br />
+</font></b><font size="2">Full Name of Registrant</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><font size="3" face="Times New Roman">__________________________________<br />
+</font><font size="2">Former name if applicable</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="3" face="Times New Roman">Two Broadway<br />
+</font></b><font size="2">Address of principal executive office (Street and number)</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="3" face="Times New Roman">Hamden, Connecticut&nbsp; 06518<br />
+</font></b><font size="2">City, State and Zip Code</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<div><font size="3" face="Times New Roman"></font>
+<hr size="3" width="100%" noshade color="black" align="left" />
+</div>
+
+<font size="3" face="Times New Roman"><br clear="all" />
+</font>
+
+<div align="center"><font size="3" face="Times New Roman"></font>
+<hr size="3" width="100%" noshade color="#999999" align="center" />
+</div>
+
+<p align="center"><b><font size="2" face="Times New Roman">PART II<br />
+ RULE 12b-25(b) AND (c)</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule
+12b-25(b), the following should be completed. (Check box if appropriate)</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<div align="center">
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td></td>
+<td valign="bottom"></td>
+<td></td>
+<td valign="bottom"></td>
+<td></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">[X]</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p align="right"><font size="2" face="Times New Roman">(a)</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" face="Times New Roman">The reason described in reasonable detail in Part III of this form could not be eliminated without unreasonable effort or expense;</font></p>
+</td>
+</tr>
+
+<tr height="16">
+<td height="16"></td>
+<td colspan="2" height="16"></td>
+<td colspan="2" height="16"></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">[X]</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p align="right"><font size="2" face="Times New Roman">(b)</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" face="Times New Roman">The subject annual report, semi-annual report, transition report on Form 10-K, Form 20-F, Form 11-K, Form N-SAR or Form N-CSR, or portion thereof, will be filed on or before the fifteenth calendar day following the prescribed
+due date; or the subject quarterly report or transition report on Form 10-Q, or portion thereof, will be filed on or before the fifth calendar day following the prescribed due date; and</font></p>
+</td>
+</tr>
+
+<tr height="16">
+<td height="16"></td>
+<td colspan="2" height="16"></td>
+<td colspan="2" height="16"></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">[&nbsp;&nbsp;&nbsp;]</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p align="right"><font size="2" face="Times New Roman">(c)</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" face="Times New Roman">The accountant&rsquo;s statement or other exhibit required by Rule 12b-25(c) has been attached if applicable.</font></p>
+</td>
+</tr>
+</table>
+</div>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="2" face="Times New Roman">PART III<br />
+ NARRATIVE</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; State below in reasonable detail the reasons why Form 10-K, 20-F, 11K, 10-Q, N-SAR, N-CSR, or the transition report portion thereof
+could not be filed within the prescribed period. (Attach extra sheets if needed.)</font></p>
+
+<p><font size="2" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Host America Corporation requires additional time to prepare its annual report on Form 10-K in light of the following:</font></p>
+
+<p><font size="2" face="Times New Roman"></font></p>
+
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">Management has dedicated a substantial amount of time and resources to the pending SEC investigation, the NASDAQ delisting process, class action lawsuits and the investigation by a special committee of the board of directors
+relating to these matters.</font></p>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top"></td>
+<td valign="top"></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">The president and chief executive officer has been placed on administrative leave and is unavailable to assist the Company in the disclosure of material events which have occurred during the fiscal year and the preparation of
+the Form 10-K.</font></p>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top"></td>
+<td valign="top"></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">Management is investigating and evaluating its disclosure policies and procedures with respect to the business, litigation, intellectual property and related party transactions involving its energy management
+subsidiary.</font></p>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top"></td>
+<td valign="top"></td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">Management is evaluating the adequacy of its internal policies and procedures at the parent corporation level.</font></p>
+</td>
+</tr>
+</table>
+
+<p><font size="2" face="Times New Roman"></font></p>
+
+<p align="center"><b><font size="2" face="Times New Roman">PART IV<br />
+ OTHER INFORMATION</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">(1)&nbsp;&nbsp;&nbsp;&nbsp;Name and telephone number of person to contact in regard to this notification</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<div align="center">
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">David Murphy</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p align="right"><font size="2" face="Times New Roman">203&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;248-4100</font></p>
+</td>
+</tr>
+
+<tr>
+<td colspan="5" valign="bottom">
+<div align="center"><font size="3" face="Times New Roman"></font>
+<hr size="1" width="100%" noshade color="black" align="center" />
+</div>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">(Name)</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p align="right"><font size="2" face="Times New Roman">(Area Code)</font></p>
+</td>
+<td valign="bottom">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="bottom">
+<p><font size="2" face="Times New Roman">(Telephone Number)</font></p>
+</td>
+</tr>
+</table>
+</div>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">(2)</font></p>
+</td>
+<td valign="top">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">Have all other periodic reports required under section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for such shorter period that the
+registrant was required to file such report(s) been filed? If the answer is no, identify report(s).&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font> <font size="2" face="Wingdings">x</font><font size=
+"2">&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font> <font size="2" color="black" face="Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;No</font></p>
+</td>
+</tr>
+</table>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<font size="2" face="Times New Roman"><br clear="all" />
+</font>
+
+<div align="center"><font size="3" face="Times New Roman"></font>
+<hr size="3" width="100%" noshade color="#999999" align="center" />
+</div>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">(3)</font></p>
+</td>
+<td valign="top">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><font size="2" face="Times New Roman">Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion
+thereof?&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font> <font size="2" face="Wingdings">x</font><font size="2">&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font> <font size="2" color="black" face=
+"Wingdings">&uml;</font><font size="2">&nbsp;&nbsp;No</font></p>
+</td>
+</tr>
+</table>
+
+<p><font size="2" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">If so: attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made.</font></p>
+
+<p><font size="2" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Host has incurred additional costs in the 2005 fiscal year with relation to the interest and amortization of debt discounts and
+deferred financing charges from the Laurus debt.&nbsp; Additionally, Host has recorded the net loss on sale of a discontinued segment.&nbsp; These charges have negatively impacted the net loss for fiscal 2005 as compared to fiscal 2004.</font></p>
+
+<p><font size="2" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Specifically, interest expense increased $529,000, debt discount amortization increased $709,000, deferred financing costs increased
+$568,000 and the loss on sale of the discontinued segment was $664,000.</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="3" face="Times New Roman">&nbsp;</font></p>
+
+<p align="center"><b><font size="3" face="Times New Roman">Host America Corporation</font></b></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<p><font size="2" face="Times New Roman">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Has caused this notification to be signed on its behalf by the undersigned thereunto duly authorized.</font></p>
+
+<p><font size="3" face="Times New Roman"></font></p>
+
+<div align="center">
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td valign="top">
+<p><font size="2" face="Times New Roman">Date&nbsp;&nbsp;&nbsp;&nbsp;September&nbsp;28, 2005</font></p>
+</td>
+<td valign="top">
+<p><font size="3" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top">
+<p align="right"><font size="2" face="Times New Roman">By</font></p>
+</td>
+<td valign="top">
+<p><font size="1" face="Times New Roman">&nbsp;</font></p>
+</td>
+<td valign="top">
+<p><u><font size="2" face="Times New Roman">/</font></u><u><font size="1">S</font></u><u><font size="2">/&nbsp;&nbsp;&nbsp;&nbsp;David J.
+Murphy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />
+</font></u> <font size="2">Executive Vice President, Chief Financial<br />
+ and Accounting Officer</font></p>
+</td>
+</tr>
+</table>
+</div>
+
+<p><font size="3" face="Times New Roman"></font></p>
+</div>
+</body>
+</html>
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "0001772028/0001104659-23-053138",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1772028/0001104659-23-053138.txt"
+  },
+  {
+    "key": "0001807887/0001493152-24-034224",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1807887/0001493152-24-034224.txt"
+  },
+  {
+    "key": "0001807887/0001493152-24-036018",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1807887/0001493152-24-036018.txt"
+  },
+  {
+    "key": "0001829311/0001683168-25-002276",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1829311/0001683168-25-002276.txt"
+  },
+  {
+    "key": "0001936756/0001199835-25-000320",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1936756/0001199835-25-000320.txt"
+  }
+]

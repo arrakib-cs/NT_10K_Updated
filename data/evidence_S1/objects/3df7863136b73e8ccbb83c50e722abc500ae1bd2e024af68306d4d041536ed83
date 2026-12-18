@@ -1,0 +1,535 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ FBCqyLyOmJ4Ke2cycy1ojkpnN0ORAnLP7XNyTd3ME8UwDQKMdNLeI0S+8hhYoy4d
+ hP7UDbdNcJznOPlQ7u7GgQ==
+
+<SEC-DOCUMENT>0001047469-03-011537.txt : 20030401
+<SEC-HEADER>0001047469-03-011537.hdr.sgml : 20030401
+<ACCEPTANCE-DATETIME>20030401165208
+ACCESSION NUMBER:		0001047469-03-011537
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20021231
+FILED AS OF DATE:		20030401
+EFFECTIVENESS DATE:		20030401
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			FISCHER IMAGING CORP
+		CENTRAL INDEX KEY:			0000750901
+		STANDARD INDUSTRIAL CLASSIFICATION:	X-RAY APPARATUS & TUBES & RELATED IRRADIATION APPARATUS [3844]
+		IRS NUMBER:				362756787
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-19386
+		FILM NUMBER:		03634814
+
+	BUSINESS ADDRESS:	
+		STREET 1:		12300 N GRANT ST
+		CITY:			DENVER
+		STATE:			CO
+		ZIP:			80241
+		BUSINESS PHONE:		3034526800
+
+	MAIL ADDRESS:	
+		STREET 1:		12300 NORTH GRANT STREET
+		CITY:			DENVER
+		STATE:			CO
+		ZIP:			80241
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>a2107349znt10-k.htm
+<DESCRIPTION>NT 10-K
+<TEXT>
+<HTML>
+<HEAD>
+
+</HEAD>
+<BODY BGCOLOR="#FFFFFF" LINK=BLUE  VLINK=PURPLE>
+<BR>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="25%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%" ALIGN="CENTER"><BR><FONT SIZE=3><B>UNITED STATES<BR>
+SECURITIES AND EXCHANGE COMMISSION<BR> </B></FONT><FONT SIZE=2><B>Washington, D.C. 20549<BR>
+<BR>
+FORM 12b-25<BR>
+<BR>
+NOTIFICATION OF LATE FILING<BR>
+SEC FILE NUMBER<BR>
+0-19386<BR>
+CUSIP NUMBER<BR>
+337719108<BR> </B></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><B><BR>&nbsp;</B></FONT></TD>
+<TD WIDTH="25%"><FONT SIZE=2><B><BR>
+&nbsp;</B></FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2><BR>
+(CHECK&nbsp;ONE):</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#253;</FONT>&nbsp;Form&nbsp;10-K</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;20-F</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;11-K</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;10-Q</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;N-SAR</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5 VALIGN="TOP"><FONT SIZE=2>For Period Ended: DECEMBER 31, 2002</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=3 VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 10-K</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 20-F</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 11-K</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 10-Q</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form N-SAR</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="16%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5 VALIGN="TOP"><FONT SIZE=2>For the Transition Period Ended:</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=3 VALIGN="TOP"><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 ALIGN="CENTER" VALIGN="TOP"><FONT SIZE=2><B>READ INSTRUCTION (ON BACK PAGE) BEFORE PREPARING FORM. PLEASE PRINT OR TYPE.<BR>
+NOTHING IN THIS FORM SHALL BE CONSTRUED TO IMPLY THAT THE COMMISSION HAS<BR>
+VERIFIED ANY INFORMATION CONTAINED HEREIN.</B></FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2>If the notification relates to a portion of the filing checked above, identify the Item(s) to which the notification relates:</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+<BR></FONT>
+<HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><BR><FONT SIZE=2><B>PART I &#151; REGISTRANT INFORMATION<BR> </B></FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+FISCHER IMAGING CORPORATION</FONT><HR NOSHADE><FONT SIZE=2> Full Name of Registrant</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+N/A</FONT><HR NOSHADE><FONT SIZE=2> Former Name if Applicable</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+12300 NORTH GRANT STREET</FONT><HR NOSHADE><FONT SIZE=2> Address of Principal Executive Office (Street and Number)</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+DENVER, COLORADO 80241</FONT><HR NOSHADE><FONT SIZE=2> City, State and Zip Code<BR></FONT>
+</TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2><B>PART II &#151; RULES 12b-25(b) AND (c)  </B></FONT></P>
+
+<P><FONT SIZE=2>If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule 12b-25(b), the following should be completed.
+(Check box if appropriate) </FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="84%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="5%" ALIGN="CENTER"><FONT SIZE=2><FONT FACE="WINGDINGS">&#253;</FONT></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="12%" ALIGN="CENTER"><FONT SIZE=2>(a)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="79%"><FONT SIZE=2>The reasons described in reasonable detail in Part III of this form could not be eliminated without unreasonable effort or expense;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="5%" ALIGN="CENTER"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="12%" ALIGN="CENTER"><FONT SIZE=2>(b)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="79%"><FONT SIZE=2>The subject annual report, semi-annual report, transition report on Form 10-K, Form 20-F, 11-K or Form N-SAR, or portion thereof, will be filed on or before the fifteenth calendar day following the prescribed due date; or
+the subject quarterly report of transition report on Form 10-Q, or portion thereof will be filed on or before the fifth calendar day following the prescribed due date; and</FONT></TD>
+</TR>
+</TABLE>
+<!-- insert table folio -->
+<HR NOSHADE>
+<!-- ZEQ.=1,SEQ=1,EFW="2107349",CP="FISCHER IMAGING CORPORATION",DN="1",CHK=171531,FOLIO='blank',FILE='DISK008:[03DEN2.03DEN1502]MA1502A.;10',USER='MBRADT',CD=';1-APR-2003;15:05' -->
+<!-- end of table folio -->
+<TABLE WIDTH="84%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="5%" ALIGN="CENTER"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="12%" ALIGN="CENTER"><FONT SIZE=2>(c)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="79%"><FONT SIZE=2>The accountant's statement or other exhibit required by Rule 12b-25(c) has been attached if applicable.</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2><B>PART III &#151; NARRATIVE  </B></FONT></P>
+
+<P><FONT SIZE=2>State below in reasonable detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, N-SAR, or the transition report or portion thereof, could not be filed within the prescribed time
+period. </FONT></P>
+
+<P><FONT SIZE=2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The
+Registrant cannot file its Form&nbsp;10-K within the prescribed time period because it has not yet completed its annual financial statements and is engaged in a review being
+conducted by the Registrant in conjunction with Ernst &amp; Young LLP, which replaced Arthur Andersen LLP in mid-2002 as the Registrant's independent auditors. The Registrant's review is focused on
+revenue recognition timing issues as well as re-work and warranty inventory matters and related vendor receivables. Other areas of review may develop as well. </FONT></P>
+
+<P><FONT SIZE=2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Based
+on its preliminary findings, the Registrant believes it will be necessary to restate its financial statements for the first three quarters of 2002 and the years ended December 31,
+2001 and 2000. The Registrant has asked Ernst &amp; Young LLP to undertake re-audits of the Registrant's financial statements for 2001 and 2000 since Arthur Andersen LLP has ceased operations. </FONT></P>
+
+<P ALIGN="RIGHT"><FONT SIZE=2>(ATTACH
+EXTRA SHEETS IF NEEDED)<BR>
+SEC 1344 (2/11/2002) </FONT></P>
+
+<HR NOSHADE>
+<!-- ZEQ.=2,SEQ=2,EFW="2107349",CP="FISCHER IMAGING CORPORATION",DN="1",CHK=414034,FOLIO='blank',FILE='DISK008:[03DEN2.03DEN1502]MA1502A.;10',USER='MBRADT',CD=';1-APR-2003;15:05' -->
+
+<P><FONT SIZE=2><B>PART IV &#151; OTHER INFORMATION  </B></FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>(1)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>Name and telephone number of person to contact in regard to this notification</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%" ALIGN="CENTER"><FONT SIZE=2>STEPHEN G. BURKE</FONT><HR NOSHADE><FONT SIZE=2> (Name)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%" ALIGN="CENTER"><FONT SIZE=2>303</FONT><HR NOSHADE><FONT SIZE=2> (Area Code)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%" ALIGN="CENTER"><FONT SIZE=2>452-6800</FONT><HR NOSHADE><FONT SIZE=2> (Telephone Number)</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>(2)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for such shorter period that
+the registrant was required to file such report(s) been filed? If answer is no, identify report(s).</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT> Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT FACE="WINGDINGS">&#253;</FONT> No</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>The Registrant's Quarterly Report on Form&nbsp;10-Q for the period ended June&nbsp;30, 2002 was filed after the deadline.</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD COLSPAN=5><BR><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>(3)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion
+thereof? If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made.</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><FONT FACE="WINGDINGS">&#253;</FONT> Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT FACE="WINGDINGS">&#111;</FONT> No</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>The Registrant's review of the accounting matters is not sufficiently complete to identify the extent of changes in results of operations in 2002 compared to the prior year's results of operations, although significant
+changes could be reflected.</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD COLSPAN=5><BR><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%" ALIGN="CENTER"><FONT SIZE=2>FISCHER IMAGING CORPORATION</FONT><HR NOSHADE><FONT SIZE=2> (Name of Registrant as Specified in Charter)<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2>has
+caused this notification to be signed on its behalf by the undersigned hereunto duly authorized. </FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="5%"><FONT SIZE=2><BR>
+Date</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="20%"><FONT SIZE=2><BR>
+04/01/03</FONT></TD>
+<TD WIDTH="5%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+By</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="61%"><FONT SIZE=2><BR>
+/s/ STEPHEN G. BURKE</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="5%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="20%"><HR NOSHADE></TD>
+<TD WIDTH="5%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="61%"><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="5%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="20%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="5%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="61%"><FONT SIZE=2>Chief Financial Officer</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2>INSTRUCTION: The form may be signed by an executive officer of the registrant or by any other duly authorized representative. The name and title of the person signing the form
+shall be typed or printed beneath the signature. If the statement is signed on behalf of the registrant by an authorized representative (other than an executive officer), evidence of the
+representative's authority to sign on behalf of the registrant shall be filed with the form. </FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<DIV ALIGN="CENTER"><TABLE WIDTH="81%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="18%" ALIGN="CENTER"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><HR NOSHADE></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><FONT SIZE=2><B>ATTENTION</B></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><HR NOSHADE></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+</TABLE></DIV>
+<!-- end of user-specified TAGGED TABLE -->
+
+<P ALIGN="CENTER"><FONT SIZE=2><B> INTENTIONAL MISSTATEMENTS OR OMISSIONS OF FACT<BR>
+CONSTITUTE FEDERAL CRIMINAL VIOLATIONS<BR>
+(SEE 18 U.S.C. 1001).  </B></FONT></P>
+
+<HR NOSHADE>
+<P ALIGN="CENTER"><FONT SIZE=2><B>GENERAL INSTRUCTIONS  </B></FONT></P>
+
+<DL compact>
+<DT style='margin-bottom:-11pt;'><FONT SIZE=2>1.</FONT></DT><DD><FONT SIZE=2>This
+form is required by Rule 12b-25 (17 CFR 240.12b-25) of the General Rules and Regulations under the Securities Exchange Act of 1934.
+<BR><BR></FONT></DD><DT style='margin-bottom:-11pt;'><FONT SIZE=2>2.</FONT></DT><DD><FONT SIZE=2>One
+signed original and four conformed copies of this form and amendments thereto must be completed and filed with the Securities and Exchange Commission, Washington, D.C. 20549, in
+accordance with Rule 0-3 of the General Rules and Regulations under the Act. The information contained in or filed with the form will be made a matter of public record in the Commission files.
+<BR><BR></FONT></DD><DT style='margin-bottom:-11pt;'><FONT SIZE=2>3.</FONT></DT><DD><FONT SIZE=2>A
+manually signed copy of the form and amendments thereto shall be filed with each national securities exchange on which any class of securities of the registrant is registered.
+<BR><BR></FONT></DD><DT style='margin-bottom:-11pt;'><FONT SIZE=2>4.</FONT></DT><DD><FONT SIZE=2>Amendments
+to the notifications must also be filed on form 12b-25 but need not restate information that has been correctly furnished. The form shall be clearly identified as an amended
+notification.
+<BR><BR></FONT></DD><DT style='margin-bottom:-11pt;'><FONT SIZE=2>5.</FONT></DT><DD><FONT SIZE=2>ELECTRONIC
+FILERS. This form shall not be used by electronic filers unable to timely file a report solely due to electronic difficulties. Filers unable to submit a report within the
+time period prescribed due to difficulties in electronic filing should comply with either Rule 201 or Rule 202 of Regulation S-T (Section 232.201 or Section 232.202 of this chapter) or apply for an
+adjustment in filing date pursuant to Rule 13(b) of Regulation S-T (Section 232.13(b) of this chapter). </FONT></DD></DL>
+<HR NOSHADE>
+<!-- ZEQ.=3,SEQ=3,EFW="2107349",CP="FISCHER IMAGING CORPORATION",DN="1",CHK=373898,FOLIO='blank',FILE='DISK008:[03DEN2.03DEN1502]MA1502A.;10',USER='MBRADT',CD=';1-APR-2003;15:05' -->
+<!-- THIS IS THE END OF A COMPOSITION COMPONENT -->
+<BR>
+<!-- SEQ=,FILE='QUICKLINK',USER=DTAYLOR,SEQ=,EFW="2107349",CP="FISCHER IMAGING CORPORATION",DN="1" -->
+<!-- TOCEXISTFLAG -->
+</BODY>
+</HTML>
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

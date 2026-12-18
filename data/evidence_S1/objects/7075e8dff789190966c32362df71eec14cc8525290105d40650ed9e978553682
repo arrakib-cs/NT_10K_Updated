@@ -1,0 +1,178 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ TueclVQhm8EXqOUgMCFJc5j3aOE+3Ywy85jAuGBcptfjWVG4kRYKV+pAE9P3n70W
+ cO3uMPBBmOKp5qF7oo3PLQ==
+
+<SEC-DOCUMENT>0001137050-09-000150.txt : 20090629
+<SEC-HEADER>0001137050-09-000150.hdr.sgml : 20090629
+<ACCEPTANCE-DATETIME>20090629144719
+ACCESSION NUMBER:		0001137050-09-000150
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20090331
+FILED AS OF DATE:		20090629
+DATE AS OF CHANGE:		20090629
+EFFECTIVENESS DATE:		20090629
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			eCrypt Technologies, Inc.
+		CENTRAL INDEX KEY:			0001449574
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+		IRS NUMBER:				320201472
+		STATE OF INCORPORATION:			CO
+		FISCAL YEAR END:			0331
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-53489
+		FILM NUMBER:		09915571
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2129 - 4951 NETARTS HWY W
+		CITY:			TILLAMOOK
+		STATE:			OR
+		ZIP:			97141
+		BUSINESS PHONE:		866.241.6868
+
+	MAIL ADDRESS:	
+		STREET 1:		2129 - 4951 NETARTS HWY W
+		CITY:			TILLAMOOK
+		STATE:			OR
+		ZIP:			97141
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>form12b2510k_2009.htm
+<TEXT>
+<!doctype html public "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>UNITED STATES</TITLE>
+<META NAME="author" CONTENT="gloriac">
+<META NAME="date" CONTENT="02/24/2009">
+</HEAD>
+<BODY style="line-height:12pt; font-family:Times New Roman; font-size:10pt; color:#000000">
+<DIV style="width:624px"><P style="line-height:14pt; margin:0px; font-size:12pt" align=center><B>UNITED STATES</B></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center><B>SECURITIES AND EXCHANGE COMMISSION</B></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center><B>Washington, D.C. 20549</B></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>Form 12b-25</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>NOTIFICATION OF LATE FILING</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>(Check one) </P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify><U>X &nbsp;</U>Form 10-K &nbsp;&nbsp;__Form 20-F &nbsp;__Form 11-K <B>&nbsp;__</B>Form 10-Q &nbsp;_Form N-SAR __Form N-CSR </P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>For quarter ended: &nbsp;March 31, 2009</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>( &nbsp;&nbsp;) Transition Report on Form 10-K</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>( &nbsp;&nbsp;) Transition Report on Form 20-F</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>( &nbsp;&nbsp;) Transition Report on Form 11-K</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>( &nbsp;&nbsp;) Transition Report on Form 10-Q</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>( &nbsp;&nbsp;) Transition Report on Form N-SAR</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>For the Transition Period Ended: ___________.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>Nothing in this form shall be construed to imply that the Commission has verified any information contained herein.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>If the notification relates to a portion of the filing checked above, identify the item(s) to which the notification relates: __________.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify>PART I - REGISTRANT INFORMATION</P>
+<P style="margin:0px" align=center><BR></P>
+<P style="line-height:18pt; margin-top:8.867px; margin-bottom:8.867px; font-size:16pt" align=center><B>eCrypt Technologies, Inc.</B></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>Full name of registrant</P>
+<P style="margin:0px" align=center><BR></P>
+</DIV><TABLE style="font-size:10pt" cellspacing=0><TR height=0 style="font-size:0"><TD width=247.133></TD><TD width=162.2></TD><TD width=220.667></TD></TR>
+<TR><TD valign=top width=247.133><P style="line-height:14pt; margin:0px; font-size:12pt" align=center>Colorado</P>
+</TD><TD valign=top width=162.2><P style="line-height:14pt; margin:0px; font-size:12pt" align=center>000-53489</P>
+</TD><TD valign=top width=220.667><P style="line-height:13pt; margin:0px; font-size:11pt" align=center><B>32-0201472</B></P>
+</TD></TR>
+<TR><TD valign=top width=247.133><P style="line-height:14pt; margin:0px; font-size:12pt" align=center>(State or other jurisdiction of incorporation)</P>
+</TD><TD valign=top width=162.2><P style="line-height:14pt; margin:0px; font-size:12pt" align=center>(Commission File Number)</P>
+</TD><TD valign=top width=220.667><P style="line-height:14pt; margin:0px; font-size:12pt" align=center>(IRS Employer Identification Number)</P>
+</TD></TR>
+<TR><TD valign=top width=630 colspan=3><P style="line-height:14pt; margin:0px; padding-left:7.2px; font-size:12pt" align=center>4750 Table Mesa Dr.</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>Boulder CO, 80305</P>
+</TD></TR>
+<TR><TD valign=top width=630 colspan=3><P style="line-height:14pt; margin:0px; font-size:12pt" align=center>Address of Principal Executive Office</P>
+</TD></TR>
+</TABLE>
+<DIV style="width:624px"><P style="margin:0px" align=center><BR></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">PART II - RULES 12b-25(b) AND (c)</P>
+<P style="margin:0px"><BR>
+<BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:13pt; margin:0px; padding-right:24px; font-size:11pt" align=center>- 1 -</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; page-break-before:always"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule 12b-25(b), the following should be completed. &nbsp;(Check box if appropriate) </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">( &nbsp;) a. The reasons described in reasonable detail in Part III of this form could not be eliminated without unreasonable effort or expense; </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">(X) b. The subject annual report, semi-annual report, transition on Form 10-K, &nbsp;Form 20-F, &nbsp;Form 11-K, Form N-SAR or Form N-CSR or portion thereof, will be filed on or before the fifteenth calendar day following &nbsp;the &nbsp;prescribed &nbsp;due date; &nbsp;or the subject quarterly &nbsp;report or &nbsp;transition report on Form 10-Q or subject distribution report on Form 10-D, or portion &nbsp;thereof, will be filed on or before the fifth calendar day following the prescribed due date; and &nbsp;</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">( &nbsp;&nbsp;) c. The accountant's statement or other exhibit required by Rule 12b- 25(c) has been attached if applicable. </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">PART III - NARRATIVE </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">State below in reasonable detail the reasons why the Forms 10-K, 20-F, 11-K, 10-Q, N-SAR, N-CSR or the transition report or portion thereof, could not be filed within the prescribed time period: </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">The review of the financial statements has not yet been completed.</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">PART IV - OTHER INFORMATION </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">(1) Name and telephone number of person to contact in regard to this notification:</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Brad Lever</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">866.241.6868</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Area Code and Phone Number </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">(2) Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports) been filed? &nbsp;If answer is no, identify report(s). &nbsp;(X) Yes &nbsp;( &nbsp;) No </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">(3) Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion thereof? &nbsp;&nbsp;( &nbsp;) Yes &nbsp;&nbsp;&nbsp;(<B>X</B>) No </P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made. </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:13pt; margin:0px; padding-right:24px; font-size:11pt" align=center>- 2 -</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:18pt; margin-top:8.867px; margin-bottom:8.867px; font-size:16pt; page-break-before:always" align=center><B>eCrypt Technologies, Inc.</B></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>&nbsp;(Name of Registrant as Specified in Charter)</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Has caused this notification to be signed on its behalf by the undersigned hereunto duly authorized. </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">By: /s/ Brad Lever, Chief Executive Officer</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">&nbsp;</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Date: &nbsp;June 29, 2009</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:13pt; margin:0px; padding-right:24px; font-size:11pt" align=center>- 3 -</P>
+<P style="margin:0px"><BR></P>
+</DIV></BODY>
+<!-- EDGAR Validation Code: 3D8B23C8 -->
+</HTML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

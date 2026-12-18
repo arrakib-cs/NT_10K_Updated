@@ -93,6 +93,9 @@ def build():
             row['validation_result']='The original crosswalk lacks CIKs. See verification/coverage.csv for separate candidate and reviewed coverage.'
         if i in [4,54]:
             row['scientific_consequence']='The matched extract and the independent notice index use different sampling units. Neither alone identifies issuer incidence.'
+        if i in (3,10,11,12,14,15,16,31,35,41,45,46,47,48):
+            row['implemented_correction']+=' Equal-weight M1, strictly earlier mature proxy history, separate component and overlap checks. Market-file score version audited separately.'
+            row['validation_result']+=' See output/audit/primary for archive arithmetic, matched comparisons and within-firm feedback diagnostics. No verified Trust claim.'
         if i==44:
             row['validation_result']='Focused source comparison supplemented the broader reading register. Numeric external benchmarks were not imported.'
         if row['status'] not in {'FIXED_AND_VERIFIED','PARTIALLY_RESOLVED','BLOCKED_HUMAN_VALIDATION','BLOCKED_RESEARCH_DECISION','BLOCKED_DATA_REQUIRED'}:

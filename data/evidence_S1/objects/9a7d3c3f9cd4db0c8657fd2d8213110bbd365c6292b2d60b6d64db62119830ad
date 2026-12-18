@@ -1,0 +1,184 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ F1V9BugLKIbUiIpNsavFV3sT6xYrWnr1GOr5qI8ckCZv74SkkMGmOJEUxotTf+pz
+ QMYCGIku0bpxFMxwLwmj9Q==
+
+<SEC-DOCUMENT>0001054274-06-000015.txt : 20060331
+<SEC-HEADER>0001054274-06-000015.hdr.sgml : 20060331
+<ACCEPTANCE-DATETIME>20060331163550
+ACCESSION NUMBER:		0001054274-06-000015
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20060331
+FILED AS OF DATE:		20060331
+DATE AS OF CHANGE:		20060331
+EFFECTIVENESS DATE:		20060331
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			HEPALIFE TECHNOLOGIES INC
+		CENTRAL INDEX KEY:			0001054274
+		STANDARD INDUSTRIAL CLASSIFICATION:	SURGICAL & MEDICAL INSTRUMENTS & APPARATUS [3841]
+		IRS NUMBER:				582349413
+		STATE OF INCORPORATION:			FL
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-29819
+		FILM NUMBER:		06729405
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1628 WEST 1ST AVENUE
+		STREET 2:		UNIT 216
+		CITY:			VANCOUVER
+		STATE:			A1
+		ZIP:			V6J 1G1
+		BUSINESS PHONE:		800-518-4879
+
+	MAIL ADDRESS:	
+		STREET 1:		1628 WEST 1ST AVE
+		STREET 2:		UNIT 216
+		CITY:			VANCOUVER
+		STATE:			A1
+		ZIP:			V6J 1G1
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ZETA CORP
+		DATE OF NAME CHANGE:	20030219
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ZETA CORP /CA
+		DATE OF NAME CHANGE:	20000303
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>nt10k2005hplf.htm
+<TEXT>
+<!doctype html public "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>UNITED STATES </TITLE>
+<META NAME="author" CONTENT="Bill S. Mann">
+<META NAME="date" CONTENT="03/30/2006">
+</HEAD>
+<BODY style="line-height:12pt; font-family:Times New Roman; font-size:10pt; color:#000000">
+<P style="line-height:16pt; margin:0pt; font-size:14pt" align=center><FONT FACE="Times New Roman" COLOR=#000000><B>UNITED STATES </B></FONT></P>
+<P style="line-height:16pt; margin:0pt; font-size:14pt" align=center><B>SECURITIES AND EXCHANGE COMMISSION </B></P>
+<P style="margin:0pt" align=center><B>WASHINGTON, DC 20549 </B></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt"><BR></P>
+<P style="line-height:14pt; margin:0pt; font-size:12pt" align=center><B>FORM 12b-25</B></P>
+<P style="margin:0pt" align=center><BR></P>
+<P style="line-height:14pt; margin:0pt; font-size:12pt" align=center><B>NOTIFICATION OF LATE FILING </B></P>
+<P style="margin:0pt" align=center><BR></P>
+<P style="margin:0pt; padding-left:-45pt; padding-right:-36pt">(Check One): <FONT FACE="Wingdings"><B>x</B></FONT><B>&nbsp;</B>&nbsp;Form 10-K &nbsp;<FONT FACE="Wingdings">&#168;</FONT>&nbsp;&nbsp;Form 20-F &nbsp;<FONT FACE="Wingdings">&#168;</FONT>&nbsp;&nbsp;Form 11-K &nbsp;<FONT FACE="Wingdings">&#168;</FONT>&nbsp;&nbsp;Form 10-Q &nbsp;<FONT FACE="Wingdings">&#168;</FONT>&nbsp;&nbsp;Form N-SAR &nbsp;<FONT FACE="Wingdings">&#168;</FONT>&nbsp;&nbsp;Form N-CSR</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt">For Period Ended: <B>December 31, 2005 </B></P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt; font-family:Wingdings"><FONT FACE="Wingdings">&#168; </FONT><FONT FACE="Times New Roman">Transition Report on Form 10-K</FONT></P>
+<P style="margin:0pt; padding-left:-45pt; font-family:Wingdings">&#168; <FONT FACE="Times New Roman">Transition Report on Form 20-F</FONT></P>
+<P style="margin:0pt; padding-left:-45pt; font-family:Wingdings">&#168; <FONT FACE="Times New Roman">Transition Report on Form 11-K</FONT></P>
+<P style="margin:0pt; padding-left:-45pt; font-family:Wingdings">&#168; <FONT FACE="Times New Roman">Transition Report on Form 10-Q</FONT></P>
+<P style="margin:0pt; padding-left:-45pt; font-family:Wingdings">&#168; <FONT FACE="Times New Roman">Transition Report on Form N-SAR</FONT></P>
+<P style="margin:0pt; font-size:7.5pt"><FONT FACE="Times New Roman">&nbsp;</FONT></P>
+<P style="margin:0pt; padding-left:-45pt; padding-right:9pt; font-size:7.5pt">&nbsp;<BIG>For the Transition Period Ended: <U>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</BIG></U></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<TABLE style="font-size:10pt" cellspacing=0><TR><TD width=477></TD></TR>
+<TR><TD style="padding-left:7.2pt; padding-top:0pt; padding-right:7.2pt; padding-bottom:0pt; border:0.5pt solid #000000" valign=top width=636><P style="margin:0pt" align=center>Read attached instruction sheet before preparing form. Please print or type.</P>
+<P style="line-height:11pt; margin:0pt; font-size:9pt">&nbsp;<B>Nothing in this form shall be construed to imply that the Commission has verified any information contained herein. </B></P>
+</TD></TR>
+</TABLE>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt">If the notification relates to a portion of the filing checked above, identify the item(s) to which the notification relates: <U>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</U></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="line-height:normal; margin:0pt; padding-left:-45pt" align=justify><B>PART I </B>--<B>REGISTRANT INFORMATION </B></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt"><B><U>HEPALIFE TECHNOLOGIES, INC.</U></B><U> </U></P>
+<P style="margin:0pt; padding-left:-45pt">Full name of registrant </P>
+<P style="margin:0pt; padding-left:-45pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt"><B><U>ZETA CORPORATION </U></B></P>
+<P style="margin:0pt; padding-left:-45pt">Former name if applicable </P>
+<P style="margin:0pt; padding-left:-45pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt"><B><U>Suite 216, 1628 West 1st Avenue </U></B></P>
+<P style="margin:0pt; padding-left:-45pt">Address of principal executive office (Street and number) </P>
+<P style="margin:0pt; padding-left:-45pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt"><B><U>Vancouver, B.C., V6J 1G1 </U></B></P>
+<P style="margin:0pt; padding-left:-45pt">City, state and zip code </P>
+<P style="margin:0pt" align=center><BR></P>
+<P style="line-height:normal; margin:0pt; padding-left:-45pt" align=justify><B>PART II RULE </B>-- <B>12b-25(b) AND (c) </B></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt">If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule 12b-25(b), the following should be completed. (Check box if appropriate) </P>
+<P style="margin:0pt; padding-left:-45pt; font-size:7.5pt">&nbsp;</P>
+<P style="line-height:14pt; margin:0pt; padding-left:-45pt; font-family:Wingdings; font-size:12pt"><FONT FACE="Wingdings">x</FONT></P>
+<P style="margin-top:0pt; margin-bottom:-12pt; padding-left:36pt; text-indent:-36pt"><FONT FACE="Times New Roman">(a) </FONT></P>
+<P style="margin:0pt; padding-left:36pt">The reason described in reasonable detail in Part III of this form could not be eliminated without unreasonable effort or expense;</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin-top:0pt; margin-bottom:-12pt; padding-left:36pt; text-indent:-36pt">(b)</P>
+<P style="margin:0pt; padding-left:36pt">The subject annual report, semi-annual report, transition report on Form 10-K, Form 20-F, Form 11-K, Form N-SAR or Form N-CSR, or portion thereof, will be filed on or before the 15th calendar day following the prescribed due date; or the subject quarterly report or transition report on Form 10-Q, or portion thereof will be filed on or before the fifth calendar day following the prescribed due date; and</P>
+<P style="margin:0pt"><BR>
+<BR></P>
+<HR style="padding-top:7.2pt; padding-bottom:7.2pt" noshade size=1.333>
+<P style="margin:0pt; font-size:7.5pt; page-break-before:always">&nbsp;</P>
+<P style="margin-top:0pt; margin-bottom:-12pt; padding-left:36pt; text-indent:-36pt">(c)</P>
+<P style="margin:0pt; padding-left:36pt">The accountant&#146;s statement or other exhibit required by Rule 12b-25(c) has been attached if applicable.</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt" align=justify><B>PART III - NARRATIVE </B></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt">State below in reasonable detail why the Form 10-K, 11-K, 20-F 10-Q, N-SAR, N-CSR or the transition report portion thereof, could not be filed within the prescribed time period.</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt" align=justify>The Company&#146;s financial statements to be included with its Annual Report on Form 10-K for the year ended December 31, 2005 is currently being audited by its newly engaged auditors. The Company requires time to complete the subject Form 10-K.</P>
+<P style="margin:0pt"><BR></P>
+<P style="line-height:normal; margin:0pt; padding-left:-45pt"><B>PART IV </B>- <B>OTHER INFORMATION </B></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt">(1) Name and telephone number of person to contact in regard to this notification: </P>
+<P style="line-height:14pt; margin:0pt; padding-left:-45pt; font-size:12pt">&nbsp;&nbsp;&nbsp;&nbsp;</P>
+<P style="margin-top:0pt; margin-bottom:-12pt; padding-left:-45pt; text-indent:81pt"><U>Harmel S. Rayat</U></P>
+<P style="margin:0pt; padding-left:-45pt; text-indent:225pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<U>&nbsp;604-659-5002</U></P>
+<P style="margin-top:0pt; margin-bottom:-12pt; padding-left:36pt; text-indent:36pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Name)</P>
+<P style="margin:0pt; padding-left:36pt; text-indent:180pt">&nbsp;(Telephone Number)</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt; padding-left:-45pt">(2) Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for such shorter period that the registrant was required to file such report(s) been filed? If the answer is no, identify report(s). </P>
+<P style="margin:0pt"><BR></P>
+<P style="line-height:14pt; margin-top:0pt; margin-bottom:-14pt; padding-left:-45pt; font-family:Wingdings; font-size:12pt"><FONT FACE="Wingdings">x</FONT><FONT FACE="Times New Roman">&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;</FONT>&#168;<FONT FACE="Times New Roman">&nbsp;&nbsp;No</FONT></P>
+<P style="margin:0pt; padding-left:-45pt; text-indent:297pt"><FONT FACE="Times New Roman">&nbsp;</FONT></P>
+<P style="line-height:14pt; margin:0pt; padding-left:-45pt; font-size:12pt">_______________________________________________________________________________</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt">(3) Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion thereof? </P>
+<P style="margin:0pt; padding-left:-45pt; font-size:7.5pt">&nbsp;</P>
+<P style="line-height:14pt; margin-top:0pt; margin-bottom:-14pt; padding-left:-45pt; font-family:Wingdings; font-size:12pt"><FONT FACE="Wingdings">&#168;</FONT><FONT FACE="Times New Roman">&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;</FONT>x<FONT FACE="Times New Roman">&nbsp;&nbsp;No</FONT></P>
+<P style="line-height:14pt; margin:0pt; padding-left:-45pt; text-indent:333pt; font-size:12pt"><FONT FACE="Times New Roman">&nbsp;</FONT></P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt; padding-left:-45pt">If so: attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made.</P>
+<P style="margin:0pt; padding-left:-45pt"><B><U>_______________________________________________________________________________________________</U></B></P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt" align=center><BR></P>
+<P style="margin:0pt" align=center><U>HEPALIFE TECHNOLOGIES, INC. </U></P>
+<P style="margin:0pt" align=center>&nbsp;(Name of Registrant as Specified in Charter) </P>
+<P style="margin:0pt; font-size:7.5pt">&nbsp;</P>
+<P style="margin:0pt" align=center>Has caused this notification to be signed on its behalf by the undersigned thereunto duly authorized.</P>
+<P style="margin:0pt"><BR></P>
+<P style="margin:0pt"><BR></P>
+<P style="margin-top:0pt; margin-bottom:-12pt">Date: <U>March 31, 2006</U></P>
+<P style="margin:0pt; text-indent:252pt">By: &nbsp;<U>/s/&nbsp;&nbsp;Harmel S. Rayat</U><B>&nbsp;&nbsp;</B></P>
+<P style="margin:0pt; text-indent:252pt">Harmel S. Rayat&nbsp;</P>
+<P style="margin:0pt; text-indent:252pt">President and CEO</P>
+<P style="margin:0pt"><BR>
+<BR></P>
+</BODY>
+</HTML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

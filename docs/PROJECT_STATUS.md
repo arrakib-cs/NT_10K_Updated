@@ -1,10 +1,10 @@
 # Reconstruction status
 
-Run 20261218T045102954265Z UTC · SUCCESS_WITH_RESEARCH_BLOCKS. Only byte-verified files listed in a successful output/manifest.json are current.
+Run 20261218T053714602874Z UTC · SUCCESS_WITH_RESEARCH_BLOCKS. Only byte-verified files listed in a successful output/manifest.json are current.
 
 The project remains scientifically partial. Each command and its full output list are in the manifest. See docs/VALIDATION_REPORT.md for checks and output/logs for run history.
 
-Software gates for this run: {'tests': 237, 'failures': 0, 'errors': 0, 'skipped': 0, 'passed': 237}.
+Software gates for this run: {'tests': 247, 'failures': 0, 'errors': 0, 'skipped': 0, 'passed': 247}.
 
 |Phase|Execution|Script and evidence|Issues|Limitation|Needed next|
 |---|---|---|---|---|---|
@@ -17,16 +17,16 @@ Software gates for this run: {'tests': 237, 'failures': 0, 'errors': 0, 'skipped
 |06 History|COMPLETED|02_timing (17 files), 10_validate (2 files)|3, 14, 47|Left-truncated observed record|Full filing and fulfillment panel|
 |07 Text|COMPLETED|07_narrative (12 files)|6, 7|Source narrative only|Original exhibits and context|
 |08 Extraction|COMPLETED|07_narrative (12 files)|10–13, 15, 40, 56|Rule hits need validation|Human labels|
-|09 Measurement|BLOCKED · HUMAN|07_narrative (12 files), 08_pilot (8 files), 10_validate (2 files), 09_disclosure (9 files), 09_measurement (12 files)|10–16, 45–47|No validated composite|Independent double coding|
+|09 Measurement|BLOCKED · HUMAN|07_narrative (12 files), 08_pilot (8 files), 10_validate (2 files), 09_disclosure (9 files), 09_measurement (12 files), 20_primary (29 files)|10–16, 45–47|No validated composite|Independent double coding|
 |10 Event freeze|COMPLETED|10_freeze (2 files), 10_validate (2 files)|4, 5, 9, 35|Candidate identifiers only|Adjudication|
 |11 Descriptives|COMPLETED|11_describe (12 files)|21, 49, 54–56|Shares conditional on sample|Population denominator|
-|12 Associations|COMPLETED|12_models (3 files)|18–26, 50–53|Exploratory proxy outcomes|Valid controls and identification|
+|12 Associations|COMPLETED|12_models (3 files), 20_primary (29 files)|18–26, 50–53|Exploratory proxy outcomes|Valid controls and identification|
 |13 Time to filing|BLOCKED · DATA|13_survival (1 files), 13_risks (2 files)|27|Requires complete follow-up|Observation ends and competing events|
-|14 Prediction|COMPLETED|14_predict (55 files), 15_benchmarks (14 files), 16_extension (20 files)|33–40|Matched historical proxy cohort|Validated outcomes|
-|15 Incremental tests|PROXY ONLY|14_predict (55 files), 15_benchmarks (14 files), 16_extension (20 files)|17, 41–48|Prospective P2 B0–B6 sealed|Vintages, validated promises and coding|
-|16 Evaluation|COMPLETED|14_predict (55 files), 15_benchmarks (14 files), 16_extension (20 files)|17, 20, 36–39|Conditional uncertainty|Prospective validation|
+|14 Prediction|COMPLETED|14_predict (55 files), 15_benchmarks (14 files), 16_extension (20 files), 20_primary (29 files)|33–40|Matched historical proxy cohort|Validated outcomes|
+|15 Incremental tests|PROXY ONLY|14_predict (55 files), 15_benchmarks (14 files), 16_extension (20 files), 20_primary (29 files)|17, 41–48|Prospective P2 B0–B6 sealed|Vintages, validated promises and coding|
+|16 Evaluation|COMPLETED|14_predict (55 files), 15_benchmarks (14 files), 16_extension (20 files), 20_primary (29 files)|17, 20, 36–39|Conditional uncertainty|Prospective validation|
 |17 Market|BLOCKED_DATA_REQUIRED|17_market (5 files), public_factors (2 files), 17_selection (4 files), 17_verified_market (2 files)|28–32|Independent panels gated|Security links, timestamps, returns and factors|
-|18 Robustness|COMPLETED|18_independent (9 files), 18_diagnostics (3 files), 19_certify (2 files), 19_report (4 files)|20, 24–26, 50–52|Exploratory sensitivity only|PIT controls and validated endpoints|
+|18 Robustness|COMPLETED|18_independent (9 files), 18_diagnostics (3 files), 19_certify (2 files), 20_primary (29 files), 19_report (4 files)|20, 24–26, 50–52|Exploratory sensitivity only|PIT controls and validated endpoints|
 |19 Reporting|COMPLETED|19_report (4 files)|9, 13, 21, 53–55|No publication clearance implied|Resolve documented gates|
 
 ## Findings recorded this run
@@ -64,6 +64,7 @@ Software gates for this run: {'tests': 237, 'failures': 0, 'errors': 0, 'skipped
 * 18_independent — NUMERICAL_CHECKS_PASSED
 * 18_diagnostics — Exploratory cue, omitted-variable and past-outcome diagnostics, 4696 prior cases.
 * 19_certify — 257 model-period metrics independently recalculated.
+* 20_primary — 4851 candidate equal-weight M1 scores. See docs/PRIMARY_ECON.md and output/audit/primary. All analyses exploratory.
 * 19_report — Sensitivity tables, summary and source checks available in output/reports/research.html.
 
 Review output/audit/verification/pilot_outstanding.csv and docs/HUMAN_VALIDATION_PROTOCOL.md. Keep the prospective test sealed. See output/final for the separately verified evaluation package.

@@ -1,0 +1,4 @@
+diagnostic,n,excluded,spearman,residual_rank_corr
+full,6292,,0.7694541630903607,0.7061768187626849
+omit identical flags,6292,claim_object|issue|owner_act,0.611527508246197,0.506047740142832
+omit direct reuse and related task cues,6292,actor|cause_consequence|checkable|claim_object|condition_object|issue|linked_pair|ordered_work|owner_act|responsible_stage|same_actor|specific_cause|specific_issue,0.3157343321529972,0.16654828618086864

@@ -1,0 +1,1111 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ FyUCPss4pXsClstR66fUjtkVlTcvPQJ4GOlVVB6Fl2KGKYBq3qR4AWZZhMl+aazs
+ P7pnuZuc60OJu6Ix9r5P9w==
+
+<SEC-DOCUMENT>0001144204-10-018068.txt : 20100401
+<SEC-HEADER>0001144204-10-018068.hdr.sgml : 20100401
+<ACCEPTANCE-DATETIME>20100401164917
+ACCESSION NUMBER:		0001144204-10-018068
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20091231
+FILED AS OF DATE:		20100401
+DATE AS OF CHANGE:		20100401
+EFFECTIVENESS DATE:		20100401
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			T Bancshares, Inc.
+		CENTRAL INDEX KEY:			0001272754
+		STANDARD INDUSTRIAL CLASSIFICATION:	NATIONAL COMMERCIAL BANKS [6021]
+		IRS NUMBER:				710919962
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-51297
+		FILM NUMBER:		10724680
+
+	BUSINESS ADDRESS:	
+		STREET 1:		15950 DALLAS PARKWAY
+		STREET 2:		STE 525
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75248
+		BUSINESS PHONE:		(972) 720-9000
+
+	MAIL ADDRESS:	
+		STREET 1:		15950 DALLAS PARKWAY
+		STREET 2:		STE 525
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75248
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FIRST METROPLEX CAPITAL INC
+		DATE OF NAME CHANGE:	20031211
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>v179856_nt10k.htm
+<TEXT>
+<html>
+  <head>
+    <title>Unassociated Document</title>
+    <!--Licensed to: Vintage Filings-->
+    <!--Document Created using EDGARizer 4.0.6.4-->
+    <!--Copyright 1995 - 2008 EDGARfilings, Ltd., an IEC company. All rights reserved-->
+    </head>
+    <body bgcolor="#ffffff" style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">
+    <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center">&#160;</div><a name="glhdr" />
+    <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">UNITED
+STATES</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">SECURITIES
+AND EXCHANGE COMMISSION</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Washington,
+D.C.&#160;20549</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">FORM
+12b-25</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">NOTIFICATION
+OF LATE FILING</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">SEC FILE
+NUMBER</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">000-51297</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">CUSIP
+NUMBER</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">86707Q 10
+7</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-STYLE: italic">(Check
+One):</font></font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">x</font>&#160;Form 10-K<font id="TAB2" style="LETTER-SPACING: 9pt">&#160;&#160;&#160;</font><font style="DISPLAY: inline;" face="Wingdings">o</font> Form 20-F<font id="TAB2" style="LETTER-SPACING: 9pt">&#160;&#160;&#160;</font><font style="DISPLAY: inline;" face="Wingdings">o</font> Form 11-K<font id="TAB2" style="LETTER-SPACING: 9pt">&#160;&#160;&#160;</font><font style="DISPLAY: inline;" face="Wingdings">o</font> Form 10-Q<font id="TAB2" style="LETTER-SPACING: 9pt">&#160;&#160;&#160;</font><font style="DISPLAY: inline;" face="Wingdings">o</font> Form N-SAR</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">For
+Period Ended:<font style="DISPLAY: inline; FONT-WEIGHT: bold"> December 31,
+2009</font></font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">o </font>Transition Report on
+Form 10-K</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">o </font>Transition Report on
+Form 20-F</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">o </font>Transition Report on
+Form 11-K</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">o </font>Transition Report on
+Form 10-Q</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">o </font>Transition Report on
+Form N-SAR</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt; TEXT-ALIGN: left" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">For the
+Transition Period Ended: _________</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt">Nothing in this form
+shall be construed to imply that the Commission has verified any information
+contained herein.</font>&#160;</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">If the
+notification relates to a portion of the filing checked above, identify the
+Item(s) to which the notification relates:</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline; TEXT-DECORATION: underline">Not
+Applicable.</font></font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Part
+I&#8212;Registrant Information</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Full Name
+of Registrant:<font style="DISPLAY: inline; FONT-WEIGHT: bold"> T Bancshares,
+Inc.</font></font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Former
+Name if Applicable:<font style="DISPLAY: inline; FONT-WEIGHT: bold">
+N/A</font></font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Address
+of Principal Executive Office:<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font><font style="DISPLAY: inline; FONT-WEIGHT: bold">16000 Dallas
+Parkway</font></font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Dallas,
+Texas&#160;75248</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt; TEXT-ALIGN: left" align="center">&#160;</div>
+      <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+        <div id="FTR">
+          <div id="GLFTR" style="WIDTH: 100%" align="left">
+          </div>
+        </div>
+        <div id="PN" style="PAGE-BREAK-AFTER: always">
+          <div style="WIDTH: 100%; TEXT-ALIGN: center">
+          </div>
+          <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            <hr style="COLOR: black" noshade size="2">
+          </div>
+        </div>
+        <div id="HDR">
+          <div id="GLHDR" style="WIDTH: 100%" align="right">
+          </div>
+        </div>
+      </div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><a name="hdr" /><a name="glhdr"><br></a></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Part
+II&#8212;Rules 12b-25 (b) and (c)</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">If the
+subject report could not be filed without unreasonable effort or expense and the
+registrant seeks relief pursuant to Rule&#160;12b-25(b), the following should be
+completed. (Check box if appropriate)</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">x</font>&#160;(a)<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font>The reasons described in
+reasonable detail in Part&#160;III of this form could not be eliminated without
+unreasonable effort or expense;</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">x</font>&#160;(b)<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font>The subject annual report,
+semi-annual report, transition report on Form&#160;10-KSB, 20-F, 11-K, Form
+N-SAR, or portion thereof, will be filed on or before the fifteenth calendar day
+following the prescribed due date; or the subject quarterly report or transition
+report on Form&#160;10-QSB, or portion thereof, will be filed on or before the
+fifth calendar day following the prescribed due date; and</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">o</font>&#160;(c)<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font>The accountant&#8217;s statement
+or other exhibit required by Rule&#160;12b-25(c) has been attached if
+applicable.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Part
+III&#8212;Narrative</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">State
+below in reasonable detail the reasons why the Form 10-K, 20-F, 11-K, 10-Q,
+N-SAR, or the transition report or portion thereof, could not be filed within
+the prescribed period.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">General
+Discussion.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">T
+Bancshares, Inc. (referred to herein on an unconsolidated basis as the &#8220;Company&#8221;
+and on a consolidated basis with the Company&#8217;s wholly-owned subsidiary, T Bank,
+N.A. (the &#8220;Bank&#8221;) as &#8220;we&#8221;, &#8220;our&#8221; or &#8220;us&#8221;) is not able to file a timely Annual
+Report on Form 10-K for the year ended December 31, 2009 (the &#8220;2009 Form 10-K&#8221;)
+by the prescribed due date without unreasonable effort and
+expense.&#160;&#160;As a result of the timing of discussions with regulatory
+agencies related to regulatory issues affecting the Bank (as described below),
+and the significant time and focus on these issues necessary of management over
+recent months and weeks, the Company has been unable to finalize our
+consolidated financial statements at and for the year ended December 31, 2009,
+or the balance of the 2009 Form 10-K, due to the unavailability of key
+management personnel who have been focused intensely on these regulatory
+issues.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">In
+compliance with Part IV, Item 3 of Form 12b-25, this notification contains
+unaudited financial information about anticipated changes in our results of
+operations for the year ended December 31, 2009 as compared to the year ended
+December 31, 2008.&#160;&#160;This discussion, which can be found in Part IV,
+Item 3 below, is necessarily subject to change based on developments with such
+regulators, and finalization of our financial statements and completion of the
+corresponding audit.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline; FONT-WEIGHT: bold">Regulatory
+Issues.</font></font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">The Bank
+was recently informed by its primary regulator, the Office of the Comptroller of
+the Currency (the &#8220;OCC&#8221;), that the OCC intended to institute an enforcement
+action for alleged violations of the Federal Trade Commission Act in connection
+with certain merchants and a payment processor that were Bank customers between
+September&#160;1, 2006 and August 27, 2007. </font><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">The Bank
+terminated all business relationships with the merchants and the payment
+processor on August 27, 2007. The OCC alleges that the merchants and the payment
+processor defrauded consumers.&#160;&#160;It has asserted that, by accepting
+consumer payments for deposit from the merchants and introducing those payments
+into the payment clearing system, the Bank materially aided the merchants and
+the payment processor in the alleged fraudulent activity.&#160;&#160;They have
+therefore suggested that, among other remedies, they would seek restitution and
+civil money penalties from the Bank.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+        <div id="FTR">
+          <div id="GLFTR" style="WIDTH: 100%" align="left">
+          </div>
+        </div>
+        <div id="PN" style="PAGE-BREAK-AFTER: always">
+          <div style="WIDTH: 100%; TEXT-ALIGN: center">
+          </div>
+          <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            <hr style="COLOR: black" noshade size="2">
+          </div>
+        </div>
+        <div id="HDR">
+          <div id="GLHDR" style="WIDTH: 100%" align="right">
+          </div>
+        </div>
+      </div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Because
+the cost of defending a regulatory enforcement action is likely to be
+significant, would likely take a protracted timeframe, and we cannot be certain
+of a favorable outcome to the Bank, the Bank has undertaken negotiations with
+the OCC regarding a possible settlement with the OCC of these
+claims.&#160;&#160;We have over the past few weeks devoted first priority to
+these discussions with the hope that that this priority might result in an
+acceptable settlement with the OCC several days or more prior to the due date of
+the 2009 Form 10-K - thereby allowing us to fully analyze the settlement and its
+impact (if any) on our year-end 2009 financial statements (including the
+footnotes thereto) and allowing us to timely prepare, finalize and file our 2009
+Form 10-K.&#160;&#160;No such settlement with the OCC has taken
+place.&#160;&#160;And in the last few days, it became apparent that, whether or
+not any such settlement were to occur prior to March 31, 2010, we would be
+unable to finalize our 2009 year-end financial statements, or the balance of the
+2009 Form 10-K, in a timeframe to allow us to timely file our 2009 Form
+10-K.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">The OCC
+has proposed that, in lieu of institution of one or more enforcement actions
+relating to the claims it has asserted above, the Bank settle the claims made by
+the OCC by entering into an agreement with the OCC (the &#8220;Agreement&#8221;) and a
+consent order for a civil money penalty (the &#8220;Order&#8221;) payable by the
+Bank.&#160;&#160;The Bank has not determined whether it would be willing to
+settle these claims based on what it believes to be the current expectations of
+the OCC for a settlement, which we believe may include (in addition to
+significant and material amounts of restitution and civil money penalties)
+requirements relating to the Bank&#8217;s achievement of certain capital ratios,
+reductions in levels of criticized assets, and enhancement of the Bank&#8217;s
+liquidity and profitability levels.&#160;&#160;However, as discussed in more
+detail in Part IV of this Form 12b-25, the Bank has determined an amount of
+expected restitution and/or civil money penalty that it would agree to pay in
+order to settle the alleged claims by the OCC.&#160;&#160;If the Bank and the
+OCC are unable to negotiate mutually satisfactory terms and amounts under the
+Agreement and the Order, the Bank may choose to litigate the allegations with
+the OCC.</font></div>
+      <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Although
+we do not know at this time the precise amounts that would ultimately be payable
+by us under the terms of any finalized Agreement and Order (assuming we and the
+OCC finalize and enter into such a settlement), we expect that any such
+settlement would ultimately require the Bank to, among other things, pay a
+significant and material restitution payment and a significant and material
+civil money penalty.&#160;&#160;Further, there is no assurance that the Bank
+would be able to comply with all of the requirements of an executed Agreement
+and/or Order, including our ability to meet any stated capital requirements
+contained therein.&#160;&#160;Nor is there assurance that, should the Bank pay
+significant and material amounts of restitution and/or civil money penalties,
+the short and long term financial condition, results of operations, liquidity,
+and/or prospects of the Bank, upon which the Company is dependent, will not be
+materially, adversely, and irreparably impacted.&#160;&#160;In the event no
+settlement with the OCC is ultimately entered into and the OCC determines to
+bring enforcement actions against the Bank as described above, we intend to deny
+the allegations of the OCC and we believe we have meritorious defenses against
+the claims that we expect would be asserted in these actions and we intend to
+defend any such actions vigorously; however, the ultimate outcome of any such
+actions are uncertain.</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+      <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+        <div id="FTR">
+          <div id="GLFTR" style="WIDTH: 100%" align="left">
+          </div>
+        </div>
+        <div id="PN" style="PAGE-BREAK-AFTER: always">
+          <div style="WIDTH: 100%; TEXT-ALIGN: center">
+          </div>
+          <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            <hr style="COLOR: black" noshade size="2">
+          </div>
+        </div>
+        <div id="HDR">
+          <div id="GLHDR" style="WIDTH: 100%" align="right">
+          </div>
+        </div>
+      </div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Forward-Looking
+Statements</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 27pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Certain
+Statements contained in this Report on Form 12b-25 that, are not purely
+historical, are forward-looking statements within the meaning of Section 27A of
+the Securities Act of 1933, as amended (the &#8220;Securities Act&#8221;) and Section 21E of
+the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), including
+our expectations, intentions, beliefs, or strategies regarding the future. Any
+statements in this Report about expectations, beliefs, plans, objectives,
+assumptions or future events or performance, including without limitation, our
+future earnings and financial condition, the potential negotiations with, or
+actions of, our regulators, and whether or not we will be required to seek
+bankruptcy protection, are not historical facts and are forward-looking
+statements. These statements are often, but not always, made through the use of
+words or phrases such as &#8220;may,&#8221; &#8220;should,&#8221; &#8220;could,&#8221; &#8220;predict,&#8221; &#8220;potential,&#8221;
+&#8220;believe,&#8221; &#8220;will likely result,&#8221; &#8220;expect,&#8221; &#8220;anticipate,&#8221; &#8220;seek,&#8221; &#8220;estimate,&#8221;
+&#8220;intend,&#8221; &#8220;plan,&#8221; &#8220;projection,&#8221; &#8220;would&#8221; and &#8220;outlook,&#8221; and similar expressions.
+Accordingly, these statements involve estimates, assumptions and uncertainties,
+which could cause actual results to differ materially from those expressed in
+them. Any forward-looking statements are qualified in their entirety by
+reference to the factors discussed throughout this document. Our actual results,
+performance, or achievements may differ significantly from the results,
+performance, or achievements expected or implied in such forward-looking
+statements. We do not undertake, and specifically disclaim any obligation, to
+update any forward looking statements to reflect the occurrence of events or
+circumstances after the date of such statements except as required by law. It is
+important to note that our actual results may differ materially from those in
+such forward-looking statements due to fluctuations in interest rates,
+inflation, government regulations, economic conditions, customer
+disintermediation and competitive product and pricing pressures in the
+geographic and business areas in which we conduct operations, including our
+plans, objectives, expectations and intentions and other factors discussed under
+the section entitled &#8220;Risk Factors,&#8221; in our Annual Report on Form 10-K for the
+year ended December 31, 2008, including the following:</font></div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt; TEXT-ALIGN: left" align="left">&#160;</div>
+      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt; TEXT-ALIGN: left" align="left">
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">developments
+      with the OCC in connection with the allegations made by the OCC as
+      described in this Form&#160;12b-25 or the possible settlement of such
+      allegations;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">we
+      have limited operating history upon which to base an estimate of our
+      future financial performance;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">if
+      we are unable to implement our business plan and strategies, we will be
+      hampered in our ability to develop business and serve our customers,
+      which, in turn, could have an adverse effect on our financial
+      performance;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">we
+      are subject to significant government regulation and legislation that
+      increases the cost of doing business and inhibits our ability to
+      compete;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt">&#160;</div>
+        <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+          <div id="FTR">
+            <div id="GLFTR" style="WIDTH: 100%" align="left">
+            </div>
+          </div>
+          <div id="PN" style="PAGE-BREAK-AFTER: always">
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            </div>
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+              <hr style="COLOR: black" noshade size="2">
+            </div>
+          </div>
+          <div id="HDR">
+            <div id="GLHDR" style="WIDTH: 100%" align="right">
+            </div>
+          </div>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt">&#160;</div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">if
+      we fail to retain our key employees, growth and profitability could be
+      adversely affected;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;we
+      face substantial competition in our primary market
+  area;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;if
+      we fail to sustain attractive investment returns to our Trust customers,
+      our growth and profitability in our Trust services could be adversely
+      affected;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">we
+      have a significant dental industry loan concentration in which economic or
+      regulatory changes could adversely affect the ability of those customers
+      to fulfill their loan obligations;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">if
+      we fail to adequately address formal administrative actions with the
+      Office of the Comptroller of the Currency, this may have an adverse impact
+      on the Company&#8217;s operating results or financial
+  condition;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">we
+      compete in an industry that continually experiences technological change,
+      and we may not be able to compete effectively with other banking
+      institutions with greater
+resources;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">the
+      Bank&#8217;s current legally mandated lending limits are lower than those of our
+      competitors, which may impair our ability to attract
+      borrowers;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">an
+      economic downturn, especially one affecting our primary service area, may
+      have an adverse effect on our financial
+  performance;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">changes
+      in governmental economic and monetary policies, the Internal Revenue Code
+      and banking and credit regulations, as well as other factors, will affect
+      the demand for loans and the ability of the Bank to attract
+      deposits;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">changes
+      in the general level of interest rates and other economic factors can
+      affect the Bank&#8217;s interest income by affecting the spread between
+      interest-earning assets and interest-bearing
+  liabilities;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">we
+      have no current intentions of paying cash
+  dividends;</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">we
+      may not be able to raise additional capital on terms favorable to us;
+      and</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" id="hangingindent" width="100%">
+              <tr valign="top">
+                <td style="WIDTH: 36pt">
+                  <div><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;
+      </font></div>
+                </td>
+                <td style="WIDTH: 27pt">
+                  <div style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Symbol, serif">&#183;</font></font></div>
+                </td>
+                <td>
+                  <div align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">our
+      directors and executive officers beneficially own a significant portion of
+      our outstanding common stock.</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">These
+factors and the risk factors referred to in our Annual Report on Form 10-K for
+the year ended December 31, 2008 could cause actual results or outcomes to
+differ materially from those expressed in any forward-looking statements made by
+us, and you should not place undue reliance on any such forward-looking
+statements. Any forward-looking statement reflects only as of the date on which
+it is made and we do not undertake any obligation to update any forward-looking
+statement or statements to reflect events or circumstances after the date on
+which such statement is made or to reflect the occurrence of unanticipated
+events. New factors emerge from time to time, and it is not possible for us to
+predict which will arise. In addition, we cannot assess the impact of each
+factor on our business or the extent to which any factor, or combination of
+factors, may cause actual results to differ materially from those contained in
+any forward-looking statements.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+          <div id="FTR">
+            <div id="GLFTR" style="WIDTH: 100%" align="left">
+            </div>
+          </div>
+          <div id="PN" style="PAGE-BREAK-AFTER: always">
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            </div>
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+              <hr style="COLOR: black" noshade size="2">
+            </div>
+          </div>
+          <div id="HDR">
+            <div id="GLHDR" style="WIDTH: 100%" align="right">
+            </div>
+          </div>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Part
+IV&#8212;Other Information</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">(1)<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font>Name and telephone number
+of person to contact in regard to this notification</font></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+        <div align="left">
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td valign="middle" width="45%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman"><font style="DISPLAY: inline; FONT-WEIGHT: bold; TEXT-DECORATION: underline">Patrick
+      G. Adams</font></font></div>
+                </td>
+                <td valign="middle" width="5%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                <td valign="middle" width="15%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman"><font style="DISPLAY: inline; FONT-WEIGHT: bold; TEXT-DECORATION: underline">(972)</font></font></div>
+                </td>
+                <td valign="middle" width="5%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                <td valign="middle" width="30%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman"><font style="DISPLAY: inline; FONT-WEIGHT: bold; TEXT-DECORATION: underline">720-9000</font></font></div>
+                </td>
+              </tr>
+              <tr>
+                <td valign="middle" width="45%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;(Name)</font></div>
+                </td>
+                <td valign="middle" width="5%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                <td valign="middle" width="15%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;(Area
+      Code)&#160;</font></div>
+                </td>
+                <td valign="middle" width="5%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                <td valign="middle" width="30%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman"><font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;&#160;</font>(Telephone
+      Number)</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">(2)<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font>Have all other periodic
+reports required under Section 13 or 15(d) of the Securities Exchange Act of
+1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12
+months or for such shorter period that the registrant was required to file such
+report(s) been filed? If the answer is no, identify report(s).</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="right"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">x</font>&#160;Yes&#160;<font style="DISPLAY: inline;" face="Wingdings">o</font> No</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">(3)<font style="DISPLAY: inline; FONT-SIZE: 10pt">&#160;</font>Is it anticipated that any
+significant change in results of operations from the corresponding period for
+the last fiscal year will be reflected by the earnings statements to be included
+in the subject report or portion thereof?</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="right"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline;" face="Wingdings">x</font>&#160;Yes&#160;<font style="DISPLAY: inline;" face="Wingdings">o</font> No</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">If so,
+attach an explanation of the anticipated change, both narratively and
+quantitatively, and, if appropriate, state the reasons why a reasonable estimate
+of the results cannot be made.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">The
+Results of Operations explanation required by Part IV, Item 3 is immediately
+below.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">As
+mentioned in Part III above, the Bank has determined that it would be willing to
+pay out an aggregate amount of $1.13 million in expected restitution payments
+and/or civil money penalties in order to settle the claims asserted by the OCC
+and discussed in this Form 12b-25.&#160;&#160;By the use of the term &#8220;expected&#8221;
+restitution payments, the Company means the amount of restitution and civil
+money penalties ultimately expected by the Company to be paid to eligible
+customers and the OCC, respectively, in connection with the settlement, based
+upon an our estimated realization rate of restitution payments by
+customers.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">Based on
+applicable accounting rules and guidance, we believe that we will be required to
+establish a reserve for the contingent liability associated with the OCC
+allegations discussed earlier.&#160;&#160;We currently expect that this reserve
+will be $1.13 million<font style="DISPLAY: inline; FONT-WEIGHT: bold">&#160;</font>(based on the
+willingness of the Bank to settle such claims for such amount) and will be
+required to be accrued as of December 31, 2009, meaning that we expect this
+reserve to be reflected in our consolidated financial statements at and for the
+year ended December 31, 2009 to be filed as part of our 2009 Form
+10-K.&#160;&#160;This expected reserve we believe represents a reasonable
+estimate under SFAS 5 of liability based on the facts and circumstances as we
+understand them today.&#160;&#160;However, we can not assure you that this
+estimate of the required reserve will not change prior the filing of our 2009
+Form 10-K based on developments with the OCC, which remain fluid.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+          <div id="FTR">
+            <div id="GLFTR" style="WIDTH: 100%" align="left">
+            </div>
+          </div>
+          <div id="PN" style="PAGE-BREAK-AFTER: always">
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            </div>
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+              <hr style="COLOR: black" noshade size="2">
+            </div>
+          </div>
+          <div id="HDR">
+            <div id="GLHDR" style="WIDTH: 100%" align="right">
+            </div>
+          </div>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">We
+anticipate an approximate net loss for the year ended December 31, 2009 of
+$2.289 million, compared to net loss of $428 thousand for the same period in
+2008.&#160;&#160;For the year ended December 31, 2009, our operating results
+were significantly affected by the large provision for loan losses, primarily
+associated with deterioration in the Bank&#8217;s asset quality, as well as the $1.13
+million reserve for expected restitution payments and civil money
+penalties.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">The
+Company determined, on a preliminary basis, that it would be required to record
+a provision for loan losses of approximately $1.37 million for the year ended
+December 31, 2009, an increase of $953 thousand, from the $417 thousand
+provision for loan losses in 2008. The continuing recession contributed to
+declining credit quality during 2009 resulting in the inability of borrowers to
+service their debt. Net loan charge offs for 2009 were approximately $1.3
+million. Also, the allowance for loan loss to total loans percentage will
+potentially increase from 1.31% at December 31, 2008 to 1.41% at December 31,
+2009, as well.&#160;&#160;Approximate ratios of nonperforming assets as a
+percentage of total assets increased from 3.4% at December 31, 2008 to 3.9% at
+December 31, 2009.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br>&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman"><font style="DISPLAY: inline; TEXT-DECORATION: underline">T Bancshares,
+Inc.</font></font></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">(Name of
+Registrant as specified in charter)</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">has
+caused this notification to be signed on its behalf by the undersigned thereunto
+duly authorized.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt">&#160;</div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt">
+          <div>
+            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                <tr>
+                  <td valign="top" width="50%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td colspan="2" valign="top" width="38%">&#160;</td>
+                  <td valign="top" width="12%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                </tr>
+                <tr>
+                  <td valign="top" width="50%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="3%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="35%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="12%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                </tr>
+                <tr>
+                  <td align="left" valign="top" width="50%" style="BORDER-BOTTOM: #ffffff solid">
+                    <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">
+                      <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">Date:<font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt"> April 1,
+      2010</font></font></div>
+                    </div>
+                  </td>
+                  <td valign="top" width="3%" style="BORDER-BOTTOM: #ffffff solid">
+                    <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">By:
+      </font></div>
+                  </td>
+                  <td align="left" nowrap valign="top" width="35%" style="BORDER-BOTTOM: black 2px solid"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">/s/&#160;<font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">Patrick
+      G. Adams</font></font></td>
+                  <td valign="top" width="12%" style="BORDER-BOTTOM: #ffffff solid"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                </tr>
+                <tr>
+                  <td valign="top" width="50%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="3%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td align="left" nowrap valign="bottom" width="35%">
+                    <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">Patrick
+      G. Adams&#160;</font></div>
+                  </td>
+                  <td valign="top" width="12%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                </tr>
+                <tr>
+                  <td valign="top" width="50%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="3%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="35%">
+                    <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">President
+      and Chief Executive Officer&#160;</font></div>
+                  </td>
+                  <td valign="top" width="12%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                </tr>
+                <tr>
+                  <td valign="top" width="50%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="3%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="35%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                  <td valign="top" width="12%"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">&#160;</font></td>
+                </tr>
+            </table>
+          </div>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt">&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;&#160;&#160;&#160;</font><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">INSTRUCTION:
+The form may be signed by an executive officer of the registrant or by any other
+duly authorized representative. The name and title of the person signing the
+form shall be typed or printed beneath the signature. If the statement is signed
+on behalf of the registrant by an authorized representative (other than an
+executive officer), evidence of the representative&#8217;s authority to sign on behalf
+of the registrant shall be filed with the form.</font></div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt">&#160;</div>
+        <div align="center">
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td valign="top" width="100%" style="BORDER-RIGHT: black 0.5pt solid; BORDER-TOP: black 0.5pt solid; BORDER-LEFT: black 0.5pt solid; BORDER-BOTTOM: black 0.5pt solid">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">ATTENTION</font></div>
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt; TEXT-ALIGN: center" align="justify"><font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">Intentional
+      misstatements or omissions of fact constitute Federal Criminal Violations
+      (See 18&#160;U.S.C. 1001).</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+        <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+          <div id="FTR">
+            <div id="GLFTR" style="WIDTH: 100%" align="left">
+            </div>
+          </div>
+          <div id="PN" style="PAGE-BREAK-AFTER: always">
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            </div>
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+              <hr style="COLOR: black" noshade size="2">
+            </div>
+          </div>
+          <div id="HDR">
+            <div id="GLHDR" style="WIDTH: 100%" align="right">
+            </div>
+          </div>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="justify">&#160;</div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="center"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: Times New Roman">&#160;<font style="DISPLAY: inline; FONT-WEIGHT: bold; FONT-SIZE: 10pt">GENERAL
+INSTRUCTIONS</font></font></div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div>
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" valign="top" width="3%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">1.</font></div>
+                </td>
+                <td align="left" valign="top" width="75%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">This
+      form is required by Rule 12b-25 (17 CFR 240.12b-25) of the General Rules
+      and Regulations under the Securities Exchange Act of
+  1934.</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div>
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" valign="top" width="3%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">2.</font></div>
+                </td>
+                <td align="left" valign="top" width="75%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">One
+      signed original and four conformed copies of this form and amendments
+      thereto must be completed and filed with the Securities and Exchange
+      Commission, Washington, D.C. 20549, in accordance with Rule 0-3 of the
+      General Rules and Regulations under the Act. The information contained in
+      or filed with the form will be made a matter of public record in the
+      Commission files.</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div>
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" valign="top" width="3%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">3.</font></div>
+                </td>
+                <td align="left" valign="top" width="75%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">A
+      manually signed copy of the form and amendments thereto shall be filed
+      with each national securities exchange on which any class of securities of
+      the registrant is registered.</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div>
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" valign="top" width="3%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">4.</font></div>
+                </td>
+                <td align="left" valign="top" width="75%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">Amendments
+      to the notifications must also be filed on form 12b-25 but need not
+      restate information that has been correctly furnished. The form shall be
+      clearly identified as an amended
+notification.</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left">&#160;</div>
+        <div>
+          <table cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" valign="top" width="3%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman">5.</font></div>
+                </td>
+                <td align="left" valign="top" width="75%">
+                  <div style="DISPLAY: block; MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt" align="left"><font style="DISPLAY: inline; FONT-SIZE: 10pt; FONT-FAMILY: times new roman"><font style="DISPLAY: inline; FONT-STYLE: italic">Electronic Filers.</font> This
+      form shall not be used by electronic filers unable to timely file a report
+      solely due to electronic difficulties. Filers unable to submit a report
+      within the time period prescribed due to difficulties in electronic filing
+      should comply with either Rule 201 or Rule 202 of Regulations S-T (&#167;
+      232.201 or &#167; 232.202 of this chapter) or apply for an adjustment in filing
+      date pursuant to Rule 13(b) of Regulation S-T (&#167; 232.13(b) of this
+      chapter).</font></div>
+                </td>
+              </tr>
+          </table>
+        </div>
+        <div style="DISPLAY: block; TEXT-INDENT: 0pt"><br></div>
+        <div id="PGBRK" style="MARGIN-LEFT: 0pt; TEXT-INDENT: 0pt; MARGIN-RIGHT: 0pt">
+          <div id="FTR">
+            <div id="GLFTR" style="WIDTH: 100%" align="left">
+            </div>
+          </div>
+          <div id="PN">
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+            </div>
+            <div style="WIDTH: 100%; TEXT-ALIGN: center">
+              <hr style="COLOR: black" noshade size="2">
+            </div>
+          </div>
+          <div id="HDR">
+            <div id="GLHDR" style="WIDTH: 100%" align="right">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

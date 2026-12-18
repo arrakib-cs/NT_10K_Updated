@@ -1,0 +1,698 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ PUXIz85Sd9sjv9kZckYBZTKzozqTjul0iOPSKqn0WDetLCYVrLzRyECmT40IAUhD
+ kVzepbdbiuUmo3hjJ+Wfuw==
+
+<SEC-DOCUMENT>0001362310-07-000401.txt : 20070403
+<SEC-HEADER>0001362310-07-000401.hdr.sgml : 20070403
+<ACCEPTANCE-DATETIME>20070403143439
+ACCESSION NUMBER:		0001362310-07-000401
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20061231
+FILED AS OF DATE:		20070403
+DATE AS OF CHANGE:		20070403
+EFFECTIVENESS DATE:		20070403
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			International Stem Cell CORP
+		CENTRAL INDEX KEY:			0001355790
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		IRS NUMBER:				000000000
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-51891
+		FILM NUMBER:		07743428
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2595 JASON COURT
+		CITY:			OCEANSIDE
+		STATE:			CA
+		ZIP:			92056
+		BUSINESS PHONE:		760-940-6383
+
+	MAIL ADDRESS:	
+		STREET 1:		2595 JASON COURT
+		CITY:			OCEANSIDE
+		STATE:			CA
+		ZIP:			92056
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BTHC III INC.
+		DATE OF NAME CHANGE:	20060310
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>c70330nt10vk.htm
+<DESCRIPTION>NT 10-K
+<TEXT>
+<HTML>
+<HEAD>
+<TITLE>nt10vk</TITLE>
+</HEAD>
+<BODY bgcolor="#FFFFFF">
+<!-- PAGEBREAK -->
+<H5 align="left" style="page-break-before:always">&nbsp;</H5><P>
+<DIV style="font-family: 'Times New Roman',Times,serif">
+
+<DIV align="right">
+<TABLE style="font-size: 10pt" cellspacing="0" border="0" cellpadding="0" width="20%">
+
+<!-- Begin Table Head -->
+<TR valign="bottom">
+<TD width="1%">&nbsp;</TD>
+<TD width="98%">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+</TR>
+
+<!-- End Table Head -->
+<!-- Begin Table Body -->
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+<TD align="center" valign="top" style="border-top: 1px solid #000000">OMB APPROVAL</TD>
+<TD width="1%" style="border-right: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+<TD valign="top" style="border-top: 1px solid #000000"><DIV style="margin-left:0px; text-indent:-0px">OMB Number:&nbsp;3235-0058
+</DIV></TD>
+<TD width="1%" style="border-right: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000">&nbsp;</TD>
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">Expires:&nbsp;April&nbsp;30, 2009</DIV></TD>
+<TD width="1%" style="border-right: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000">&nbsp;</TD>
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">Estimated average burden
+hours per response ... 2.50</DIV></TD>
+<TD width="1%" style="border-right: 1px solid #000000">&nbsp;</TD>
+</TR>
+<TR style="font-size: 1px" valign="bottom">
+<TD nowrap align="left" colspan="3" style="border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<!-- End Table Body -->
+</TABLE>
+</DIV>
+
+
+<DIV align="right">
+<TABLE style="font-size: 10pt" cellspacing="0" border="0" cellpadding="0" width="20%">
+<!-- Begin Table Head -->
+<TR valign="bottom" style="font-size: 2pt">
+<TD width="1%">&nbsp;</TD>
+<TD width="98%">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+</TR>
+<!-- End Table Head -->
+<!-- Begin Table Body -->
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+<TD align="center" valign="top" style="border-top: 1px solid #000000">SEC FILE NUMBER</TD>
+<TD width="1%" style="border-right: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000">&nbsp;</TD>
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">000-51891
+</DIV></TD>
+<TD width="1%" style="border-right: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom" style="font-size: 2pt">
+<TD width="1%" style="border-top: 1px solid #000000">&nbsp;</TD>
+<TD align="center" valign="top" style="border-top: 1px solid #000000">&nbsp;</TD>
+<TD width="1%" style="border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+<TD align="center" valign="top" style="border-top: 1px solid #000000">CUSIP NUMBER</TD>
+<TD width="1%" style="border-right: 1px solid #000000; border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD width="1%" style="border-left: 1px solid #000000">&nbsp;</TD>
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">05577Y107
+</DIV></TD>
+<TD width="1%" style="border-right: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<TR style="font-size: 1px" valign="bottom">
+<TD nowrap align="left" colspan="3" style="border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+
+<!-- End Table Body -->
+</TABLE>
+</DIV>
+
+<DIV align="center" style="font-size: 12pt; margin-top: 1pt"><B>UNITED STATES<BR>
+SECURITIES AND EXCHANGE COMMISSION<BR>
+Washington, D.C. 20549</B>
+</DIV>
+
+<DIV align="center" style="font-size: 14pt; margin-top: 12pt"><B>FORM 12b-25</B>
+</DIV>
+
+
+<DIV align="center" style="font-size: 12pt; margin-top: 12pt"><B>NOTIFICATION OF LATE FILING</B>
+</DIV>
+
+
+
+
+<DIV align="center">
+<TABLE style="font-size: 10pt" cellspacing="0" border="0" cellpadding="0" width="100%">
+<!-- Begin Table Head -->
+<TR valign="bottom">
+<TD width="10%">&nbsp;</TD>
+<TD width="2%">&nbsp;</TD>
+<TD width="10%">&nbsp;</TD>
+<TD width="8%">&nbsp;</TD>
+<TD width="2%">&nbsp;</TD>
+<TD width="69%">&nbsp;</TD>
+</TR>
+<!-- End Table Head -->
+<!-- Begin Table Body -->
+<TR valign="bottom">
+<TD nowrap valign="top"><I>(Check one):</I></TD>
+<TD>&nbsp;</TD>
+<TD colspan="4" valign="top" align="left">
+<FONT face="wingdings">&#254;</FONT>&nbsp; Form&nbsp;10-K
+<FONT face="wingdings">&#111;</FONT>&nbsp; Form&nbsp;20-F
+<FONT face="wingdings">&#111;</FONT>&nbsp; Form&nbsp;11-K
+<FONT face="wingdings">&#111;</FONT>&nbsp; Form&nbsp;10-Q
+<FONT face="wingdings">&#111;</FONT>&nbsp; Form&nbsp;10-D
+<FONT face="wingdings">&#111;</FONT>&nbsp; Form&nbsp;N-SAR
+<FONT face="wingdings">&#111;</FONT>&nbsp; Form&nbsp;N-CSR
+</TD>
+</TR>
+<TR valign="bottom" style="line-height: 6pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD nowrap align="left" valign="top">For Period Ended:</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top" colspan="2">December&nbsp;31, 2006</TD>
+</TR>
+<TR style="font-size: 1px">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD colspan="3" align="left" valign="top" style="border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD colspan="3" valign="top" align="left">
+<FONT face="wingdings">&#111;</FONT>&nbsp;&nbsp; Transition Report on Form&nbsp;10-K</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD colspan="3" valign="top" align="left">
+<FONT face="wingdings">&#111;</FONT>&nbsp;&nbsp; Transition Report on Form&nbsp;20-F</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD colspan="3" valign="top" align="left">
+<FONT face="wingdings">&#111;</FONT>&nbsp;&nbsp; Transition Report on Form&nbsp;11-K</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD colspan="3" valign="top" align="left">
+<FONT face="wingdings">&#111;</FONT>&nbsp;&nbsp; Transition Report on Form&nbsp;10-Q</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD nowrap colspan="3" valign="top" align="left">
+<FONT face="wingdings">&#111;</FONT>&nbsp;&nbsp; Transition Report on Form&nbsp;N-SAR</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom" style="line-height: 6pt"><!-- Blank Space -->
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD colspan="2" align="left" valign="top" nowrap>For the Transition Period Ended:
+</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top"></TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR style="font-size: 1px">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD colspan="2" align="left" valign="top" style="border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+<!-- End Table Body -->
+</TABLE>
+</DIV>
+<P>
+<DIV style="width: 100%; border: 1px solid black; padding: 12px;">
+
+<DIV align="center" style="font-size: 10pt; margin-top: 6pt"><I>Read Instruction (on back page) Before Preparing Form. Please Print or Type.</I>
+</DIV>
+
+<DIV align="center" style="font-size: 10pt"><B>Nothing in this form shall be construed to imply that the Commission has verified any information contained herein.
+</B></DIV>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 6pt">If the notification relates to a portion of the filing checked above, identify the Item(s) to which
+the notification relates:
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 12pt"><B>PART I &#151; REGISTRANT INFORMATION</B>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 18pt">International Stem Cell Corporation
+<DIV style="border-bottom: 1px solid #000000; font-size: 1px">&nbsp;</DIV>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 2pt">Full Name of Registrant
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 18pt">
+<DIV style="border-bottom: 1px solid #000000; font-size: 1px">&nbsp;</DIV>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 2pt">Former Name if Applicable
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 18pt">2595 Jason Court
+<DIV style="border-bottom: 1px solid #000000; font-size: 1px">&nbsp;</DIV>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 2pt">Address of Principal Executive Office <I>(Street and Number)</I>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 18pt">Oceanside, CA 92056
+<DIV style="border-bottom: 1px solid #000000; font-size: 1px">&nbsp;</DIV>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 2pt">City, State and Zip Code
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 12pt"><B>PART II &#151; RULES 12b-25(b) AND (c)</B>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 6pt">If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule&nbsp;12b-25(b), the following should be completed. (Check box if appropriate)
+</DIV>
+
+<DIV align="center">
+<TABLE style="font-size: 10pt" cellspacing="0" border="0" cellpadding="0" width="100%">
+<!-- Begin Table Head -->
+<TR valign="bottom">
+<TD width="5%">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD><!-- VRule -->
+<TD width="1%">&nbsp;</TD>
+<TD width="3%">&nbsp;</TD>
+<TD width="2%">&nbsp;</TD>
+<TD width="88%">&nbsp;</TD>
+</TR>
+<!-- End Table Head -->
+<!-- Begin Table Body -->
+
+<TR valign="bottom">
+<TD valign="middle" rowspan="5"><DIV style="margin-left:15px; text-indent:-0px">
+<FONT face="wingdings">&#254;</FONT></DIV></TD>
+</TR>
+
+<TR valign="bottom">
+<TD style="border-right: 1px solid #000000">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">(a)
+</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">The reason described in reasonable detail in Part III of this form could not be
+eliminated without unreasonable effort or expense</TD>
+</TR>
+
+
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD style="border-right: 1px solid #000000">&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD style="border-right: 1px solid #000000">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">(b)
+</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">
+The subject annual report, semi-annual report, transition report on Form&nbsp;10-K, Form&nbsp;20-F, Form&nbsp;11-K, Form&nbsp;N-SAR or Form&nbsp;N-CSR, or portion thereof, will be filed on or before the fifteenth calendar day following the prescribed due date; or the subject quarterly report or transition report on Form&nbsp;10-Q or subject distribution report on Form&nbsp;10-D, or portion thereof, will be filed on or before the fifth calendar day following the prescribed due date; and
+</TD>
+</TR>
+<TR valign="bottom" style="line-height: 3pt"><!-- Blank Space -->
+<TD style="border-right: 1px solid #000000">&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+</TR>
+
+<TR valign="bottom">
+<TD>&nbsp;</TD>
+<TD style="border-right: 1px solid #000000">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">(c)
+</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">The accountant&#146;s statement or other exhibit required by Rule&nbsp;12b-25(c) has been attached if applicable.
+</TD>
+</TR>
+<!-- End Table Body -->
+</TABLE>
+</DIV>
+
+
+
+<DIV align="left" style="font-size: 10pt; margin-top: 12pt"><B>PART III &#151; NARRATIVE</B>
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 6pt">State below in reasonable detail why Forms 10-K, 20-F, 11-K, 10-Q, 10-D, N-SAR, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period.
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 6pt">International Stem Cell Corporation (the &#147;Company&#148;) is unable, without unreasonable effort or expense, to file its Annual Report on Form 10-KSB for the year ended December&nbsp;31, 2006 with the Securities and Exchange Commission within the prescribed time period because the Company requires additional time to review and complete the information required in the filing. In accordance with Rule 12-b-25 under the Securities Exchange Act of 1934, as amended, the Company anticipates filing its Form 10-KSB for the year ended December&nbsp;31, 2006 no later than 15 days following the prescribed due date.</DIV>
+
+
+<DIV align="left" style="margin-top: 12pt">
+<TABLE width="100%" border="0" cellpadding="0" cellspacing="0" style="font-size: 10pt; background: transparent; color: #000000">
+<TR>
+<TD width="15%"></TD>
+<TD width="1%"></TD>
+<TD width="84"></TD>
+</TR>
+<TR valign="top">
+<TD valign="middle" nowrap align="left">SEC 1344 (03-05)</TD>
+<TD>&nbsp;</TD>
+<TD><B>Persons who are to respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB control number.
+</B></TD>
+</TR>
+</TABLE>
+</DIV>
+
+
+
+<P align="center" style="font-size: 10pt">&nbsp;
+</DIV>
+
+<!-- PAGEBREAK -->
+<P><HR noshade><P>
+<H5 align="left" style="page-break-before:always">&nbsp;</H5><P>
+
+<DIV style="font-size: 10pt; font-family: 'Times New Roman',Times,serif">
+
+
+
+
+<DIV align="center" style="font-size: 10pt; margin-top: 6pt">(Attach extra Sheets if Needed)<BR>
+<B>PART IV &#151; OTHER INFORMATION</B>
+</DIV>
+
+<DIV style="margin-top: 6pt">
+<TABLE width="100%" border="0" cellpadding="0" cellspacing="0" style="font-size: 10pt">
+
+<TR valign="top" style="font-size: 10pt; color: #000000; background: transparent">
+<TD width="3%" nowrap align="left">(1)</TD>
+<TD width="1%">&nbsp;</TD>
+<TD>Name and telephone number of person to contact in regard to this notification</TD>
+</TR>
+</TABLE>
+</DIV>
+<DIV align="right">
+<TABLE style="font-size: 10pt" cellspacing="0" border="0" cellpadding="0" width="96%">
+<!-- Begin Table Head -->
+<TR valign="bottom">
+<TD width="47%">&nbsp;</TD>
+<TD width="5%">&nbsp;</TD>
+<TD width="8%">&nbsp;</TD>
+<TD width="5%">&nbsp;</TD>
+<TD width="35%">&nbsp;</TD>
+</TR>
+<!-- End Table Head -->
+<!-- Begin Table Body -->
+<TR style="font-size: 10pt">
+<TD align="center" valign="top" style="border-bottom: 1px solid #000000">William B. Adams&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="center" valign="top" style="border-bottom: 1px solid #000000">(760)&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="center" valign="top" style="border-bottom: 1px solid #000000">940-6383&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top" align="center"><DIV style="margin-left:0px; text-indent:-0px">(Name)</DIV></TD>
+<TD>&nbsp;</TD>
+<TD nowrap align="center" valign="bottom">(Area Code)
+</TD>
+<TD>&nbsp;</TD>
+<TD align="center" valign="bottom">(Telephone Number)</TD>
+</TR>
+<!-- End Table Body -->
+</TABLE>
+</DIV>
+
+
+<DIV style="margin-top: 6pt">
+<TABLE width="100%" border="0" cellpadding="0" cellspacing="0" style="font-size: 10pt">
+
+<TR valign="top" style="font-size: 10pt; color: #000000; background: transparent">
+<TD width="3%" nowrap align="left">(2)</TD>
+<TD width="1%">&nbsp;</TD>
+<TD>Have all other periodic reports required under Section&nbsp;13 or 15(d) of the Securities Exchange Act of 1934 or Section&nbsp;30 of the Investment Company Act of 1940 during the preceding 12&nbsp;months or for such shorter period that the registrant was required to file such report(s) been filed? If answer is no, identify report(s).
+</TD>
+</TR>
+<TR valign="top" style="font-size: 10pt; color: #000000; background: transparent; margin-top: 1pt">
+<TD width="3%" nowrap align="left">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+<TD align="right">Yes&nbsp;<FONT face="wingdings">&#254;</FONT>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No&nbsp;<FONT face="wingdings">&#111;</FONT>
+</TD>
+</TR>
+
+<TR>
+<TD style="font-size: 6pt">&nbsp;</TD>
+</TR>
+
+</TABLE>
+</DIV>
+
+<DIV style="font-size: 10pt; margin-left: 4%"><DIV style="border-bottom: 1px solid #000000; font-size: 10pt">
+
+</DIV>
+</DIV>
+
+<DIV style="margin-top: 6pt">
+<TABLE width="100%" border="0" cellpadding="0" cellspacing="0" style="font-size: 10pt">
+
+<TR valign="top" style="font-size: 10pt; color: #000000; background: transparent">
+<TD width="3%" nowrap align="left">(3)</TD>
+<TD width="1%">&nbsp;</TD>
+<TD>Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion thereof?
+</TD>
+</TR>
+<TR valign="top" style="font-size: 10pt; color: #000000; background: transparent; margin-top: 1pt">
+<TD width="3%" nowrap align="left">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+<TD align="right">Yes&nbsp;
+<FONT face="wingdings">&#111;</FONT>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No&nbsp;
+<FONT face="wingdings">&#254;</FONT>
+</TD>
+</TR>
+
+<TR>
+<TD style="font-size: 6pt">&nbsp;</TD>
+</TR>
+</TABLE>
+</DIV>
+
+<DIV style="font-size: 10pt; margin-left: 4%"><DIV style="border-bottom: 1px solid #000000; font-size: 10pt">
+
+</DIV>
+</DIV>
+
+<DIV style="margin-top: 6pt">
+<TABLE width="100%" border="0" cellpadding="0" cellspacing="0" style="font-size: 10pt">
+<TR>
+<TD style="font-size: 6pt">&nbsp;</TD>
+</TR>
+<TR valign="top" style="font-size: 10pt; color: #000000; background: transparent">
+<TD width="3%" nowrap align="left">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+<TD>If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made.
+</TD>
+</TR>
+<TR>
+<TD style="font-size: 6pt">&nbsp;</TD>
+</TR>
+</TABLE>
+</DIV>
+
+
+<DIV align="center" style="font-size: 10pt; margin-top: 12pt"><DIV style="border-bottom: 3px solid #000000; font-size: 1px">&nbsp;
+</DIV>
+</DIV>
+
+
+
+<DIV align="center" style="font-size: 10pt; margin-top: 24pt"><DIV style="border-bottom: 1px solid #000000; font-size: 10pt; width: 75%">International Stem Cell Corporation&nbsp;
+</DIV>
+</DIV>
+
+<DIV align="center" style="font-size: 10pt; margin-top: 2pt">(Name of Registrant as Specified in Charter)
+</DIV>
+
+<DIV align="left" style="font-size: 10pt; margin-top: 6pt">has caused this notification to be signed on its behalf by the undersigned hereunto duly authorized.
+</DIV>
+
+<DIV align="center">
+<TABLE style="font-size: 10pt" cellspacing="0" border="0" cellpadding="0" width="100%">
+<!-- Begin Table Head -->
+<TR valign="bottom">
+<TD width="3%">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+<TD width="36%">&nbsp;</TD>
+<TD width="10%">&nbsp;</TD>
+<TD width="3%">&nbsp;</TD>
+<TD width="1%">&nbsp;</TD>
+<TD width="36%">&nbsp;</TD>
+</TR>
+<!-- End Table Head -->
+<!-- Begin Table Body -->
+<TR valign="bottom">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">Date
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">April 3, 2007</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">By</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">/s/ William B. Adams</TD>
+</TR>
+<TR style="font-size: 1px">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top" style="border-top: 1px solid #000000">&nbsp;
+</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top" style="border-top: 1px solid #000000">&nbsp;</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">William B. Adams, Chief Financial Officer</TD>
+</TR>
+<TR valign="bottom">
+<TD valign="top"><DIV style="margin-left:0px; text-indent:-0px">&nbsp;
+</DIV></TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top">&nbsp;</TD>
+<TD>&nbsp;</TD>
+<TD align="left" valign="top"></TD>
+</TR>
+<!-- End Table Body -->
+</TABLE>
+</DIV>
+
+
+<P align="center" style="font-size: 10pt">&nbsp;
+</DIV>
+
+</BODY>
+</HTML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

@@ -1,0 +1,476 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ Rq1jDPO027yDBVw08Q/8GmA+leRBo4aX71/5F1ZvqWWKKB2VBGwxp4ndcnOSd3zw
+ 2nq2wbBR05EYWYUZkejIBw==
+
+<SEC-DOCUMENT>0001047469-03-011362.txt : 20030331
+<SEC-HEADER>0001047469-03-011362.hdr.sgml : 20030331
+<ACCEPTANCE-DATETIME>20030331181648
+ACCESSION NUMBER:		0001047469-03-011362
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20021231
+FILED AS OF DATE:		20030331
+EFFECTIVENESS DATE:		20030331
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			H&E EQUIPMENT SERVICES LLC
+		CENTRAL INDEX KEY:			0001177257
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-MISCELLANEOUS EQUIPMENT RENTAL & LEASING [7350]
+		IRS NUMBER:				721287046
+		STATE OF INCORPORATION:			LA
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	333-99587
+		FILM NUMBER:		03632431
+
+	BUSINESS ADDRESS:	
+		STREET 1:		11100 MEAD ROAD
+		STREET 2:		2ND FLOOR
+		CITY:			BATON ROUGE
+		STATE:			LA
+		ZIP:			70816
+		BUSINESS PHONE:		2252985232
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>a2107252znt10-k.htm
+<DESCRIPTION>FORM 12B-25
+<TEXT>
+<HTML>
+<HEAD>
+
+</HEAD>
+<BODY BGCOLOR="#FFFFFF" LINK=BLUE  VLINK=PURPLE>
+<BR>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="25%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%" ALIGN="CENTER"><FONT SIZE=3><B>UNITED STATES<BR>
+SECURITIES AND EXCHANGE COMMISSION<BR> </B></FONT><FONT SIZE=2><B>Washington, D.C. 20549<BR>
+<BR>
+FORM 12b-25<BR>
+<BR>
+NOTIFICATION OF LATE FILING</B></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="25%"><HR NOSHADE><FONT SIZE=2><B>OMB APPROVAL</B></FONT><HR NOSHADE><FONT SIZE=1><B>OMB Number:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3235-0058<BR>
+Expires: January 31, 2005<BR>
+Estimated average burden hours per&nbsp;response&nbsp;....&nbsp;2.50</B></FONT><HR NOSHADE><FONT SIZE=1><B> SEC FILE NUMBER<BR>
+333-99589<BR>
+333-99587</B></FONT><HR NOSHADE><FONT SIZE=1><B> CUSIP NUMBER<BR>
+404085AF9<BR>
+404085AB8</B></FONT><HR NOSHADE></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+(CHECK&nbsp;ONE):</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="17%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#253;</FONT>&nbsp;Form&nbsp;10-K</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="18%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;20-F</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="13%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;11-K</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="13%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;10-Q</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="15%" VALIGN="TOP"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#111;</FONT>&nbsp;Form&nbsp;N-SAR</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="17%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="18%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="13%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="13%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="15%" VALIGN="TOP"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="14%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="17%"><FONT SIZE=2>For Period Ended:</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=7><FONT SIZE=2>December 31, 2002</FONT><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 10-K</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 20-F</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 11-K</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form 10-Q</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form N-SAR</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD WIDTH="14%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%" VALIGN="TOP"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=9 VALIGN="TOP"><FONT SIZE=2><FONT FACE="WINGDINGS">&#111;</FONT> Transition Report on Form N-SAR</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="14%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=3><FONT SIZE=2>For the Transition Period Ended:</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 ALIGN="CENTER" VALIGN="TOP"><FONT SIZE=2><I>Read Instruction (on back page) Before Preparing Form. Please Print or Type.<BR> </I></FONT><FONT SIZE=2><B>Nothing in this form shall be construed to imply that the Commission has<BR>
+verified any information contained herein.</B></FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2>If the notification relates to a portion of the filing checked above, identify the Item(s) to which the notification relates:</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+<BR></FONT>
+<HR NOSHADE></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><BR><FONT SIZE=2><B>PART I &#151; REGISTRANT INFORMATION<BR> </B></FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+H&amp;E EQUIPMENT SERVICES L.L.C.</FONT><HR NOSHADE><FONT SIZE=2> Full Name of Registrant</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+Not applicable.</FONT><HR NOSHADE><FONT SIZE=2> Former Name if Applicable</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+11100 Mead Road, Suite 200</FONT><HR NOSHADE><FONT SIZE=2> Address of Principal Executive Office (Street and Number)</FONT></TD>
+</TR>
+<TR VALIGN="BOTTOM">
+<TD COLSPAN=11 VALIGN="TOP"><FONT SIZE=2><BR>
+Baton Rouge, Louisiana 70816</FONT><HR NOSHADE><FONT SIZE=2> City, State and Zip Code<BR></FONT>
+</TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2><B>PART II &#151; RULES 12b-25(b) AND (c)  </B></FONT></P>
+
+<P><FONT SIZE=2>If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule 12b-25(b), the following should be completed.
+(Check box if appropriate) </FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="84%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="12%" ALIGN="CENTER"><FONT SIZE=2>(a)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="86%"><FONT SIZE=2>The reasons described in reasonable detail in Part III of this form could not be eliminated without unreasonable effort or expense;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="12%" ALIGN="CENTER"><FONT SIZE=2>(b)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="86%"><FONT SIZE=2>The subject annual report, semi-annual report, transition report on Form 10-K, Form 20-F, 11-K or Form N-SAR, or portion thereof,</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="12%"><FONT SIZE=2><FONT FACE="WINGDINGS">&#253;</FONT></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="86%"><FONT SIZE=2>will be filed on or before the fifteenth calendar day following the prescribed due date; or the subject quarterly report of transition report on Form 10-Q, or portion thereof will be filed on or before the fifth calendar
+day following the prescribed due date; and</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="12%" ALIGN="CENTER"><FONT SIZE=2>(c)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="86%"><FONT SIZE=2>The accountant's statement or other exhibit required by Rule 12b-25(c) has been attached if applicable.</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2><B>PART III &#151; NARRATIVE  </B></FONT></P>
+
+<P><FONT SIZE=2>State below in reasonable detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, N-SAR, or the transition report or portion thereof, could not be filed within the prescribed time
+period. </FONT></P>
+
+<P><FONT SIZE=2>During
+the preparation of the audited consolidated financial statements for the year ended December&nbsp;31, 2002, the Company discovered errors in certain accounts related to the timing of rental
+revenues for the years ended December&nbsp;31, 1998 1999 and 2001. As a result, the Company is currently in the process of determining the potential restatement impact to its financial statements
+for the applicable prior periods along with the impact on the 2002 consolidated financial statements. </FONT></P>
+
+<P><FONT SIZE=2>The
+Company believes it will be able to file its 2002 Form&nbsp;10-K report on or before the fifteenth calendar day following the prescribed due date. </FONT></P>
+
+<HR NOSHADE>
+<!-- ZEQ.=1,SEQ=1,EFW="2107347",CP="H&E EQUIPMENT SERVICES LLC",DN="1",CHK=171412,FOLIO='blank',FILE='DISK026:[03NYC0.03NYC3570]MA3570A.;11',USER='CNAPOLE',CD='31-MAR-2003;15:24' -->
+
+<P><FONT SIZE=2><B>PART IV &#151; OTHER INFORMATION  </B></FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>(1)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>Name and telephone number of person to contact in regard to this notification</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%" ALIGN="CENTER"><FONT SIZE=2>Lindsay Jones</FONT><HR NOSHADE><FONT SIZE=2> (Name)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%" ALIGN="CENTER"><FONT SIZE=2>(801)</FONT><HR NOSHADE><FONT SIZE=2> (Area Code)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%" ALIGN="CENTER"><FONT SIZE=2>908-4322</FONT><HR NOSHADE><FONT SIZE=2> (Telephone Number)</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>(2)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for such shorter period that
+the registrant was required to file such report(s) been filed? If answer is no, identify report(s).</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+<FONT FACE="WINGDINGS">&#253;</FONT> Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT FACE="WINGDINGS">&#111;</FONT> No</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD COLSPAN=5><BR><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>(3)</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion
+thereof?</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><FONT FACE="WINGDINGS">&#253;</FONT> Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT FACE="WINGDINGS">&#111;</FONT> No</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2>If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made.</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD COLSPAN=5><FONT SIZE=2><BR>
+The Company currently estimates the impact of the restatement will decrease previously reported net income or loss (with corresponding applicable adjustments to unbilled receivables, deferred revenues, and members' equity) by $400,000 to $600,000 for
+the year ended December 31, 2001 and $1.0 million to $1.5 million for the years prior to the year ended December 31, 2000.</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD COLSPAN=5><BR><HR NOSHADE></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="45%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2><BR>
+&nbsp;</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="45%" ALIGN="CENTER"><FONT SIZE=2>H&amp;E EQUIPMENT SERVICES L.L.C.</FONT><HR NOSHADE><FONT SIZE=2> (Name of Registrant as Specified in Charter)<BR></FONT>
+</TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="22%"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+
+<P><FONT SIZE=2>has
+caused this notification to be signed on its behalf by the undersigned hereunto duly authorized. </FONT></P>
+
+<!-- User-specified TAGGED TABLE -->
+<TABLE WIDTH="100%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="5%"><FONT SIZE=2><BR>
+Date</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="46%"><FONT SIZE=2><BR>
+March 31, 2003</FONT></TD>
+<TD WIDTH="5%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="4%"><FONT SIZE=2><BR>
+By</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2><BR>&nbsp;</FONT></TD>
+<TD WIDTH="35%"><FONT SIZE=2><BR>
+/s/ Lindsay C. Jones</FONT></TD>
+</TR>
+<TR VALIGN="TOP">
+<TD WIDTH="5%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="46%"><HR NOSHADE></TD>
+<TD WIDTH="5%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="4%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="35%"><HR NOSHADE><FONT SIZE=2> Name:&nbsp;&nbsp;Lindsay C. Jones<BR>
+Title:&nbsp;&nbsp;&nbsp;&nbsp;Chief Financial Officer<BR></FONT>
+</TD>
+</TR>
+</TABLE>
+<!-- end of user-specified TAGGED TABLE -->
+
+<!-- User-specified TAGGED TABLE -->
+<DIV ALIGN="CENTER"><TABLE WIDTH="81%" BORDER=0 CELLSPACING=0 CELLPADDING=0>
+<TR VALIGN="TOP">
+<TD WIDTH="18%" ALIGN="CENTER"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><HR NOSHADE></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><FONT SIZE=2><B>ATTENTION</B></FONT></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><HR NOSHADE></TD>
+<TD WIDTH="2%"><FONT SIZE=2>&nbsp;</FONT></TD>
+<TD WIDTH="18%" ALIGN="CENTER"><FONT SIZE=2>&nbsp;</FONT></TD>
+</TR>
+</TABLE></DIV>
+<!-- end of user-specified TAGGED TABLE -->
+
+<P ALIGN="CENTER"><FONT SIZE=2><B> Intentional misstatements or omissions of fact<BR>
+constitute Federal Criminal Violations<BR>
+(SEE 18 U.S.C. 1001).  </B></FONT></P>
+
+<HR NOSHADE>
+<HR NOSHADE>
+<!-- ZEQ.=2,SEQ=2,EFW="2107347",CP="H&E EQUIPMENT SERVICES LLC",DN="1",CHK=356362,FOLIO='blank',FILE='DISK026:[03NYC0.03NYC3570]MA3570A.;11',USER='CNAPOLE',CD='31-MAR-2003;15:24' -->
+<!-- THIS IS THE END OF A COMPOSITION COMPONENT -->
+<BR>
+<!-- SEQ=,FILE='QUICKLINK',USER=OALBERT,SEQ=,EFW="2107347",CP="H&E EQUIPMENT SERVICES LLC",DN="1" -->
+<!-- TOCEXISTFLAG -->
+</BODY>
+</HTML>
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

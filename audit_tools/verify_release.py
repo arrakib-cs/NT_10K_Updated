@@ -36,6 +36,21 @@ def verify_file(path):
                 n=sum(int(float(r[k])) for k in ('tn','fp','fn','tp'))
                 require(n==int(float(r['n']))==counts.setdefault(r['period'],n),'Paired denominators')
                 require(0<=float(r['roc_auc'])<=1 and 0<=float(r['brier'])<=1,'Metric range')
+        p='output/audit/primary/'
+        grid=rows(p+'ml_metrics.csv')
+        require(len(grid)==len({r['model'] for r in grid})==210,'Forecast registry')
+        require(len({r['sample_sha256'] for r in grid})==1,'Prediction samples')
+        require(all(sum(int(r[k]) for k in ('tn','fp','fn','tp'))==int(r['n'])==406 for r in grid),'Grid counts')
+        require(len(rows(p+'ml_gates.csv'))==96,'Finance gates')
+        primary={r['model']:r for r in grid}
+        tests=rows(p+'ml_paired.csv')
+        require(len(tests)==1292,'Contrast count')
+        for r in tests:
+            a,b,k=r['model'],r['reference'],r['metric']
+            require(abs(float(primary[a][k])-float(primary[b][k])-float(r['estimate']))<1e-10,'Unpaired delta')
+        require(len(rows('output/final/exhibits/catalog.csv'))==22,'Table inventory')
+        require(all('output/final/exhibits/T%02d.csv'%i in names for i in range(1,23)),'Numbered exhibits')
+        require(not any(k.startswith(p+'private_') for k in names),'Private rows')
         print(len(hashes),'verified members. Annual totals, audit coverage and classification counts agree.')
         return hashes
 

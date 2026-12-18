@@ -1,10 +1,10 @@
 # Validation report
 
-Run 20261218T045102954265Z UTC — SUCCESS_WITH_RESEARCH_BLOCKS
+Run 20261218T053714602874Z UTC — SUCCESS_WITH_RESEARCH_BLOCKS
 
 ## Software and environment
 
-237 passed, 0 failed, 0 errors and 0 skipped. Unit tests use synthetic records. See [test log](../output/logs/20261218T045102954265Z/tests.log) for library warnings and [JUnit XML](../output/logs/20261218T045102954265Z/junit.xml) for individual cases. The earlier financial join failed on second versus nanosecond timestamps. It now normalizes precision before requiring strictly earlier, same-firm records.
+247 passed, 0 failed, 0 errors and 0 skipped. Unit tests use synthetic records. See [test log](../output/logs/20261218T053714602874Z/tests.log) for library warnings and [JUnit XML](../output/logs/20261218T053714602874Z/junit.xml) for individual cases. The earlier financial join failed on second versus nanosecond timestamps. It now normalizes precision before requiring strictly earlier, same-firm records.
 
 | suite                |   cases |
 |:---------------------|--------:|
@@ -18,6 +18,8 @@ Run 20261218T045102954265Z UTC — SUCCESS_WITH_RESEARCH_BLOCKS
 | test_ml              |       4 |
 | test_narrative       |      21 |
 | test_pilot           |       6 |
+| test_primary         |       6 |
+| test_primary_econ    |       4 |
 | test_public_facts    |       3 |
 | test_public_ingest   |       8 |
 | test_research        |      12 |
@@ -43,7 +45,7 @@ Run 20261218T045102954265Z UTC — SUCCESS_WITH_RESEARCH_BLOCKS
 * Verified 125 estimable contrasts across 23 specifications against sample IDs, Student t probabilities, confidence bounds, stars and Holm corrections. Within-estimator coefficients and corrected covariance agree with an explicit dummy regression on an unbalanced test panel.
 * Checked 30 registered models against the dataset fingerprint and mature label dates. The main test contains 511 matched prediction IDs. Historical models are separate.
 * Reviewed inputs remain separate from the provisional freeze. See [linkage](../output/audit/linkage/summary.json), [deadline cases](../output/audit/deadlines/summary.json), [financial vintages](../output/audit/financial/summary.json), [coding](../output/audit/pilot/summary.json) and [evidence coverage](../output/audit/10_validated.json).
-* All newly written result hashes were rechecked. Code fingerprint is 39c7a840d28eeba6005df2a38253c78358ec5842220f00dafa2f49ad59e9e5b2. [Manifest](../output/manifest.json) includes output hashes and dependency versions. The historical source inventory contains the original file hashes.
+* All newly written result hashes were rechecked. Code fingerprint is 8fa7fdaabf4e1730864ea762deae29581205b051152bab966681b7211a341f3e. [Manifest](../output/manifest.json) includes output hashes and dependency versions. The historical source inventory contains the original file hashes.
 
 ## Audit dispositions
 

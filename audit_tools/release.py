@@ -94,6 +94,8 @@ def reports(m):
         al['human_validated'],ext['confirmatory'],f['matched_events'],gates['samples']['market'],gates['samples']['survival']]),
         'Evidence changed. Reappraise claims before a new release.')
     require(pilot['pairs']==50 and pilot['header_pair']==50 and v['pilot_outstanding']==0,'Incomplete pilot')
+    storage=read('output/final/storage_plan.json')
+    packet=read('output/restricted_review/manifest.json')
     issues='\n'.join(f'|{k}|{n}|' for k,n in status.items())
     p=pilot
     out={}
@@ -118,13 +120,17 @@ def reports(m):
 |Reviewed original reports|{v['verified_originals']}|A dated issuer history and adjudication are required|
 |Public candidate annual financial facts|{v['candidate_financial']:,}|Prior period screens. {v['reviewed_pit']} pass the reviewed vintage gate.|
 
+The local-only private event review packet at output/restricted_review/index.html assembles the 50 pairs, including excerpts, original hashes, missing acceptance times and a blank independent reviewer worksheet. It detected {packet['later_cover_cues']} candidate filing-status excerpts. A later cover page serves retrospective verification only. No category or eligibility value is assigned from it. The six early pairs from 2000 through 2002 have clock or document issues. A 2003 case has a revised notice. Resolve those seven first. The packet is excluded from the evaluation ZIP and must stay separate from blinded annotation.
+
 The {u['supporting_quarters']} extra quarters contain {u['supporting_index_notices']:,} indexed support notices outside 2000–2024. They inform lookback and follow-up. A partial terminal quarter cannot establish a completed observation period. The 41,073 public keys and the vendor records have different units. Do not subtract them to estimate exclusions. See [attrition](../output/audit/verification/attrition.csv), [yearly denominators](../output/audit/verification/annual.csv), [coverage](../output/audit/verification/coverage.csv), [exceptions](../output/audit/verification/flag_counts.csv) and [methods](SEC_VERIFICATION_METHODS.md).
 
 ## Source pilot and failure ledger
 
-The study received {int((docs.method=='GET').sum())} document GET attempts across both sessions, with {v['failed_attempts']} failed attempt receipts across SEC acquisition. One original used a legacy wrapper, two early primary payloads lacked a filename and a large annual filing exceeded the original byte cap. The parser now preserves structurally bounded early records without inventing a filename. Blank names still prevent header confirmation. The public submission size justified a 256 MiB allowance restricted to that one report. Three originals were registered locally after checks. The large report was downloaded again. The updated pilot digest is `{p['plan_sha256']}`. The approved target keys stayed fixed. The revised cap changes the request fingerprint.
+The [new follow-up](SEC_VERIFICATION_REPORT.md) covers 98 additional notices with no original in the metadata. It stays outside the paired pilot.
 
-All {p['notice_available']} notices and {p['report_available']} annual documents are present. {p['original_agrees']} annual accessions agree with the original selected by the metadata screen. For the 50 selected pairs, overlapping review flags are {json.dumps(p['flags'],sort_keys=True)}. The exception counts can overlap. The private pilot review queue preserves the requested and observed accessions and original evidence hashes. A successful header match does not establish issuer continuity, a valid extension or exact dissemination.
+The study received {int((docs.method=='GET').sum())} document GET attempts across the paired pilot and the new no-original sample, with {v['failed_attempts']} failed attempt receipts across SEC acquisition. Three additional timeout receipts concern one successfully recovered follow-up notice. One original used a legacy wrapper, two early primary payloads lacked a filename and a large annual filing exceeded the original byte cap. The parser now preserves structurally bounded early records without inventing a filename. Blank names still prevent header confirmation. The public submission size justified a 256 MiB allowance restricted to that one report. Three originals were registered locally after checks. The large report was downloaded again. The updated pilot digest is `{p['plan_sha256']}`. The approved target keys stayed fixed. The revised cap changes the request fingerprint.
+
+All {p['notice_available']} notices and {p['report_available']} annual documents are present. {p['original_agrees']} annual accessions agree with the original selected by the metadata screen. For the 50 selected pairs, overlapping review flags are {json.dumps(p['flags'],sort_keys=True)}. The exception counts can overlap. The filing ledger matches {sec['documents_matched']} of the 198 stored documents to the submissions fields, including primary filenames. The private review queue preserves the requested accessions and original evidence hashes. A successful header match does not establish issuer continuity, a valid extension or exact dissemination. Only {p['part_ii'].get('checked',0)} Part II marks were read as checked, {p['part_ii'].get('ambiguous',0)} were ambiguous and {p['part_ii'].get('unknown',0)} remained unknown. Do not infer eligibility from these marks.
 
 Part III sections yielded {p['section'].get('candidate',0)} candidates. On {p['compared']} nonempty comparable text pairs, the median Jaccard overlap of case-folded word-trigram sets was {p['median_word_trigram_jaccard']:.3f}. {p['exact_shingle_sets']} shared all shingles. These checks compare source text to the extracted candidate section. Boundaries, formatting and standard instructions can explain differences. No manual accuracy rate is inferred. The pilot conditions on proposed observed filings. It cannot estimate the rate of omissions among harder cases.
 
@@ -135,7 +141,7 @@ Among {int(diff.included_n):,} public source leads, {diff.included_rate:.1%} lac
 The [financial review](../output/audit/verification/finance_coverage.csv) separates genuine zeros, negative values, revisions and missing fields. A field-level availability count can exceed the number of notices with a usable positive denominator. The {audit('06_eligibility')['known_prior_outcomes']:,} supplied histories with earlier outcomes remain left-truncated proxies. No denominators, industry assignments or auditor histories have been promoted into a verified forecast.
 """)
     add('TRUST_SCORE_VALIDATION_REPORT','Validation of disclosure measures',f"""
-**Overall score withheld.** There are {al['human_validated']} independently adjudicated records and {al['trust_scored']} overall scores among {al['candidates']:,} candidates. Neither lexical precision nor the meaning of a proposed score has been established. The new contribution is an auditable measurement design with separate constructs and release criteria. [Methods](TRUST_SCORE_METHODOLOGY.md) and [reader supplement](MEASUREMENT_MANUAL.md).
+**Validation withheld.** There are {al['human_validated']} independently adjudicated records and {al['trust_scored']} validated scores among {al['candidates']:,} candidates. Neither lexical precision nor the meaning of a proposed score has been established. The new contribution is an auditable measurement design with separate constructs and release criteria. [Methods](TRUST_SCORE_METHODOLOGY.md) and [reader supplement](MEASUREMENT_MANUAL.md).
 
 |Diagnostic|Result|Interpretation|
 |---|---:|---|
@@ -162,7 +168,7 @@ A provisional design samples {al['validation_plan_n']} components for a common p
 |Earlier word increment|{int(result.n)}|{point(delta('main'))}|
 |Earlier word increment, previously unseen firms|{int(row(old,model='Ridge_HSN_text',period='unseen_firm').n)}|{point(delta('unseen_firm'))}|
 |New ridge with structured and narrative cues|{int(base.n)}|{base.roc_auc:.4f}|
-|New ridge with added characters|{int(best.n)}|{point(i)}|
+|New ridge with added characters|{int(best.n)}|{i.estimate:.4f} [{i.low:.4f}, {i.high:.4f}]|
 |Paired character increment|{int(best.n)}|{point(a)}|
 |Paired word increment on unfamiliar templates|{int(w.n) if 'n' in w else ext['evaluated']['main_novel']['rows']}|{point(change('Ridge_words','roc_auc','main_novel'))}|
 
@@ -203,11 +209,13 @@ The verified panel does not support deadline regressions, managerial performance
 
 The minimum forest impurity reduction was {checks['min_gini']:.4f}. The signed permutation change reached {checks['min_permutation']:.5f}. The maximum absolute prediction error from summing local XGBoost log-odds contributions was {checks['max_shap_error']:.3g}. These are properties of fitted functions. The [coefficient stability table](../output/audit/extension/stability.csv) uses training-block standardized scales. Interpret correlated words and rescaled variables cautiously.
 
-Rolling weekends and screened closures changes {stats['calendar_changes']:,} reference-cohort proxy labels under assumed eligibility. The [misclassification calculation](../output/tables/independent/misclassification.csv) asks how sensitive the coefficient is to targeted errors, without modifying observations. [Year omission](../output/tables/independent/omit_year.csv), [selection bounds](../output/tables/independent/selection.csv) and [sensitivity estimates](../output/tables/independent/sensitivity.csv) address separate risks. Time from notice to resolution and missed extension have different starting dates.
+Accounting for weekends and screened closures changes {stats['calendar_changes']:,} reference-cohort proxy labels under assumed eligibility. The [misclassification calculation](../output/tables/independent/misclassification.csv) asks how sensitive the coefficient is to targeted errors, without modifying observations. [Year omission](../output/tables/independent/omit_year.csv), [selection bounds](../output/tables/independent/selection.csv) and [sensitivity estimates](../output/tables/independent/sensitivity.csv) address separate risks. Time from notice to resolution and missed extension have different starting dates.
 
 [Hypothetical review scenarios](../output/audit/extension/utility.csv) use TP/n minus FP/n times t/(1−t). Threshold t expresses a hypothetical trade-off. No dollar gain, causal welfare effect or optimal action is identified. The archived study has {market['linked']:,} unambiguous short-window links among {market['candidates']:,} candidates. Daily benchmark factors cover {audit('independent/factors')['daily_observations']:,} sessions for review, but issuer returns and dated security links remain missing. [Archive diagnostics](MARKET_REVIEW.md) do not establish an investor-attention mechanism.
 """)
     add('REMAINING_BLOCKERS','Evidence required to proceed',f"""
+**Storage constraint.** The outstanding SEC document plan covers {storage['requests']:,} notices and related submissions. Their listed sizes total {storage['listed_GiB']:.1f} GiB before indexes, temporary files, parsing and other work. The project drive had about {__import__('shutil').disk_usage(ROOT).free/1024**3:.1f} GiB available during review. Even without transfer time, the existing 1.1-second spacing implies {storage['min_wait_hours']:.1f} hours. {storage['above_regular_limit']} documents exceed the ordinary single-response limit. The [request budget](../output/final/storage_plan.json) reconciles the plan to the public bulk archive by CIK and accession. These are listed sizes, not observed transfer volumes. The review requires substantially more local space or an approved alternative preservation strategy. No original has been deleted or moved to make room.
+
 1. **Identity and timing.** Review the {p['pairs']} pair files in the private output/audit/document_pilot/review_queue.csv, including {p['pairs']-p['source_consistent']} with unresolved screen conflicts. Confirm dated bidirectional issuer mappings, originals, amendments, public timestamps and linked source hashes. Review the unresolved population independently, including notices without a clear original. The pilot deliberately overrepresents likely matches. Expanding to thousands of filings requires a coverage and storage plan after this review.
 2. **Endpoints.** Document the historical issuer class, filing regime, closure calendar, special relief, conditions and relevant exhibits for each period. Establish continuous coverage through the applicable deadline or competing exit. Confirm legal and voluntary clocks separately. Use the [input contract](VALIDATED_INPUTS.md). Never infer absence from a missing file.
 3. **Point-in-time risk.** Verify publication dates, release versions, units, asset and equity denominators, auditor and industry histories, trading availability and nonfinancial risk controls. Review amended values only as of their actual releases. Start with [public candidates](PUBLIC_FINANCE.md) and [financial vintages](FINANCIAL_VINTAGES.md).
@@ -235,9 +243,9 @@ The next defensible milestone is a reviewed linkage pilot plus independent calib
     add('REPRODUCIBILITY_REPORT','Reproduction and integrity checks',f"""
 Master run `{m['run_id']}` ended **{m['state']}**. The local release verified {len(m['inputs'])} fixed source hashes, {len(m['supporting_inputs'])} supporting fingerprints, {len(m['code'])} code, protocol and configuration files, and {len(m['outputs'])} listed outputs including validation logs. The manifest and the run log copy agree.
 
-The standard 64-bit CPython 3.12 environment uses locked binary dependencies in requirements.txt. Pip returned {m['pip_check']}. With seed {m['seeds']['rebuild']} the synthetic suite ran {m['tests']['tests']} tests with {m['tests']['passed']} passes, {m['tests']['failures']} failures, {m['tests']['errors']} errors and {m['tests']['skipped']} skips. See the private {m['logs']}/tests.log for warnings. Passing fixtures do not certify event evidence.
+The standard 64-bit CPython 3.12 environment uses locked binary dependencies in requirements.txt. The pip check returned "{m['pip_check']}" With seed {m['seeds']['rebuild']} the synthetic suite ran {m['tests']['tests']} tests with {m['tests']['passed']} passes, {m['tests']['failures']} failures, {m['tests']['errors']} errors and {m['tests']['skipped']} skips. See the private {m['logs']}/tests.log for warnings. Passing fixtures do not certify event evidence.
 
-The baseline SHA-256 inventory and private pre-edit snapshot reconcile in [BASELINE_AUDIT.md](BASELINE_AUDIT.md). The previous {b['passed']} tests are verified by archived JUnit. The then-existing expanded tree passed {b['retest']['passed']} before new implementation. An intermediate offline run with one pilot document passed 236 tests. Collection failures and recovery are documented in [the sample report](VERIFIED_SAMPLE_REPORT.md). No duplicate receipt was counted as a second filing. The active record is the [public manifest](../output/final/manifest_public.json), with private paths and event IDs omitted. Code SHA-256 `{m['code_sha256']}`. For internal audit use output/manifest.json.
+The baseline SHA-256 inventory and private pre-edit snapshot reconcile in [BASELINE_AUDIT.md](BASELINE_AUDIT.md). The previous {b['passed']} tests are verified by archived JUnit. The then-existing expanded tree passed {b['retest']['passed']} before new implementation. An intermediate offline run with one pilot document passed 236 tests. Collection failures and recovery are documented in [the sample report](VERIFIED_SAMPLE_REPORT.md). No duplicate receipt was counted as a second filing. The aggregate record is the [public manifest](../output/final/manifest_public.json), with private paths and event IDs omitted. Code SHA-256 `{m['code_sha256']}`. For internal audit use output/manifest.json.
 
 ## Reproduce from the project root
 
@@ -249,7 +257,7 @@ The baseline SHA-256 inventory and private pre-edit snapshot reconcile in [BASEL
 Independent recomputation covered {checks['checks']} model-period records. Maximum AUC discrepancy {checks['max_auc_error']:.2g} and maximum log-loss discrepancy {checks['max_loss_error']:.2g}. The model matrix preserves identical IDs for each comparison. Full event-level predictions, attribution rows, filed narratives, coding forms, local settings, fitted objects and contact information stay private. No public upload occurred.
 """)
     add('FINAL_RESEARCH_AUDIT','When firms fail to file on time',f"""
-**The rebuild supports an exploratory paper draft and replication audit. It does not yet support a validated Trust score or confirmatory prediction claim.** In the 2020–24 historical comparison, adding word features to the baseline cues on {ext['evaluated']['main_novel']['rows']} unfamiliar templates changed mean log loss by {point(w)}. The interval includes no change. The [dashboard](../output/final/dashboard.html) separates coverage, model results and independent verification.
+**The rebuild supports an exploratory paper draft and replication audit. It does not yet support a validated Trust score or confirmatory prediction claim.** In the 2020–24 historical comparison, adding word features to the baseline cues on {ext['evaluated']['main_novel']['rows']} notices with unfamiliar templates changed mean log loss by {point(w)}. The interval includes no change. The [dashboard](../output/final/dashboard.html) separates coverage, model results and independent verification.
 
 |Research stage|Before this revision|Current evidence|
 |---|---|---|
@@ -258,7 +266,7 @@ Independent recomputation covered {checks['checks']} model-period records. Maxim
 |3. Prior information|Supplied financial dates and unreviewed bulk matches|{v['candidate_financial']:,} public candidate matches, {v['reviewed_pit']} reviewed. Indexed histories at three windows.|
 |4. Measurement|Rule hits and 60 blinded pilot records|{al['raw_mapped']:,} source offsets, {al['weight_comparisons']} weighting checks and an independent validation design. No human validation.|
 |5. Benchmarks|Ridge with text {result.roc_auc:.4f} AUC on {int(result.n)} cases|Exact benchmark reproduced. Verified B0–B6 comparison withheld.|
-|6. Incremental tests|Exact-text sensitivity|{ext['evaluated']['main']['models']} models with cutoff removal, temporal embargo, near-template and ensemble checks. Peak {best.roc_auc:.4f} AUC on {int(best.n)} different cases.|
+|6. Incremental tests|Exact-text sensitivity|{ext['evaluated']['main']['models']} models with cutoff removal, temporal embargo, near-template and ensemble checks. Peak {best.roc_auc:.4f} AUC on {int(best.n)} cases after excluding nine boundary cases.|
 |7. Other analyses|{stats['models']} proxy specifications and archive-only returns|Additional partial fit and negative-control checks. Survival and daily event studies remain blocked.|
 |8. Reproduction|Output drift after manual stages|{checks['checks']} model-period checks and {stats['terms']} independent regression checks.|
 |9. Scientific audit|{b['issues']['FIXED_AND_VERIFIED']} narrow corrections verified|{verified} narrow fixes verified. All {len(track)} dispositions, evidence requirements and residual threats retained.|
@@ -332,7 +340,12 @@ footer{font-size:13px;color:#58717e;padding-top:20px}@media(max-width:800px){#ca
     body+=f"""<header><small>Annual reporting &nbsp; / &nbsp; Exploratory research</small><h1>When firms fail to file on time</h1>
 <p>Does the wording of a late notice improve a forecast after the issuer’s filing history, stated reasons and expectations are known?</p></header>
 <div id="cards">{cards()}</div>
-<section><h2>Additional text leaves the answer open</h2>
+<section><h2>Does the primary score add information?</h2>
+<p><b>4,851 candidate scores</b> have all three inputs. The equal-weight M1 combines credibility, timeliness and integrity. On {s['primary']['eligible']} matched historical notices, adding M1 after timeliness moved ridge AUC from {s['primary']['baseline_auc']} to {s['primary']['augmented_auc']}. The paired log-loss change was {s['primary']['delta_log_loss']} with a 95% interval. The direction remains uncertain.</p>
+<p>The pooled association reversed within firms. The current outcome can influence a later timeliness value. Independent validation is still required.</p>
+<a href="exhibits/index.html">Explore 22 tables and four figure panels</a>
+<a href="../../docs/TRUST_COMPONENT_ABLATION_REPORT.md">Read the twelve component comparisons</a></section>
+<section><h2>Earlier text tests on the broader sample</h2>
 <p>On {s['extension_n']} matched notices, the character model ranked highest by AUC ({s['highest_auc']:.4f}). Its estimated change against the cue model was {s['character_delta_auc'][0]:+.4f}. The paired interval includes zero. The lowest log loss came from {s['best_by_loss']}. These results use the supplied delay proxy.</p>
 <label>Evaluation <select id="period">{options}</select></label>
 <label>Metric <select id="metric"><option value="roc_auc">AUC</option><option value="log_loss">Log loss</option></select></label>
@@ -351,20 +364,32 @@ footer{font-size:13px;color:#58717e;padding-top:20px}@media(max-width:800px){#ca
 function update(){document.querySelector('#chart').innerHTML=charts[p.value+m.value];document.querySelector('#results').innerHTML=tables[p.value]}p.onchange=m.onchange=update;update()</script></html>"""
     write(FINAL/'dashboard.html',body)
 
-def package(m,out):
+def package(m,out,extras):
     body=dict(members(ROOT))
     attachments=[
         'run_evaluation.ps1','audit_tools/release.py','audit_tools/verify_release.py','audit_tools/register_pilot.py',
+        'audit_tools/storage_plan.py','audit_tools/review_packet.py','output/final/storage_plan.json',
         'docs/baseline_inventory.json','docs/VALIDATION_REPORT.md','docs/RESEARCH_AUDIT_TRACKER.csv',
         'docs/PROJECT_STATUS.md','docs/SAMPLE_CONSTRUCTION.md','docs/MISSING_DATA_REPORT.md',
         'docs/DATA_DICTIONARY.csv','docs/FINANCIAL_INVENTORY.csv',
         'output/final/dashboard.json','output/final/dashboard.html']
     attachments.extend('docs/'+name+'.md' for name in out)
+    attachments.extend(['audit_tools/primary_release.py','audit_tools/folio.py','audit_tools/expand.py',
+        'src/features/primary.py','src/econometrics/primary.py','src/ml/primary.py','scripts/20_primary.py',
+        'tests/test_primary.py','tests/test_primary_econ.py','docs/ORIGINAL_PIPELINE_AUDIT.md','docs/literature_comparison.csv',
+        'output/tables/05_financial.csv'])
+    attachments.extend('output/final/exhibits/'+p for p in extras)
+    attachments.extend('output/audit/primary/'+p for p in (
+        'econ_checks.csv econ_controls.csv econ_diagnostics.csv econ_estimates.csv econ_feedback.csv econ_joint.csv '
+        'econ_nested.csv econ_sensitivity.csv ml_calibration.csv ml_curves.csv ml_gates.csv ml_groups.csv '
+        'ml_importance.csv ml_intervals.csv ml_metrics.csv ml_paired.csv ml_summary.json ml_validation.csv '
+        'score_archive.csv score_construct.csv score_corr.csv score_cues.csv score_describe.csv score_ff12.csv '
+        'score_notice_year.csv score_windows.csv summary.json').split())
     def include(folder,names):
         attachments.extend('output/'+folder+'/'+name for name in names.split())
     include('audit/verification','attrition.csv coverage.csv selection.csv annual.csv finance_coverage.csv flag_counts.csv')
     include('audit/document_pilot','yearly.csv summary.json')
-    include('audit/measurement','coverage.csv sensitivity.csv design.csv precision.csv power.csv')
+    include('audit/measurement','summary.json strata.csv coverage.csv sensitivity.csv design.csv precision.csv power.csv')
     include('audit/extension','metrics.csv intervals.csv paired.csv tests.csv calendar.csv utility.csv calibration.csv calibration.png calibration.pdf stability.csv prospective.csv validation.csv')
     include('tables','12_estimates.csv 03_public_population.csv 11_annual.csv 10_attrition.csv 11_delay.csv 11_reasons.csv')
     include('tables/benchmarks','metrics.csv calibration.csv paired.csv intervals.csv utility.csv yearly.csv validation.csv')
@@ -394,7 +419,7 @@ def package(m,out):
     body['output/final/manifest_public.json']=(FINAL/'manifest_public.json').read_bytes()
     body['START_HERE.md']=("""# NT 10-K evaluation pack
 
-Open [the local dashboard](output/final/dashboard.html) and [audit](docs/FINAL_RESEARCH_AUDIT.md). The aggregate archive supports offline review of the comparisons, methods, code, test evidence and unresolved restrictions. No validated disclosure score or confirmatory model is released.
+Open [the primary table and figure collection](output/final/exhibits/index.html), [the local dashboard](output/final/dashboard.html) and [audit](docs/FINAL_RESEARCH_AUDIT.md). The aggregate archive supports offline review of the comparisons, methods, code, test evidence and unresolved restrictions. No validated disclosure score or confirmatory model is released.
 
 To check this archive without access to the source data, run audit_tools/verify_release.py with Python 3.12 and supply the ZIP path. It checks the member inventory, SHA-256 checksums, classification denominators and audit ledger. See [reproduction](docs/REPRODUCIBILITY_REPORT.md) for the distinction between a package audit and a full local rerun. Links to private source files, local logs, individual predictions, assignment forms and older archival artifacts intentionally remain available only in the private workspace.
 """).encode()
@@ -416,15 +441,31 @@ To check this archive without access to the source data, run audit_tools/verify_
     for name,h in hashes.items():
         if name!='START_HERE.md':require(sha(name)==h,'Source changed during packaging '+name)
     result=dict(run=m['run_id'],archive=EXPORT.relative_to(ROOT).as_posix(),bytes=EXPORT.stat().st_size,
-                sha256=sha(EXPORT),members=len(body),package_files=hashes,master_manifest=sha('output/manifest.json'))
+                sha256=sha(EXPORT),members=len(body),package_files=hashes,master_manifest=sha('output/manifest.json'),
+                private_review_manifest=sha('output/restricted_review/manifest.json'))
     write(FINAL/'release_manifest.json',encode(result))
     print('Archive verified',result['sha256'],result['bytes'])
 
 def main():
     m=inputs()
     FINAL.mkdir(exist_ok=True,parents=True)
+    from audit_tools.review_packet import render
+    from audit_tools.storage_plan import estimate
+    pkt=render()
+    require(pkt['review_rows']==audit('document_pilot/summary')['pairs'],'Packet count drift')
+    storage=FINAL/'storage_plan.json'
+    queue=audit('sec/summary')
+    if not storage.is_file() or read(storage)['sha256']!=queue['requests']['document']['sha256'] or read(storage)['bulk_sha256']!=queue['bulk']['source']:
+        write(storage,encode(estimate()))
+    else:
+        expected=estimate()
+        require(expected==read(storage),'Inconsistent retrieval size estimate')
     out,s,paired,metrics=reports(m)
+    from audit_tools.primary_release import render as primary_release
+    extras=primary_release(m,out)
+    s['primary']=read('output/final/exhibits/primary.json')
+    write(FINAL/'dashboard.json',encode(s))
     dashboard(out,s,paired,metrics)
-    package(m,out)
+    package(m,out,extras)
 
 if __name__=='__main__':main()

@@ -1,0 +1,41 @@
+version,definition,model,components,status,reason,validated
+V1,legacy arithmetic only,M0,none,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M1,CTI,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M2,CI,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M3,TI,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M4,CT,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M5,C,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M6,T,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V1,legacy arithmetic only,M7,I,withheld,Full-sample legacy components unavailable for clean forecasting,False
+V2,current equal-weight proxy,M0,none,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M1,CTI,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M2,CI,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M3,TI,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M4,CT,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M5,C,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M6,T,estimated,Historical proxy only,False
+V2,current equal-weight proxy,M7,I,estimated,Historical proxy only,False
+V3,ordinal checklists and verified T1 T2 T3,M0,none,estimated,Provisional language only,False
+V3,ordinal checklists and verified T1 T2 T3,M1,CTI,withheld,Requires verified T1 T2 T3,False
+V3,ordinal checklists and verified T1 T2 T3,M2,CI,estimated,Provisional language only,False
+V3,ordinal checklists and verified T1 T2 T3,M3,TI,withheld,Requires verified T1 T2 T3,False
+V3,ordinal checklists and verified T1 T2 T3,M4,CT,withheld,Requires verified T1 T2 T3,False
+V3,ordinal checklists and verified T1 T2 T3,M5,C,estimated,Provisional language only,False
+V3,ordinal checklists and verified T1 T2 T3,M6,T,withheld,Requires verified T1 T2 T3,False
+V3,ordinal checklists and verified T1 T2 T3,M7,I,estimated,Provisional language only,False
+V4,requires validated language,M0,none,withheld,No validated contextual labels,False
+V4,requires validated language,M1,CTI,withheld,No validated contextual labels,False
+V4,requires validated language,M2,CI,withheld,No validated contextual labels,False
+V4,requires validated language,M3,TI,withheld,No validated contextual labels,False
+V4,requires validated language,M4,CT,withheld,No validated contextual labels,False
+V4,requires validated language,M5,C,withheld,No validated contextual labels,False
+V4,requires validated language,M6,T,withheld,No validated contextual labels,False
+V4,requires validated language,M7,I,withheld,No validated contextual labels,False
+V5,requires validated language and history,M0,none,withheld,No validated history or language,False
+V5,requires validated language and history,M1,CTI,withheld,No validated history or language,False
+V5,requires validated language and history,M2,CI,withheld,No validated history or language,False
+V5,requires validated language and history,M3,TI,withheld,No validated history or language,False
+V5,requires validated language and history,M4,CT,withheld,No validated history or language,False
+V5,requires validated language and history,M5,C,withheld,No validated history or language,False
+V5,requires validated language and history,M6,T,withheld,No validated history or language,False
+V5,requires validated language and history,M7,I,withheld,No validated history or language,False

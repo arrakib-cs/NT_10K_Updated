@@ -1,0 +1,19 @@
+{
+  "attempt": 1,
+  "batch_id": "8d07ba8bd33d42aab23ab1c04b929b83",
+  "bytes": 5854523,
+  "etag": "",
+  "finished_utc": "2026-12-18T06:27:24.689700+00:00",
+  "http_status": 200,
+  "initiated_utc": "2026-12-18T06:27:23.865387+00:00",
+  "key": "0001173738/0001214659-14-001096",
+  "kind": "document",
+  "last_modified": "Wed, 27 Sep 2017 09:26:40 GMT",
+  "max_bytes": 134217728,
+  "method": "GET",
+  "plan_sha256": "4a89d38f3006271353be77a9a85347a7fc6f406a551b420d0aca2cdb7e45d767",
+  "request_id": "c0352dd4db82460f83a71effff979ebe",
+  "sha256": "7885136b74922750d620eec400e5743f904d175fa503940b767e2880b1b5cf19",
+  "status": "saved",
+  "url": "https://www.sec.gov/Archives/edgar/data/1173738/0001214659-14-001096.txt"
+}

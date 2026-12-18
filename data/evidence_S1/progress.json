@@ -1,0 +1,12 @@
+{
+  "run": "4ba4601c702940cfbc125ad52b641b6a",
+  "attempts": 3,
+  "saved": 0,
+  "cached": 843,
+  "quarantined": 1,
+  "failed": 1,
+  "completed_batches": 22,
+  "started": "2026-12-18T06:32:08.553054+00:00",
+  "stopped": "2026-12-18T06:32:25.693035+00:00",
+  "halted": false
+}

@@ -1,0 +1,466 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ EguhI0F5ljrcGMelhOFywA5nekNwoFZlU07ZCIK3CbNf9TzEHjX7+QepaSNYGBtS
+ DNKjZw3iGMXMp+O0utP4bg==
+
+<SEC-DOCUMENT>0001017386-03-000042.txt : 20030328
+<SEC-HEADER>0001017386-03-000042.hdr.sgml : 20030328
+<ACCEPTANCE-DATETIME>20030328154853
+ACCESSION NUMBER:		0001017386-03-000042
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20021231
+FILED AS OF DATE:		20030328
+EFFECTIVENESS DATE:		20030328
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			STRATABID COM INC
+		CENTRAL INDEX KEY:			0001178552
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-BUSINESS SERVICES, NEC [7389]
+		IRS NUMBER:				980381367
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	333-99101
+		FILM NUMBER:		03625226
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1500 WEST GEORGIA STREET, STE 1400
+		STREET 2:		VANCOUVER, BRITISH COLUMBIA
+		CITY:			BRITISH COLUMBIA
+		STATE:			A1
+		ZIP:			V6G 2Z6
+		BUSINESS PHONE:		604-734-9844
+
+	MAIL ADDRESS:	
+		STREET 1:		1500 WEST GEORGIA STREET, STE 1400
+		STREET 2:		VANCOUVER, BRITISH COLUMBIA
+		CITY:			BRITISH COLUMBIA
+		STATE:			A1
+		ZIP:			V6G 2Z6
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>stratabid_2002nt10k.htm
+<DESCRIPTION>EXTENSION OF TIME TO FILE THE 2002 ANNUAL REPORT
+<TEXT>
+<HTML><HEAD><TITLE>Prepared by www.CompletionCorp.com (323) 655-6770</TITLE>
+</HEAD>
+<BODY vLink=purple link=blue bgColor=#ffffff><BR>
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=1>
+<TR>
+  <TD align=center width=50%><B>
+UNITED STATES<BR>SECURITIES AND EXCHANGE COMMISSION
+<BR>Washington, D.C. 20549
+<BR><BR>FORM 12b-25
+<BR><BR>NOTIFICATION OF LATE FILING</B>
+  </TD>
+  <TD width=35%><FONT size=1>
+<B>OMB APPROVAL</B>
+<BR>OMB Number:    3235-0058
+<BR>Expires:   January 31, 2005
+<BR>Estimated average burden (hours per response): 2.50</FONT>
+<BR><FONT size=2>&nbsp;
+<BR>SEC File No. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <B>333-99101</B>
+<BR>CUSIP NUMBER &nbsp;&nbsp; <B>86269Q 10 7</B>
+</FONT></TD>
+  </TR>
+</TABLE>
+<!-- User-specified TAGGED TABLE -->
+<TABLE cellSpacing=0 cellPadding=0 width="98%" border=0>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><BR><FONT size=2>(CHECK&nbsp;ONE):</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="18%"><FONT size=2><BR>/<b>x</b>/ Form 10-K</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="14%"><FONT size=2><BR>/ &nbsp;/ Form 20-F</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="16%"><FONT size=2><BR>/ &nbsp;/ Form 11-K</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="14%"><FONT size=2><BR>/ &nbsp;/ Form 10-Q</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="16%"><FONT size=2><BR>/ &nbsp;/ Form
+  N-SAR</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="18%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="14%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="16%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="14%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD vAlign=top width="16%"><FONT size=2><BR>&nbsp;</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=3><FONT size=2>For Period Ended:</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=5><b><FONT size=3><u>December 31, 2002</u></FONT></b></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=9><FONT size=2>/ &nbsp;/ Transition Report on Form
+      10-K</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=9><FONT size=2>/ &nbsp;/ Transition Report on Form
+      20-F</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=9><FONT size=2>/ &nbsp;/ Transition Report on Form
+      11-K</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=9><FONT size=2>/ &nbsp;/ Transition Report on Form
+      10-Q</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=9><FONT size=2>/ &nbsp;/ Transition Report on Form
+      N-SAR</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top width="13%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=5><FONT size=2>For the Transition Period
+      Ended:</FONT></TD>
+    <TD vAlign=top width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD vAlign=top colSpan=3>
+      &nbsp;
+    </TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11>
+      <HR noShade>
+    </TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top align=center colSpan=11><FONT size=2><B>READ INSTRUCTION
+      (ON BACK PAGE) BEFORE PREPARING FORM. PLEASE PRINT OR TYPE.<BR>NOTHING IN
+      THIS FORM SHALL BE CONSTRUED TO IMPLY THAT THE COMMISSION HAS<BR>VERIFIED
+      ANY INFORMATION CONTAINED HEREIN.</B></FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11>
+      <HR noShade>
+    </TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=2>If the notification relates to a
+      portion of the filing checked above, identify the Item(s) to which the
+      notification relates:</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=2><BR><BR></FONT>
+      <HR noShade>
+    </TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><BR><FONT size=2><B>PART I - REGISTRANT
+      INFORMATION<BR></B></FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=3><BR><B>STRATABID.COM, INC.</B></FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11>
+      <HR noShade>
+      <FONT size=2>Full Name of Registrant</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=3><BR><B></B></FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=2></FONT>
+      <HR noShade>
+      <FONT size=2>Former Name if Applicable</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=3><BR><B>1500 WEST GEORGIA STREET, SUITE 1400</B>
+      </FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11>
+      <HR noShade>
+      <FONT size=2>Address of Principal Executive Office (Street and
+      Number)</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11><FONT size=3><BR><B>VANCOUVER, BRITISH COLUMBIA  V6G 2Z6</B></FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top colSpan=11>
+      <HR noShade>
+      <FONT size=2>City, State and Zip Code<BR></FONT></TD></TR></TABLE><!-- end of user-specified TAGGED TABLE -->
+<P><FONT size=2><B>PART II - RULES 12b-25(b) AND (c) </B></FONT></P>
+<P><FONT size=2>If the subject report could not be filed without unreasonable
+effort or expense and the registrant seeks relief pursuant to Rule 12b-25(b),
+the following should be completed. (Check box if appropriate) </FONT></P><!-- User-specified TAGGED TABLE -->
+<TABLE cellSpacing=0 cellPadding=0 width="84%" border=0>
+  <TR vAlign=top>
+    <TD align=center width="12%"><FONT size=2>(a)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="86%"><FONT size=2>The reasons described in reasonable detail in
+      Part III of this form could not be eliminated without unreasonable effort
+      or expense;</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD align=center width="12%"><FONT size=2>(b)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="86%"><FONT size=2>The subject annual report, semi-annual
+      report, transition report on Form 10-K, Form 20-F, 11-K or Form N-SAR, or
+      portion thereof,</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="12%"><FONT size=2>[<B>X</B>]</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="86%"><FONT size=2>will be filed on or before the fifteenth
+      calendar day following the prescribed due date; or the subject quarterly
+      report of transition report on Form 10-Q, or portion thereof will be filed
+      on or before the fifth calendar day following the prescribed due date;
+      and</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD align=center width="12%"><FONT size=2>(c)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="86%"><FONT size=2>The accountant's statement or other exhibit
+      required by Rule 12b-25(c) has been attached if
+  applicable.</FONT></TD></TR></TABLE><!-- end of user-specified TAGGED TABLE -->
+<P><FONT size=2><B>PART III  NARRATIVE </B></FONT></P>
+<P><FONT size=2>State below in reasonable detail the reasons why Forms 10-K,
+20-F, 11-K, 10-Q, N-SAR, or the transition report or portion thereof, could not
+be filed within the prescribed time period. </FONT></P>
+
+<P><FONT size=2><B>The Registrant's registration statement on Form SB-2 was declared effective on January 24, 2003.  As a result, the
+Registrant recently became subject to Section 15(d) of the Securities Exchange Act of 1934 and is preparing its first
+10-KSB.  Consequently, the Registrant requires additional time to compile and complete the necessary disclosures and
+financial information to be included in its initial Form 10-KSB.</B>
+</FONT></P>
+<P align=right><FONT size=2>(ATTACH EXTRA SHEETS IF NEEDED)<BR>SEC 1344 (6/94)
+</FONT></P>
+<HR noShade>
+<P><FONT size=2><B>PART IV  OTHER INFORMATION </B></FONT></P><!-- User-specified TAGGED TABLE -->
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>(1)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD colSpan=5><FONT size=2>Name and telephone number of person to contact
+      in regard to this notification</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2><BR><BR></FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="45%"><FONT size=3><B>DEREK WASSON</B></FONT>
+      <HR noShade>
+      <FONT size=2> (Name)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="22%"><FONT size=3><B>(604)</B></FONT>
+      <HR noShade>
+      <FONT size=2> (Area Code)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="22%"><FONT size=3><B>734-9844</B></FONT>
+      <HR noShade>
+      <FONT size=2> (Telephone Number)</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>(2)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD colSpan=5><FONT size=2>Have all other periodic reports required under
+      Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30
+      of the Investment Company Act of 1940 during the preceding 12 months or
+      for such shorter period that the registrant was required to file such
+      report(s) been filed? If answer is no, identify report(s).</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR><B>[X]</B> Yes&nbsp;&nbsp;&nbsp;&nbsp;<B>[&nbsp;&nbsp;]</B>
+      No</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD colSpan=5><BR>
+      <HR noShade>
+    </TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>(3)</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD colSpan=5><FONT size=2>Is it anticipated that any significant change
+      in results of operations from the corresponding period for the last fiscal
+      year will be reflected by the earnings statements to be included in the
+      subject report or portion thereof?</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;<B>[&nbsp;&nbsp;]</B>Yes&nbsp;&nbsp;&nbsp;&nbsp;<B>[X]</B>
+      No</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD colSpan=5><FONT size=2>If so, attach an explanation of the anticipated
+      change, both narratively and quantitatively, and, if appropriate, state
+      the reasons why a reasonable estimate of the results cannot be made.
+<BR><BR>
+<B></B>
+</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2>&nbsp;</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD colSpan=5><BR>
+      <HR noShade>
+    </TD></TR>
+  <TR vAlign=top>
+    <TD width="4%"><FONT size=2><BR><BR></FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="45%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="22%"><FONT size=2><BR>&nbsp;</FONT></TD></TR>
+  <TR vAlign=bottom>
+    <TD vAlign=top align=center colSpan=7>
+	 STRATABID.COM, INC.
+      <HR noShade>
+      <FONT size=2>(Name of Registrant as Specified in
+  Charter)<BR></FONT></TD></TR></TABLE><!-- end of user-specified TAGGED TABLE -->
+<P><FONT size=2>has caused this notification to be signed on its behalf by the
+undersigned hereunto duly authorized. </FONT></P><!-- User-specified TAGGED TABLE -->
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+  <TR vAlign=top>
+    <TD width="5%"><FONT size=2><BR>Date</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="47%"><FONT size=3><BR>March 27, 2003</FONT></TD>
+    <TD width="5%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="4%"><FONT size=2><BR>By</FONT></TD>
+    <TD width="2%"><FONT size=2><BR>&nbsp;</FONT></TD>
+    <TD width="34%"><FONT size=3><BR>/s/ Derek Wasson</FONT></TD></TR>
+  <TR vAlign=top>
+    <TD width="5%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="47%">
+      <HR noShade>
+    </TD>
+    <TD width="5%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="34%">
+      <HR noShade>
+    </TD></TR>
+  <TR vAlign=top>
+    <TD width="5%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="47%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="5%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="4%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="34%"><FONT size=2>Derek Wasson,<BR> President
+</FONT></TD></TR></TABLE><!-- end of user-specified TAGGED TABLE -->
+<BR><BR><P><FONT size=2>INSTRUCTION: The form may be signed by an executive officer of
+the registrant or by any other duly authorized representative. The name and
+title of the person signing the form shall be typed or printed beneath the
+signature. If the statement is signed on behalf of the registrant by an
+authorized representative (other than an executive officer), evidence of the
+representative's authority to sign on behalf of the registrant shall be filed
+with the form. </FONT></P><!-- User-specified TAGGED TABLE -->
+<DIV align=center>
+<TABLE cellSpacing=0 cellPadding=0 width="81%" border=0>
+  <TR vAlign=top>
+    <TD align=center width="18%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="18%">
+      <HR noShade>
+    </TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="18%"><FONT size=2><B>ATTENTION</B></FONT></TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="18%">
+      <HR noShade>
+    </TD>
+    <TD width="2%"><FONT size=2>&nbsp;</FONT></TD>
+    <TD align=center width="18%"><FONT
+size=2>&nbsp;</FONT></TD></TR></TABLE></DIV><!-- end of user-specified TAGGED TABLE -->
+<P align=center><FONT size=2><B>INTENTIONAL MISSTATEMENTS OR OMISSIONS OF
+FACT<BR>CONSTITUTE FEDERAL CRIMINAL VIOLATIONS<BR>(SEE 18 U.S.C. 1001).
+</B></FONT></P>
+<HR noShade>
+
+<P align=center><FONT size=2><B>GENERAL INSTRUCTIONS </B></FONT></P>
+<DL compact>
+  <DT><FONT size=2>1.</FONT>
+  <DD><FONT size=2>This form is required by Rule 12b-25 (17 CFR 240.12b-25) of
+  the General Rules and Regulations under the Securities Exchange Act of 1934.
+  <BR><BR></FONT>
+  <DT><FONT size=2>2.</FONT>
+  <DD><FONT size=2>One signed original and four conformed copies of this form
+  and amendments thereto must be completed and filed with the Securities and
+  Exchange Commission, Washington, D.C. 20549, in accordance with Rule O-3 of
+  the General Rules and Regulations under the Act. The information contained in
+  or filed with the form will be made a matter of public record in the
+  Commission files. <BR><BR></FONT>
+  <DT><FONT size=2>3.</FONT>
+  <DD><FONT size=2>A manually signed copy of the form and amendments thereto
+  shall be filed with each national securities exchange on which any class of
+  securities of the registrant is registered. <BR><BR></FONT>
+  <DT><FONT size=2>4.</FONT>
+  <DD><FONT size=2>Amendments to the notifications must also be filed on form
+  12b-25 but need not restate information that has been correctly furnished. The
+  form shall be clearly identified as an amended notification. <BR><BR></FONT>
+  <DT><FONT size=2>5.</FONT>
+  <DD><FONT size=2>ELECTRONIC FILERS. This form shall not be used by electronic
+  filers unable to timely file a report solely due to electronic difficulties.
+  Filers unable to submit a report within the time period prescribed due to
+  difficulties in electronic filing should comply with either Rule 201 or Rule
+  202 of Regulation S-T (Section 232.201 or Section 232.202 of this chapter) or apply for an
+  adjustment in filing date pursuant to Rule 13(b) of Regulation S-T (Section
+  232.13(b) of this chapter). </FONT></DD></DL>
+<HR noShade>
+</BODY></HTML>
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

@@ -1,0 +1,949 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ A+nqpIHsXj8sR1LAnoG/+fEogR6vvOCrjNHq+5q8DWG7YTp/HS4X52yT46KBE+sI
+ a1uo1LRkmk0/f4gRQbUgLQ==
+
+<SEC-DOCUMENT>0001104659-05-000163.txt : 20050104
+<SEC-HEADER>0001104659-05-000163.hdr.sgml : 20050104
+<ACCEPTANCE-DATETIME>20050104071036
+ACCESSION NUMBER:		0001104659-05-000163
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20041002
+FILED AS OF DATE:		20050104
+DATE AS OF CHANGE:		20050104
+EFFECTIVENESS DATE:		20050104
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			INNOVATIVE MICRO TECHNOLOGY INC
+		CENTRAL INDEX KEY:			0000006948
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRONIC COMPONENTS, NEC [3679]
+		IRS NUMBER:				951950506
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0930
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-06635
+		FILM NUMBER:		05503882
+
+	BUSINESS ADDRESS:	
+		STREET 1:		75 ROBIN HILL RD
+		CITY:			GOLETA
+		STATE:			CA
+		ZIP:			93117
+		BUSINESS PHONE:		8056835353
+
+	MAIL ADDRESS:	
+		STREET 1:		75 ROBIN HILL ROAD
+		CITY:			GOLETA
+		STATE:			CA
+		ZIP:			93117
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLIED MAGNETICS CORP
+		DATE OF NAME CHANGE:	19920703
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>a04-15390_1nt10k.htm
+<DESCRIPTION>NT 10-K
+<TEXT>
+<html>
+
+<head>
+
+
+
+
+
+</head>
+
+<body lang="EN-US">
+
+<div>
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr style="page-break-inside:avoid;">
+  <td width="25%" valign="top" style="padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="48%" rowspan="3" valign="top" style="border:none;border-right:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:48.2%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">UNITED STATES<br>
+  SECURITIES AND EXCHANGE COMMISSION<br>
+  Washington, D.C. 20549</font></b></p>
+  </td>
+  <td width="25%" valign="top" style="border:solid windowtext 1.0pt;border-left:none;padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">OMB APPROVAL</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="25%" valign="top" style="padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="25%" rowspan="3" valign="top" style="border-bottom:solid windowtext 1.0pt;border-left:none;border-right:solid windowtext 1.0pt;border-top:none;padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">OMB
+  Number:&nbsp;&nbsp;&nbsp; 3235-0058<br>
+  Expires:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; March 31, 2006<br>
+  Estimatted average burden hours per response........2.50</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="25%" valign="top" style="padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="25%" valign="top" style="padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="48%" style="border:none;border-right:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:48.2%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="4" face="Times New Roman" style="font-size:14.0pt;font-weight:bold;">FORM 12b-25</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="25%" valign="top" style="padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="48%" valign="top" style="border:none;border-right:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:48.2%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">NOTIFICATION OF LATE FILING</font></b></p>
+  </td>
+  <td width="25%" valign="top" style="border-bottom:solid windowtext 1.0pt;border-left:none;border-right:solid windowtext 1.0pt;border-top:none;padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">SEC FILE NUMBER<br>
+  1-6635</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="25%" valign="top" style="padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="48%" valign="top" style="border:none;border-right:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:48.2%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="25%" valign="top" style="border-bottom:solid windowtext 1.0pt;border-left:none;border-right:solid windowtext 1.0pt;border-top:none;padding:0in .7pt 0in .7pt;width:25.9%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">CUSIP NUMBER<br>
+  45771R 10 2</font></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman">&nbsp;</font></b></p>
+
+<div align="center" style="font-family:Times New Roman;">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.02%;">
+ <tr>
+  <td width="12%" valign="top" style="padding:0in 0in 0in 0in;width:12.58%;">
+  <p style="margin:0in 0in .0001pt;"><i><font size="2" face="Times New Roman" style="font-size:10.0pt;font-style:italic;">(Check one):</font></i></p>
+  </td>
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">&#253;</font> Form 10-K</p>
+  </td>
+  <td width="14%" colspan="3" valign="top" style="padding:0in 0in 0in 0in;width:14.16%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Form 20-F</p>
+  </td>
+  <td width="13%" valign="top" style="padding:0in 0in 0in 0in;width:13.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Form 11-K</p>
+  </td>
+  <td width="15%" valign="top" style="padding:0in 0in 0in 0in;width:15.8%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Form 10-Q</p>
+  </td>
+  <td width="15%" valign="top" style="padding:0in 0in 0in 0in;width:15.44%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Form N-SAR</p>
+  </td>
+  <td width="15%" valign="top" style="padding:0in 0in 0in 0in;width:15.42%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Form N-CSR</p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="10" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="14%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:14.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">For Period
+  Ended:</font></p>
+  </td>
+  <td width="71%" colspan="6" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:71.5%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">October 2,
+  2004</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="14%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:14.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="71%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:71.5%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" colspan="8" valign="top" style="padding:0in 0in 0in 0in;width:86.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Transition Report on Form 10-K</p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" colspan="8" valign="top" style="padding:0in 0in 0in 0in;width:86.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Transition Report on Form 20-F</p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" colspan="8" valign="top" style="padding:0in 0in 0in 0in;width:86.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Transition Report on Form 11-K</p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" colspan="8" valign="top" style="padding:0in 0in 0in 0in;width:86.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Transition Report on Form 10-Q</p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" colspan="8" valign="top" style="padding:0in 0in 0in 0in;width:86.3%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Transition Report on Form N-SAR</p>
+  </td>
+ </tr>
+ <tr>
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="24%" colspan="3" valign="top" style="padding:0in 0in 0in 0in;width:24.9%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">For the Transition Period Ended:</font></p>
+  </td>
+  <td width="61%" colspan="5" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:61.4%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="13%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:13.7%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="24%" colspan="3" valign="top" style="padding:0in 0in 0in 0in;width:24.9%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="61%" colspan="5" valign="top" style="padding:0in 0in 0in 0in;width:61.4%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr height="0">
+  <td width="94" style="border:none;"></td>
+  <td width="8" style="border:none;"></td>
+  <td width="91" style="border:none;"></td>
+  <td width="20" style="border:none;"></td>
+  <td width="76" style="border:none;"></td>
+  <td width="11" style="border:none;"></td>
+  <td width="100" style="border:none;"></td>
+  <td width="118" style="border:none;"></td>
+  <td width="116" style="border:none;"></td>
+  <td width="115" style="border:none;"></td>
+ </tr>
+</table>
+
+</div>
+
+<p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="100%" valign="top" style="border:solid windowtext 1.0pt;border-bottom:none;padding:0in .7pt 0in .7pt;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><i><font size="2" face="Times New Roman" style="font-size:10.0pt;font-style:italic;">Read Instruction (on back page) Before
+  Preparing Form. Please Print or Type.</font></i></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:solid windowtext 1.0pt;border-top:none;padding:0in .7pt 0in .7pt;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Nothing in this form shall be construed to
+  imply that the Commission has verified any information contained herein.</font></b></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">If the notification relates to
+a portion of the filing checked above, identify the Item(s) to which the
+notification relates:</font></p>
+
+<div style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 1.0pt 0in;">
+
+<p style="border:none;margin:10.0pt 0in .0001pt;padding:0in;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+</div>
+
+<p style="margin:10.0pt 0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">PART
+I &#151; REGISTRANT INFORMATION</font></b></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="100%" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">INNOVATIVE
+  MICRO TECHNOLOGY, INC.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Full Name of
+  Registrant</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">N/A</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Former Name
+  if Applicable</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">75 Robin Hill Road</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Address of
+  Principal Executive Office <i><font style="font-style:italic;">(Street and
+  Number)</font></i></font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Goleta, California&nbsp; 93117</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" valign="top" style="border:none;padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">City, State
+  and Zip Code</font></p>
+  </td>
+ </tr>
+</table>
+
+<p style="margin:10.0pt 0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;"><br>PART II &#151; RULES 12b-25(b) AND (c)</font></b></p>
+
+<p style="font-size:10.0pt;margin:0in 0in 10.0pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">If the subject report could not be filed without unreasonable effort or
+expense and the registrant seeks relief pursuant to Rule 12b-25(b), the
+following should be completed. (Check box if appropriate) </font><font face="Wingdings">&#253;</font></p>
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.24%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="6%" valign="top" style="padding:0in 0in 0in 0in;width:6.84%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;&nbsp;(a)</font></p>
+  </td>
+  <td width="88%" valign="top" style="padding:0in 0in 0in 0in;width:88.92%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">The reason
+  described in reasonable detail in Part III of this form could not be
+  eliminated without unreasonable effort or expense</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" style="padding:0in 0in 0in 0in;width:4.24%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="6%" valign="top" style="padding:0in 0in 0in 0in;width:6.84%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;&nbsp;(b)</font></p>
+  </td>
+  <td width="88%" valign="top" style="padding:0in 0in 0in 0in;width:88.92%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">The subject
+  annual report, semi-annual report, transition report on Form 10-K, Form 20-F,
+  Form 11-K, Form N-SAR or Form N-CSR, or portion thereof, will be filed on or
+  before the fifteenth calendar day following the prescribed due date; or the
+  subject quarterly report or transition report on Form 10-Q, or portion
+  thereof, will be filed on or before the fifth calendar day following the
+  prescribed due date; and</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.24%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="6%" valign="top" style="padding:0in 0in 0in 0in;width:6.84%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;&nbsp;(c)</font></p>
+  </td>
+  <td width="88%" valign="top" style="padding:0in 0in 0in 0in;width:88.92%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">The accountant&#146;s
+  statement or other exhibit required by Rule 12b-25(c) has been attached if
+  applicable.</font></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p style="margin:10.0pt 0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">PART
+III &#151; NARRATIVE</font></b></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">State below in reasonable
+detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, N-SAR, N-CSR, or the
+transition report or portion thereof, could not be filed within the prescribed
+time period.</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;text-autospace:none;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.5in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">The Registrant
+requires additional time to gather certain information necessary to complete
+the Registrant&#146;s Annual Report on Form 10-KSB (the &#147;Form 10-KSB&#148;) for the year
+ended October 2, 2004.&#160; As a result, the
+Registrant will not be able to timely file the Form 10-KSB without unreasonable
+effort and expense.</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.5in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">The Registrant
+anticipates that additional information will be obtained so that it will be
+able to file the Form 10-KSB within the extension period permitted by this
+filing.</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(Attach extra Sheets if Needed)</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="78%" style="border-collapse:collapse;width:78.26%;">
+ <tr style="page-break-inside:avoid;">
+  <td width="18%" valign="top" style="padding:0in .7pt 0in .7pt;width:18.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">SEC 1344
+  (07-03)</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.12%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="79%" valign="top" style="padding:0in .7pt 0in .7pt;width:79.66%;">
+  <p style="margin:0in 0in .0001pt;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Persons who are to respond to the collection of information contained
+  in this form are not required to respond unless the form displays a currently
+  valid OMB control number.</font></b></p>
+  </td>
+ </tr>
+</table>
+
+<p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<div style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">
+
+<hr size="2" width="100%" noshade color="gray" align="left">
+
+</font></div>
+
+
+<!-- SEQ.=1,FOLIO='',FILE='C:\JMS\jhanson\04-15390-1\task264603\15390-1-ba.htm',USER='jhansona',CD='Dec 29 09:22 2004' -->
+<br clear="all" style="page-break-before:always;">
+
+
+<p style="margin:0in 0in 10.0pt;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">PART IV &#151; OTHER INFORMATION</font></b></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;font-family:Times New Roman;width:100.0%;">
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(1)</font></p>
+  </td>
+  <td width="95%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:95.34%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Name and
+  telephone number of person to contact in regard to this notification</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="7" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="49%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:49.8%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Peter T. Altavilla</font></p>
+  </td>
+  <td width="1%" valign="top" style="padding:0in 0in 0in 0in;width:1.44%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="23%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:23.84%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(805)</font></p>
+  </td>
+  <td width="1%" valign="top" style="padding:0in 0in 0in 0in;width:1.42%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="18%" colspan="2" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:18.84%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">681-2800</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="49%" valign="top" style="padding:0in 0in 0in 0in;width:49.8%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(Name)</font></p>
+  </td>
+  <td width="1%" valign="top" style="padding:0in 0in 0in 0in;width:1.44%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="23%" valign="top" style="padding:0in 0in 0in 0in;width:23.84%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(Area Code)</font></p>
+  </td>
+  <td width="1%" valign="top" style="padding:0in 0in 0in 0in;width:1.42%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="18%" colspan="2" valign="top" style="padding:0in 0in 0in 0in;width:18.84%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(Telephone Number)</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="7" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(2)</font></p>
+  </td>
+  <td width="95%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:95.34%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Have all
+  other periodic reports required under Section 13 or 15(d) of the Securities
+  Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940
+  during the preceding 12 months or for such shorter period that the registrant
+  was required to file such report(s) been filed? If answer is no, identify
+  report(s).</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="92%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:92.42%;">
+  <p align="right" style="font-size:10.0pt;margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Wingdings" style="font-size:10.0pt;">&#253;</font> Yes</p>
+  </td>
+  <td width="7%" valign="top" style="padding:0in 0in 0in 0in;width:7.58%;">
+  <p align="right" style="font-size:10.0pt;margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> No</p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="95%" colspan="6" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:95.34%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="7" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(3)</font></p>
+  </td>
+  <td width="95%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:95.34%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Is it
+  anticipated that any significant change in results of operations from the
+  corresponding period for the last fiscal year will be reflected by the
+  earnings statements to be included in the subject report or portion thereof?</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="92%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:92.42%;">
+  <p align="right" style="font-size:10.0pt;margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font> Yes</p>
+  </td>
+  <td width="7%" valign="top" style="padding:0in 0in 0in 0in;width:7.58%;">
+  <p align="right" style="font-size:10.0pt;margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Wingdings" style="font-size:10.0pt;">&#253;</font> No</p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="7" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.66%;">
+  <p align="right" style="margin:0in 0in .0001pt;text-align:right;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="95%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:95.34%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">If so,
+  attach an explanation of the anticipated change, both narratively and
+  quantitatively, and, if appropriate, state the reasons why a reasonable
+  estimate of the results cannot be made.</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="7" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr height="0">
+  <td width="35" style="border:none;"></td>
+  <td width="373" style="border:none;"></td>
+  <td width="11" style="border:none;"></td>
+  <td width="178" style="border:none;"></td>
+  <td width="11" style="border:none;"></td>
+  <td width="84" style="border:none;"></td>
+  <td width="57" style="border:none;"></td>
+ </tr>
+</table>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="6" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">INNOVATIVE MICRO TECHNOLOGY, INC.</font></b></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="6" valign="top" style="border:none;padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(Name of Registrant as Specified in Charter)</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">has caused
+  this notification to be signed on its behalf by the undersigned hereunto duly
+  authorized.</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="100%" colspan="6" valign="top" style="padding:0in 0in 0in 0in;width:100.0%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="5%" valign="top" style="padding:0in 0in 0in 0in;width:5.98%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Date</font></p>
+  </td>
+  <td width="37%" valign="top" style="padding:0in 0in 0in 0in;width:37.44%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">January 4,
+  2005</font></p>
+  </td>
+  <td width="3%" valign="top" style="padding:0in 0in 0in 0in;width:3.3%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.52%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">By</font></p>
+  </td>
+  <td width="48%" colspan="2" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:48.76%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">/s/ Peter T.
+  Altavilla</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="5%" valign="top" style="padding:0in 0in 0in 0in;width:5.98%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="37%" valign="top" style="border:none;border-top:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:37.44%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="3%" valign="top" style="padding:0in 0in 0in 0in;width:3.3%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.52%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="top" style="border:none;padding:0in 0in 0in 0in;width:2.1%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="46%" valign="top" style="border:none;border-top:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:46.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Peter T.
+  Altavilla</font></p>
+  </td>
+ </tr>
+ <tr style="page-break-inside:avoid;">
+  <td width="5%" valign="top" style="padding:0in 0in 0in 0in;width:5.98%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="37%" valign="top" style="padding:0in 0in 0in 0in;width:37.44%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="3%" valign="top" style="padding:0in 0in 0in 0in;width:3.3%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="4%" valign="top" style="padding:0in 0in 0in 0in;width:4.52%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="top" style="padding:0in 0in 0in 0in;width:2.1%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="46%" valign="top" style="padding:0in 0in 0in 0in;width:46.66%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Chief
+  Financial Officer</font></p>
+  </td>
+ </tr>
+</table>
+
+<p style="margin:10.0pt 0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">INSTRUCTION:
+The form may be signed by an executive officer of the registrant or by any
+other duly authorized representative. The name and title of the person signing
+the form shall be typed or printed beneath the signature. If the statement is
+signed on behalf of the registrant by an authorized representative (other than
+an executive officer), evidence of the representative&#146;s authority to sign on
+behalf of the registrant shall be filed with the form.</font></p>
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="38%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:38.4%;">
+  <p style="margin:0in 0in .0001pt;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="23%" valign="top" style="padding:0in 0in 0in 0in;width:23.36%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">ATTENTION</font></b></p>
+  </td>
+  <td width="38%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in 0in 0in 0in;width:38.24%;">
+  <p style="margin:0in 0in .0001pt;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="100%" colspan="3" valign="top" style="border:solid windowtext 1.0pt;border-top:none;padding:0in 0in 0in 0in;width:100.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Intentional misstatements or omissions of
+  fact constitute Federal Criminal Violations (See 18 U.S.C. 1001).</font></b></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p style="margin:0in 0in .0001pt;text-autospace:none;"><b><font size="2" face="Times New Roman">&nbsp;</font></b></p>
+
+<p align="center" style="margin:0in 0in .0001pt;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">GENERAL
+INSTRUCTIONS</font></b></p>
+
+<p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<div align="center" style="font-family:Times New Roman;">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">1.</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">This form is required by Rule 12b-25 (17
+  CFR 240.12b-25) of the General Rules and Regulations under the Securities
+  Exchange Act of 1934.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">2.</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">One signed original and four conformed
+  copies of this form and amendments thereto must be completed and filed with
+  the Securities and Exchange Commission, Washington, D.C. 20549, in accordance
+  with Rule 0-3 of the General Rules and Regulations under the Act. The
+  information contained in or filed with the form will be made a matter of
+  public record in the Commission files.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">3.</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">A manually signed copy of the form and
+  amendments thereto shall be filed with each national securities exchange on</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">which any class of securities of the
+  registrant is registered.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">4.</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Amendments to the notifications must also
+  be filed on Form 12b-25 but need not restate information that has been</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">correctly furnished. The form shall be
+  clearly identified as an amended notification.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="3%" valign="top" style="padding:0in .7pt 0in .7pt;width:3.46%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">5.</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.66%;">
+  <p style="margin:0in 0in .0001pt;text-autospace:none;"><i><font size="2" face="Times New Roman" style="font-size:1.0pt;font-style:italic;">&nbsp;</font></i></p>
+  </td>
+  <td width="94%" valign="top" style="padding:0in .7pt 0in .7pt;width:94.88%;">
+  <p style="font-size:10.0pt;margin:0in 0in .0001pt;text-autospace:none;"><i><font size="2" face="Times New Roman" style="font-size:10.0pt;font-style:italic;">Electronic Filers: </font></i>This
+  form shall not be used by electronic filers unable to timely file a report
+  solely due to electronic difficulties. Filers unable to submit reports within
+  the time period prescribed due to difficulties in electronic filing should
+  comply with either Rule 201 or Rule 202 of Regulation S-T (&#167;232.201 or
+  &#167;232.202 of this chapter) or apply for an adjustment in filing date pursuant
+  to Rule 13(b) of Regulation S-T (&#167;232.13(b) of this chapter).</p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman">&nbsp;</font></p>
+
+<div style="margin:0in 0in .0001pt;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">
+
+<hr size="2" width="100%" noshade color="gray" align="left">
+
+</font></div>
+
+</div>
+<!-- SEQ.=1,FOLIO='',FILE='C:\JMS\jhanson\04-15390-1\task264603\15390-1-ba.htm',USER='jhansona',CD='Dec 29 09:22 2004' -->
+
+
+</body>
+
+</html>
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

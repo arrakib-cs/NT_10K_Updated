@@ -56,6 +56,7 @@ STEPS=[
 ('18','18_independent','output/audit/independent/stats.json'),
 ('18','18_diagnostics','output/audit/independent/design.json'),
 ('18','19_certify','output/audit/independent/certification.json'),
+('09 12 14 15 16 18','20_primary','output/audit/primary/summary.json'),
 ('18 19','19_report','output/reports/research.html')]
 PHASES=[
 ('Historical replay','6–9, 13, 31, 32, 39, 44','Original component provenance incomplete','Scoring source and vendor definitions'),
@@ -205,6 +206,7 @@ def tests():
 def finding(job):
     def read(name):
         return json.loads(Path('output/audit',name+'.json').read_text())
+    if job=='20_primary':return str(read('primary/summary')['complete'])+' candidate equal-weight M1 scores. See docs/PRIMARY_ECON.md and output/audit/primary. All analyses exploratory.'
     if job=='00_archive':
         d=json.loads(Path('output/historical/summary.json').read_text())
         return f"{d['status']}. Historical selection {d.get('disposition')}. Numeric replay {d.get('numeric_checks')}."

@@ -1,0 +1,13 @@
+{
+  "allocation": "Lock sample size and method after pilot. Do not access labels or outcomes.",
+  "examples": [
+    300,
+    400,
+    500
+  ],
+  "groups": 2027,
+  "order_sha": "70d113ccd3040770c4b1faa0ef12132c68cd1cecbde762ee4ed825a4e4df3d52",
+  "seed": 104729,
+  "state": "PROPOSAL_ONLY_NO_LABELS",
+  "unit": "connected group then one uniform notice"
+}

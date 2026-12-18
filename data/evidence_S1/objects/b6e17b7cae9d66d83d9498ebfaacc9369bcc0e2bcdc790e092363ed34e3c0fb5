@@ -1,0 +1,564 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ JPWQfAaRkDL4nN1NQHulthhuyBfmnJGSjqYw7CxVMASvouzo5wF2z912Uu4/mdZs
+ 8N1S/MUaod1t/uFZu2jDMA==
+
+<SEC-DOCUMENT>0000943440-09-000661.txt : 20100506
+<SEC-HEADER>0000943440-09-000661.hdr.sgml : 20100506
+
+<ACCEPTANCE-DATETIME>20091124132309
+
+<PRIVATE-TO-PUBLIC>
+
+ACCESSION NUMBER:		0000943440-09-000661
+
+CONFORMED SUBMISSION TYPE:	10-K/A
+
+PUBLIC DOCUMENT COUNT:		4
+
+CONFORMED PERIOD OF REPORT:	20090630
+
+FILED AS OF DATE:		20091124
+
+DATE AS OF CHANGE:		20100323
+
+
+FILER:
+
+
+	COMPANY DATA:	
+
+		COMPANY CONFORMED NAME:			Lunar Growth CORP
+
+		CENTRAL INDEX KEY:			0001381806
+
+		STANDARD INDUSTRIAL CLASSIFICATION:	BLANK CHECKS [6770]
+
+		IRS NUMBER:				000000000
+
+		STATE OF INCORPORATION:			E9
+
+		FISCAL YEAR END:			0630
+
+
+
+	FILING VALUES:
+
+		FORM TYPE:		10-K/A
+
+		SEC ACT:		1934 Act
+
+		SEC FILE NUMBER:	000-52340
+
+		FILM NUMBER:		091204160
+
+
+
+	BUSINESS ADDRESS:	
+
+		STREET 1:		C/O STUARTS CORPORATE SERVICES
+
+		STREET 2:		CAYMAN FINANCIAL CENTER, P.O. BOX 2510
+
+		CITY:			GEORGE TOWN, GRAND CAYMAN
+
+		STATE:			E9
+
+		ZIP:			KY1-1104
+
+		BUSINESS PHONE:		281-488-3883
+
+
+
+	MAIL ADDRESS:	
+
+		STREET 1:		700 GEMINI
+
+		STREET 2:		SUITE 100
+
+		CITY:			HOUSTON
+
+		STATE:			TX
+
+		ZIP:			77027
+
+
+
+</SEC-HEADER>
+
+<DOCUMENT>
+<TYPE>10-K/A
+<SEQUENCE>1
+<FILENAME>b_lunar200910ka.htm
+<TEXT>
+<!doctype html public "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Form 10K/A</TITLE>
+<META NAME="author" CONTENT="Billy J. Robinson">
+<META NAME="date" CONTENT="11/24/2009">
+</HEAD>
+<BODY style="line-height:12pt; font-family:Times New Roman; font-size:10pt; color:#000000">
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center><B>UNITED STATES</B></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center><B>SECURITIES AND EXCHANGE COMMISSION</B></P>
+<P style="margin:0px" align=center><B>Washington, D.C. 20549</B></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="line-height:20pt; margin:0px; font-size:18pt" align=center><B>Form 10-K/A</B></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center><B>(Amendment No. 1)</B></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0 align=center><TR height=0 style="font-size:0"><TD width=25.8></TD><TD width=597.933></TD></TR>
+<TR><TD valign=top width=25.8><P style="line-height:13pt; margin:0px; font-size:11pt"><B>[X] </B></P>
+</TD><TD valign=top width=597.933><P style="line-height:13pt; margin:0px; font-size:11pt"><B>ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE &nbsp;SECURITIES EXCHANGE ACT OF 1934</B></P>
+</TD></TR>
+<TR><TD valign=top width=25.8><P>&nbsp;</P></TD><TD valign=top width=597.933><P style="line-height:13pt; margin:0px; font-size:11pt" align=center><B>For the fiscal year ended June 30, 2009</B></P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:13pt; margin:0px; font-size:11pt" align=center><B>OR</B></P>
+<P style="margin:0px" align=justify><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0 align=center><TR height=0 style="font-size:0"><TD width=29.4></TD><TD width=591.933></TD></TR>
+<TR><TD valign=top width=29.4><P style="line-height:13pt; margin:0px; font-size:11pt"><B>[ &nbsp;]</B></P>
+</TD><TD valign=top width=591.933><P style="line-height:13pt; margin:0px; font-size:11pt" align=justify><B>TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934</B></P>
+</TD></TR>
+<TR><TD valign=top width=29.4><P>&nbsp;</P></TD><TD valign=top width=591.933><P style="line-height:13pt; margin:0px; font-size:11pt" align=justify><B>For the transition period from _______________ to _______________</B></P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=center><B>Commission File Number 000-52340</B></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="line-height:20pt; margin:0px; font-size:18pt" align=center><B><U>Lunar Growth Corporation</U></B></P>
+<P style="margin:0px" align=center>(Exact name of Registrant as specified in its charter)</P>
+<P style="margin:0px" align=justify><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0 align=center><TR height=0 style="font-size:0"><TD width=340></TD><TD width=284></TD></TR>
+<TR><TD valign=top width=340><P style="margin:0px" align=center><B>Cayman Islands</B></P>
+</TD><TD valign=top width=284><P style="margin:0px" align=center><B>N/A</B></P>
+</TD></TR>
+<TR><TD valign=top width=340><P style="margin:0px">(State or other jurisdiction of incorporation or organization)</P>
+</TD><TD valign=top width=284><P style="margin:0px" align=center>(I.R.S. Employer Identification No.)</P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=center><B>c/o Nautilus Global Partners</B></P>
+<P style="margin:0px" align=center><B>700 Gemini, Suite 100, Houston, TX 77056</B></P>
+<P style="margin:0px" align=center>(Address of principal executive offices) (Zip Code)</P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px" align=center><B>(281) 488-3883</B></P>
+<P style="margin:0px" align=center>(Registrant&#146;s telephone number, including area code)</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px">Indicate by check mark whether the Registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes [ &nbsp;&nbsp;] No [X]</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Indicate by check mark whether the Registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes [ &nbsp;&nbsp;] No [X]</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Indicate by check mark whether the Registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the Registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. &nbsp;YES [X<U>] </U>NO [ &nbsp;&nbsp;] <U>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</U>&nbsp;</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Indicate by check mark if disclosure of delinquent &nbsp;filers &nbsp;pursuant to Item 405 of Regulation &nbsp;S-K is not contained &nbsp;herein, &nbsp;and will not be contained, to the best of Registrant's &nbsp;knowledge, &nbsp;in definitive proxy or information statements incorporated by reference in Part III of this Form 10-K or any amendment to this Form 10-K. [X]</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+<HR style="margin-top:9.6px; margin-bottom:9.6px" noshade size=1.333>
+<P style="margin:0px; page-break-before:always">Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, or a smaller reporting company. &nbsp;See the definitions of &quot;large accelerated filer,&quot; &quot;accelerated filer,&quot; and &quot;smaller reporting company&quot; in Rule 12b-2 of the Exchange Act.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0 align=center><TR height=0 style="font-size:0"><TD width=288.067></TD><TD width=249.6></TD></TR>
+<TR><TD valign=top width=288.067><P style="margin:0px">Large accelerated filer&nbsp; <FONT style="font-family:Wingdings">&#168;</FONT></P>
+</TD><TD valign=top width=249.6><P style="margin:0px">Accelerated filer&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT style="font-family:Wingdings">&#168;</FONT> </P>
+</TD></TR>
+<TR><TD valign=top width=288.067><P style="margin:0px">Non-accelerated filer&nbsp;&nbsp; &nbsp;<FONT style="font-family:Wingdings">&#168;</FONT></P>
+<P style="margin:0px">(Do not check if smaller reporting company)</P>
+</TD><TD valign=top width=249.6><P style="margin:0px">Smaller reporting company&nbsp;&nbsp; &nbsp;&nbsp;<FONT style="font-family:Wingdings">&#253;</FONT></P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Indicate by check mark whether the registrant is a shell company (as defined in rule 12b-2 of the Exchange Act). &nbsp;YES [X] &nbsp;NO [ ]</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">As of June 30, 2009, no market price existed for voting and non-voting common equity held by non-affiliates of the registrant.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">At November 5, 2009, there were 1,281,500 shares of Registrant's ordinary shares outstanding.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Document incorporated by reference: &nbsp;None.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px" align=center><BR>
+<BR></P>
+<HR style="margin-top:9.6px; margin-bottom:9.6px" noshade size=1.333>
+<P style="margin:0px; page-break-before:always" align=center><B>EXPLANATORY NOTE</B></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">This Amendment No. 1 on Form 10-K/A (the &#147;Form 10-K/A&#148;) is being filed to amend the disclosure under Item 9A(T) Controls and Procedures of Part II of our annual report on Form 10-K for the fiscal year ended June 30, 2009 filed on October 8, 2009 (the &#147;Form 10-K&#148;). &nbsp;Our Form 10-K included a report of our management&#146;s assessment of internal control over financial reporting and its conclusion that our internal control over financial reporting was effective as of June 30, 2009. &nbsp;However, management&#146;s report failed to include a statement of the framework used by management to conduct its assessment. &nbsp;We received a comment letter from the SEC Staff alerting us to this error and we are filing this Form 10-K/A to revise management&#146;s report on internal control over financial reporting to include a statement of the framework used by management to conduct its assessment. &nbsp;This Form 10-K/A also revises our conclusions regarding the effectivenes
+s of our disclosure controls and procedures as a result of this omission. &nbsp;As a result of our failure to include a statement of the framework used to conduct the assessment of our internal control over financial reporting in our Form 10-K, we have concluded that our<I> </I>disclosure controls and procedures were ineffective as of June 30, 2009. &nbsp;We also received a comment alerting us to an error by identifying the title of the certifying individual for the Section 302 Certification, which is incorrect per Item 601 (b) (31) of the Regulation S-K. &nbsp;As a result of this comment we have attached a revised Section 302 Certification as well as a revised Certification pursuant to 18 U.S.C. Section&nbsp;1350. We have improved our disclosure controls and procedures to ensure that our periodic and current reports comply with the requirements of the then applicable Form and rules and regulations under the Securities Exchange Act of 1934, as amended. &nbsp;</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Except as set forth above, this Form 10-K/A does not modify, amend or update in any way any other items or disclosure in the Form 10-K. &nbsp;This Form 10-K/A continues to speak as of the date of the original Form 10-K and other than as specifically reflected in this Form 10-K/A does not reflect events occurring after the filing of the original Form 10-K.</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:16pt; margin:0px; font-size:14pt" align=center><B>GENERAL INDEX</B></P>
+<P style="margin:0px" align=center><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0 align=center><TR height=0 style="font-size:0"><TD width=84></TD><TD width=478.267></TD><TD width=61.733></TD></TR>
+<TR><TD valign=top width=84><P>&nbsp;</P></TD><TD valign=top width=478.267><P>&nbsp;</P></TD><TD style="border-bottom:1px solid #000000" valign=top width=61.733><P style="line-height:13pt; margin:0px; font-size:11pt" align=center>Page</P>
+<P style="line-height:13pt; margin:0px; font-size:11pt" align=center>Number</P>
+</TD></TR>
+<TR><TD valign=top width=84><P>&nbsp;</P></TD><TD valign=top width=478.267><P>&nbsp;</P></TD><TD valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD style="background-color:#CCFFFF" valign=top width=84><P style="line-height:13pt; margin:0px; font-size:11pt" align=justify>PART II</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=478.267><P>&nbsp;</P></TD><TD style="background-color:#CCFFFF" valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD valign=top width=84><P>&nbsp;</P></TD><TD valign=top width=478.267><P>&nbsp;</P></TD><TD valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD style="background-color:#CCFFFF" valign=top width=84><P style="line-height:13pt; margin:0px; font-size:11pt" align=justify>Item 9A.(T)</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=478.267><P style="line-height:13pt; margin:0px; font-size:11pt" align=justify>Controls and Procedures</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=61.733><P style="line-height:13pt; margin:0px; font-size:11pt" align=center>1</P>
+</TD></TR>
+<TR><TD valign=top width=84><P>&nbsp;</P></TD><TD valign=top width=478.267><P>&nbsp;</P></TD><TD valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD style="background-color:#CCFFFF" valign=top width=84><P style="line-height:13pt; margin:0px; font-size:11pt" align=justify>PART IV</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=478.267><P>&nbsp;</P></TD><TD style="background-color:#CCFFFF" valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD valign=top width=84><P>&nbsp;</P></TD><TD valign=top width=478.267><P>&nbsp;</P></TD><TD valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD style="background-color:#CCFFFF" valign=top width=84><P style="line-height:13pt; margin:0px; font-size:11pt">Item 15.</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=478.267><P style="line-height:13pt; margin:0px; font-size:11pt">Exhibits and Financial Statement Schedules</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=61.733><P style="line-height:13pt; margin:0px; font-size:11pt" align=center>2</P>
+</TD></TR>
+<TR><TD valign=top width=84><P>&nbsp;</P></TD><TD valign=top width=478.267><P>&nbsp;</P></TD><TD valign=top width=61.733><P>&nbsp;</P></TD></TR>
+<TR><TD style="background-color:#CCFFFF" valign=top width=84><P>&nbsp;</P></TD><TD style="background-color:#CCFFFF" valign=top width=478.267><P style="line-height:13pt; margin:0px; font-size:11pt">SIGNATURES</P>
+</TD><TD style="background-color:#CCFFFF" valign=top width=61.733><P style="line-height:13pt; margin:0px; font-size:11pt" align=center>2</P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+<HR style="margin-top:9.6px; margin-bottom:9.6px" noshade size=1.333>
+<P style="margin:0px; page-break-before:always"><B>ITEM 9A (T). CONTROLS AND PROCEDURES<A NAME="Item8a_ControlsAndProcedures_182"></A></B></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><U>Evaluation of Disclosure Controls and Procedures</U>.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">We maintain disclosure controls and procedures that are designed to ensure that information required to be disclosed in our reports filed pursuant to the Securities Exchange Act of 1934, as amended (the &quot;Exchange Act&quot;) is recorded, processed, summarized and reported within the time periods specified in the SEC's rules, regulations and related forms, and that such information is accumulated and communicated to our principal executive officer and principal financial officer, as appropriate, to allow timely decisions regarding required disclosure.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Under the supervision and with the participation of our principal executive officer and our principal financial officer, we carried out an evaluation of the effectiveness of the design and operation of our disclosure controls and procedures as of the end of the period covered by this report. &nbsp;Based on this evaluation, our principal executive officer and our principal financial officer concluded that our disclosure controls and procedures were ineffective as of the end of the period covered by this report as a result of our failure to include in Item 9A(T) of our original Form 10-K filed on October 8, 2009, a statement of the framework used by management to conduct its assessment of our internal control over financial reporting. &nbsp;In addition to filing this Amendment No. on Form 10-K/A to our original Form 10-K to remedy this omission, management has taken steps to improve our disclosure controls and procedures to ensure that our reports filed pursuant to the Exchange Act contai
+n the required disclosures specified in the SEC&#146;s rules and regulations and the applicable forms then in effect.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><U>Management's Report on Internal Control Over Financial Reporting.</U></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Our management is also responsible for establishing and maintaining adequate internal control over financial reporting. &nbsp;The Company's internal control over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Our internal control over financial reporting includes those policies and procedures that:</P>
+<P style="margin:0px"><BR></P>
+<P style="margin-top:0px; margin-bottom:-16px; padding-left:48px; text-indent:-24px; font-family:Symbol">&#183;</P>
+<P style="margin:0px; padding-left:48px">Pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of the assets of the Company;</P>
+<P style="margin-top:0px; margin-bottom:-16px; padding-left:48px; text-indent:-24px; font-family:Symbol">&#183;</P>
+<P style="margin:0px; padding-left:48px">Provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and</P>
+<P style="margin-top:0px; margin-bottom:-16px; padding-left:48px; text-indent:-24px; font-family:Symbol">&#183;</P>
+<P style="margin:0px; padding-left:48px">that our receipts and expenditures are being made only in accordance with authorizations of the Company's management and directors; and</P>
+<P style="margin-top:0px; margin-bottom:-16px; padding-left:48px; text-indent:-24px; font-family:Symbol">&#183;</P>
+<P style="margin:0px; padding-left:48px">Provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use or disposition of our assets that could have a material effect on the financial statements.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">As of June 30, 2009, our management conducted an assessment of the effectiveness of the Company's internal control over financial reporting. &nbsp;In making this assessment, management followed the approach set forth in the interpretative guidance (Release No. 34-55929) issued by the SEC. &nbsp;Based on this assessment, management has determined that the Company's internal control over financial reporting was effective as of June 30, 2009.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">This annual report does not include an attestation report of the Company's registered public accounting firm regarding internal control over financial reporting. Management's report was not subject to attestation by the Company's registered public accounting firm pursuant to temporary rules of the Securities and Exchange Commission that permit the company to provide only management's report in this annual report. </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><U>Changes in Internal Controls</U>.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">There have been no changes in our internal controls over financial reporting during our most recent fiscal quarter that has materially affected or is reasonably likely to materially affect our internal controls.</P>
+<A NAME="id_0_30"></A><A NAME="id_0_31"></A><P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR>
+<BR></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px"><BR></P>
+<HR style="margin-top:9.6px; margin-bottom:9.6px" noshade size=1.333>
+<P style="margin-top:0px; margin-bottom:-16px; page-break-before:always" align=justify><B>ITEM 15.</B></P>
+<P style="margin:0px; text-indent:96px" align=justify><B>EXHIBITS, FINANCIAL STATEMENT SCHEDULES.</B></P>
+<A NAME="_DV_M339"></A><A NAME="page_0_1_16"></A><P style="margin:0px" align=justify><BR></P>
+<A NAME="_DV_C21"></A><P style="margin-top:0px; margin-bottom:-16px" align=justify><B>(a) (3)<A NAME="_DV_M341"></A></B></P>
+<P style="margin:0px; text-indent:48px" align=justify>Exhibits:</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px">&nbsp;Exhibit</P>
+<P style="margin-top:0px; margin-bottom:-16px">&nbsp;Number</P>
+<P style="margin-top:0px; margin-bottom:-16px; text-indent:72px">&nbsp;</P>
+<P style="margin:0px; text-indent:96px">Description</P>
+<P style="margin:0px">&nbsp;</P>
+<P style="margin-top:0px; margin-bottom:-16px; padding-left:96px; text-indent:-96px">31.1</P>
+<P style="margin:0px; padding-left:96px">Certification pursuant to Rule 13a-14(a) or 15d-14(a) of the Securities and Exchange Act of 1934, as amended. </P>
+<P style="margin:0px"><BR></P>
+<P style="margin-top:0px; margin-bottom:-16px">32.1</P>
+<P style="margin:0px; text-indent:96px">Certification pursuant to 18 U.S.C. Section&nbsp;1350. </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px" align=center>SIGNATURES</P>
+<P style="margin:0px"><BR></P>
+<A NAME="_DV_M527"></A><P style="margin:0px; text-indent:52.8px" align=justify>Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.</P>
+<A NAME="_DV_M528"></A><P style="margin:0px" align=justify>&nbsp;</P>
+<TABLE style="font-size:10pt" cellspacing=0><TR height=0 style="font-size:0"><TD width=306></TD><TD width=342></TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;Date: November 24, 2009</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">LUNAR GROWTH CORPORATION</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">&nbsp;</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">&nbsp;</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">By:<U> &nbsp;&nbsp;/s/ Joseph Rozelle</U></P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">Name: Joseph Rozelle</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">Title: &nbsp;&nbsp;President, Chief Financial Officer and Director</P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify>Pursuant to the requirements of the Securities Exchange Act of 1934, this report has been signed below by the following persons on behalf of the Registrant and in the capacities and on the dates indicated.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0><TR height=0 style="font-size:0"><TD width=306></TD><TD width=342></TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P>&nbsp;</P></TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">&nbsp;</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;Date: November 24, 2009</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px"><U>By: &nbsp;&nbsp;/s/ Joseph Rozelle</U></P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">Name: Joseph Rozelle</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">Title: &nbsp;&nbsp;President, Chief Financial Officer and Director</P>
+<P style="margin:0px">(Principal Executive Officer, Principal Financial Officer and Principal Accounting Officer)</P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px" align=justify><BR></P>
+<TABLE style="font-size:10pt" cellspacing=0><TR height=0 style="font-size:0"><TD width=306></TD><TD width=342></TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P>&nbsp;</P></TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">&nbsp;</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;Date: November 24, 2009</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px"><U>By: &nbsp;&nbsp;/s/ David Richardson</U></P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">Name: David Richardson</P>
+</TD></TR>
+<TR><TD style="background-color:#FFFFFF" width=306><P style="margin:0px">&nbsp;</P>
+</TD><TD style="background-color:#FFFFFF" width=342><P style="margin:0px">Title: &nbsp;&nbsp;Director</P>
+</TD></TR>
+</TABLE>
+<P style="margin:0px"><BR></P>
+<A NAME="_DV_M141"></A><A NAME="_DV_M142"></A><A NAME="_DV_M143"></A><A NAME="_DV_M144"></A><A NAME="_DV_M145"></A><A NAME="_DV_M146"></A><A NAME="page_0_1_5"></A><A NAME="_DV_M147"></A><A NAME="_DV_M148"></A><A NAME="page_0_1_6"></A><A NAME="_DV_M149"></A><A NAME="_DV_M150"></A><A NAME="_DV_M151"></A><A NAME="id_0_15"></A><A NAME="ITEM4"></A><A NAME="id_0_16"></A><A NAME="ITEM5"></A><P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px"><BR></P>
+</BODY>
+<!-- EDGAR Validation Code: 6156AA0D -->
+</HTML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-31
+<SEQUENCE>3
+<FILENAME>c_lunar200910kaex31r.htm
+<TEXT>
+<!doctype html public "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Exhibit 31</TITLE>
+<META NAME="author" CONTENT="Karen Fornash">
+<META NAME="date" CONTENT="11/24/2009">
+</HEAD>
+<BODY style="line-height:12pt; font-family:Times New Roman; font-size:10pt; color:#000000">
+<P style="margin:0px"><BR></P>
+<P style="margin:0px" align=right><B>EXHIBIT 31</B></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">CERTIFICATION PURSUANT TO RULE 13a-14(a) UNDER THE SECURITIES EXCHANGE ACT OF 1934, AS AMENDED </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">I, Joseph R. Rozelle, certify that:</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:24px">1. &nbsp;&nbsp;I have reviewed this Annual Report on Form 10-K/A of Lunar Growth Corporation;</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:48px; text-indent:-24px">2. &nbsp;&nbsp;&nbsp;Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to state a material fact necessary to make the statements made, in light of the circumstances under which such statements were made, not misleading with respect to the period covered by this report; </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:48px; text-indent:-24px">3. &nbsp;&nbsp;&nbsp;Based on my knowledge, the financial statements, and other financial information included in this report, fairly present in all material respects the financial condition, results of operations and cash flows of the registrant as of, and for, the periods presented in this report; </P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:48px; text-indent:-24px">4. &nbsp;&nbsp;The registrant's other certifying officer(s) and I are responsible for establishing and maintaining disclosure controls and procedures (as defined in Exchange Act Rules 13a-15(e) and 15d-15(e)) for the registrant and have:</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:96px; text-indent:-24px">(a) &nbsp;Designed such disclosure controls and procedures, or caused such disclosure controls and procedures to be designed under our supervision, to ensure that material information relating to the registrant, including its consolidated subsidiaries, is made known to us by others within those entities, particularly during the period in which this report is being prepared;</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:96px; text-indent:-24px">(b) &nbsp;Evaluated the effectiveness of the registrant's disclosure controls and procedures and presented in this report our conclusions about the effectiveness of the disclosure controls and procedures, as of the end of the period covered by this report based on such evaluation; and</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:96px; text-indent:-24px">(c) &nbsp;Disclosed in this report any change in the registrant's internal control over financial reporting that occurred during the registrant's most recent fiscal quarter (the registrant's fourth fiscal quarter in the case of an annual report) that has materially affected, or is reasonably likely to materially affect, the registrant's internal control over financial reporting; and</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:48px; text-indent:-24px">5. &nbsp;&nbsp;The registrant's other certifying officer(s) and I have disclosed, based on our most recent evaluation of internal control over financial reporting, to the registrant's auditors and the audit committee of the registrant's board of directors (or persons performing the equivalent functions):</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:96px; text-indent:-24px">(a) &nbsp;All significant deficiencies and material weaknesses in the design or operation of internal control over financial reporting which are reasonably likely to adversely affect the registrant's ability to record, process, summarize and report financial information; and</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:96px; text-indent:-24px">(b) &nbsp;Any fraud, whether or not material, that involves management or other employees who have a significant role in the registrant's internal control over financial reporting.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px">Date: &nbsp;November 24, 2009</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px; padding-left:348px">/s/ &nbsp;&nbsp;&nbsp;Joseph R. Rozelle</P>
+<P style="margin:0px; padding-left:348px">------------------------------------</P>
+<P style="margin:0px; padding-left:348px">Joseph R. Rozelle</P>
+<P style="margin:0px; padding-left:348px">Principal Executive Officer</P>
+<P style="margin:0px; padding-left:348px">and Principal Financial Officer</P>
+<P style="margin:0px"><BR>
+<BR></P>
+</BODY>
+<!-- EDGAR Validation Code: A83840BD -->
+</HTML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-32
+<SEQUENCE>4
+<FILENAME>d_lunar200910kaex32r.htm
+<TEXT>
+<!doctype html public "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Exhibit 32</TITLE>
+<META NAME="author" CONTENT="Karen Fornash">
+<META NAME="date" CONTENT="11/24/2009">
+</HEAD>
+<BODY style="line-height:12pt; font-family:Times New Roman; font-size:10pt; color:#000000">
+<P style="margin:0px"><BR></P>
+<P style="margin:0px" align=right><B>EXHIBIT&nbsp;32 </B></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px" align=center><B>CERTIFICATION PURSUANT TO 18 U.S.C. SECTION 1350</B></P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px; text-indent:48px" align=justify>In connection with the Annual Report on Form&nbsp;10-K/A of Lunar Growth Corporation (the &#147;Company&#148;) for the period ended June 30, 2009, as filed with the Securities and Exchange Commission on the date hereof (the &#147;Report&#148;), I, the undersigned officer of the Company, certify, pursuant to 18&nbsp;U.S.C.&nbsp;&#167;1350, as adopted pursuant to &#167;906 of the Sarbanes-Oxley Act of 2002, that to the best of my knowledge: </P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px; text-indent:48px" align=justify>1. &nbsp;The Report fully complies with the requirements of section 13(a) of the Securities Exchange Act of 1934; and</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px; text-indent:48px" align=justify>2. &nbsp;The information contained in the Report fairly presents, in all material respects, the financial condition and results of operations of the Company.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin-top:0px; margin-bottom:-16px">Date: &nbsp;November 24, 2009</P>
+<P style="margin-top:0px; margin-bottom:-16px; text-indent:336px"><U>/s/ &nbsp;&nbsp;&nbsp;Joseph R. Rozelle</U></P>
+<P style="margin:0px; text-indent:528px"><U>&nbsp;</U></P>
+<P style="margin:0px; text-indent:336px">JOSEPH R. ROZELLE</P>
+<P style="margin:0px; text-indent:336px"><I>Principal Executive Officer</I></P>
+<P style="margin:0px; text-indent:336px" align=justify><I>and Principal Financial Officer</I></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify>The foregoing certification is being furnished as an exhibit to the Report pursuant to Item 601(b)(32) of Regulation S-K and Section 906 of the Sarbanes-Oxley Act of 2002 (subsections (a) and (b) of Section 1350, Chapter 63 of Title 18, United States Code) and, accordingly, is not being filed as part of the Report for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, and is not incorporated by reference into any filings of the Company, whether made before or after the date hereof, regardless of any general incorporation language in such filing.</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+</BODY>
+<!-- EDGAR Validation Code: 1B03E9EB -->
+</HTML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>CORRESP
+<SEQUENCE>5
+<FILENAME>filename5.htm
+<TEXT>
+<!doctype html public "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>SEC Response Letter</TITLE>
+<META NAME="author" CONTENT="Karen Fornash">
+<META NAME="date" CONTENT="11/24/2009">
+</HEAD>
+<BODY style="line-height:12pt; font-family:Times New Roman; font-size:10pt; color:#000000">
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>Lunar Growth Corporation</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>c/o Nautilus Global Partners</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=center>700 Gemini, Suite 100, Houston, TX 77056</P>
+<P style="margin:0px" align=center><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=right>November 24, 2009</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt"><B><U>VIA EDGAR</U></B></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">United States Securities </P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">&nbsp;&nbsp;&amp; Exchange Commission</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">100 F Street N.E.</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Washington, D.C. &nbsp;20549-7010</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Attention: &nbsp;Tia Jenkins</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin-top:0px; margin-bottom:-18.667px; text-indent:96px; font-size:12pt">Re:</P>
+<P style="line-height:14pt; margin:0px; text-indent:144px; font-size:12pt">Lunar Growth Corporation </P>
+<P style="line-height:14pt; margin:0px; padding-left:96px; text-indent:48px; font-size:12pt">Form 10-K for Fiscal Year Ended </P>
+<P style="line-height:14pt; margin:0px; padding-left:96px; text-indent:48px; font-size:12pt">June 30, 2009</P>
+<P style="line-height:14pt; margin:0px; padding-left:96px; text-indent:48px; font-size:12pt">Filed October 8, 2009</P>
+<P style="line-height:14pt; margin:0px; text-indent:144px; font-size:12pt"><U>File No. 000-52340</U></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Dear Ms. Jenkins,</P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; padding-right:2.533px; text-indent:48px; font-size:12pt" align=justify>This is in reply to your letter of comment dated November 5, 2009 (the &#147;Comment Letter&#148;), regarding Lunar Growth Corporation&#146;s (the &#147;Company&#148;) Form 10-K for the period ended June 30, 2009 (the &#147;Form 10-K&#148;). &nbsp;In response to your comments, the Company is filing an amendment to its Form 10-K on Form 10-K/A (Amendment No. 1) (the &#147;Form 10-K/A&#148;) which revises Item 9A(T) and Exhibits 31.1 and 32.1.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; text-indent:48px; font-size:12pt" align=justify>The paragraph numbers below correspond to the numbered paragraphs in your Comment Letter and the page references are the same as set forth in your Comment Letter. &nbsp;The page references in our responses refer to the page number of the Form 10-K/A. &nbsp;We do not <U>repeat</U> your comments but will try to respond to your expressed concerns.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify><U>Form 10-K for the Period Ended December 31, 2007</U></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify><U>Item 9A(T). Controls and Procedures</U></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify><U>Managements Report on Internal Control over Financial Reporting, page 12. </U></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR>
+<BR></P>
+<HR style="margin-top:9.6px; margin-bottom:9.6px" noshade size=1.333>
+<P style="margin:0px; page-break-before:always"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">United States Securities </P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">&nbsp;&nbsp;&amp; Exchange Commission</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">November 24, 2009</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Page 2</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="line-height:14pt; margin:0px; text-indent:48px; font-size:12pt" align=justify><I>Comment No. 1.</I> &nbsp;The Company has revised this section to include a statement identifying the framework used by management to evaluate the effectiveness of the Company&#146;s internal control over financial reporting in accordance with Item 308(T)(a)(2) of Regulation S-K. Please see page 1 of the Form 10-K/A. &nbsp;As a result of the failure to provide a statement identifying the framework used by management to evaluate its internal control over financial reporting, management has concluded that for the period ended June 30, 2009, the Company&#146;s disclosure controls and procedures were not effective in ensuring that information required to be disclosed by the Company in the reports that it files under the Securities Exchange Act of 1934, as amended is reported in a timely manner. &nbsp;The deficiency is related to managements&#146; failure to report all of the information required by Item 308T(a) and has been
+ remedied through the filing of the Form 10-K/A. &nbsp;The Form 10-K has been amended to include managements&#146; conclusions regarding disclosure controls and procedures for the period ended June 30, 2009. &nbsp;Please see page 1 of the Form 10-K/A.</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt" align=justify><U>Exhibit 31.1 &#150; Section 302 Certification</U></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; text-indent:48px; font-size:12pt" align=justify><I>Comment No. 2.</I> &nbsp;The Company has revised this certification to properly reflect the correct beginning of the certification as prescribed in Item 601(b)(31) of the Regulation S-K. &nbsp;</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; padding-right:2.533px; text-indent:48px; font-size:12pt" align=justify>In connection with the filing of the Form 10-K/A, the Company acknowledges the following:</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin-top:0px; margin-bottom:-18.667px; padding-left:72px; padding-right:2.533px; text-indent:-24px; font-size:12pt" align=justify>(a)</P>
+<P style="line-height:14pt; margin:0px; padding-left:72px; padding-right:2.533px; font-size:12pt" align=justify>The Company is responsible for the adequacy and accuracy of the disclosure in the filing;</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin-top:0px; margin-bottom:-18.667px; padding-right:2.533px; text-indent:48px; font-size:12pt" align=justify>(b)</P>
+<P style="line-height:14pt; margin:0px; padding-right:2.533px; text-indent:96px; font-size:12pt" align=justify>Staff comments or changes to disclosure in response to staff comments do not foreclose the Commission from taking action with respect to the filing; and</P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin-top:0px; margin-bottom:-18.667px; padding-left:72px; padding-right:2.533px; text-indent:-24px; font-size:12pt" align=justify>(b)</P>
+<P style="line-height:14pt; margin:0px; padding-left:72px; padding-right:2.533px; font-size:12pt" align=justify>The Company may not assert staff comments as a defense in any proceeding initiated by the Commission or any person under the federal securities laws of the United States. </P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR>
+<BR></P>
+<HR style="margin-top:9.6px; margin-bottom:9.6px" noshade size=1.333>
+<P style="margin:0px; page-break-before:always"><BR></P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">United States Securities </P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">&nbsp;&nbsp;&amp; Exchange Commission</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">November 24, 2009</P>
+<P style="line-height:14pt; margin:0px; font-size:12pt">Page 3</P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="margin:0px" align=justify><BR></P>
+<P style="line-height:14pt; margin:0px; padding-right:2.533px; text-indent:48px; font-size:12pt" align=justify>Should you have any further comments or questions, please do not hesitate to contact our counsel, either me at 713-600-8888 or you may contact me via e-mail at <FONT style="color:#0000FF"><U>joe@aainvestments.com</U></FONT>, if you have further comments or desire any further information.</P>
+<P style="margin:0px"><BR></P>
+<DIV align=right><TABLE style="font-size:10pt" cellspacing=0><TR height=0 style="font-size:0"><TD width=339.133></TD></TR>
+<TR><TD valign=top width=339.133><P style="line-height:14pt; margin:0px; font-size:12pt">Very truly yours,</P>
+</TD></TR>
+<TR><TD valign=top width=339.133><P>&nbsp;</P></TD></TR>
+<TR><TD valign=top width=339.133><P style="line-height:14pt; margin:0px; font-size:12pt">Lunar Growth Corporation</P>
+</TD></TR>
+<TR><TD valign=top width=339.133><P>&nbsp;</P></TD></TR>
+<TR><TD style="border-bottom:1px solid #000000" valign=top width=339.133><P style="line-height:14pt; margin:0px; font-size:12pt">By: /s/ &nbsp;Joseph Rozelle<U> </U></P>
+</TD></TR>
+<TR><TD valign=top width=339.133><P style="line-height:14pt; margin:0px; font-size:12pt">Joe Rozelle, Chief Financial Officer</P>
+</TD></TR>
+</TABLE></DIV>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR></P>
+<P style="margin:0px"><BR>
+<BR></P>
+</BODY>
+<!-- EDGAR Validation Code: 12F3318C -->
+</HTML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

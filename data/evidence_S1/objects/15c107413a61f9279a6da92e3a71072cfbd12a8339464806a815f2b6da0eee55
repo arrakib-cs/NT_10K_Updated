@@ -1,0 +1,505 @@
+-----BEGIN PRIVACY-ENHANCED MESSAGE-----
+Proc-Type: 2001,MIC-CLEAR
+Originator-Name: webmaster@www.sec.gov
+Originator-Key-Asymmetric:
+ MFgwCgYEVQgBAQICAf8DSgAwRwJAW2sNKK9AVtBzYZmr6aGjlWyK3XmZv3dTINen
+ TWSM7vrzLADbmYQaionwg5sDW3P6oaM5D3tdezXMm7z1T+B+twIDAQAB
+MIC-Info: RSA-MD5,RSA,
+ Oa7l080h4OUaB2A0POfax08HpzoclYoN7IEyo2VWTwh2ycg7CHzkBrR2lgfkV1FQ
+ L6c5uZKhxb5bbbC28/dYxg==
+
+<SEC-DOCUMENT>0001389146-08-000006.txt : 20080229
+<SEC-HEADER>0001389146-08-000006.hdr.sgml : 20080229
+<ACCEPTANCE-DATETIME>20080229112837
+ACCESSION NUMBER:		0001389146-08-000006
+CONFORMED SUBMISSION TYPE:	NT 10-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20071130
+FILED AS OF DATE:		20080229
+DATE AS OF CHANGE:		20080229
+EFFECTIVENESS DATE:		20080229
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ELEC COMMUNICATIONS CORP
+		CENTRAL INDEX KEY:			0000090721
+		STANDARD INDUSTRIAL CLASSIFICATION:	TELEPHONE COMMUNICATIONS (NO RADIO TELEPHONE) [4813]
+		IRS NUMBER:				132511270
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			1130
+
+	FILING VALUES:
+		FORM TYPE:		NT 10-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-04465
+		FILM NUMBER:		08653475
+
+	BUSINESS ADDRESS:	
+		STREET 1:		75 SOUTH BROADWAY
+		STREET 2:		SUITE 302
+		CITY:			WHITE PLAINS
+		STATE:			NY
+		ZIP:			10601
+		BUSINESS PHONE:		914-682-0214
+
+	MAIL ADDRESS:	
+		STREET 1:		75 SOUTH BROADWAY
+		STREET 2:		SUITE 302
+		CITY:			WHITE PLAINS
+		STATE:			NY
+		ZIP:			10601
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SIRCO INTERNATIONAL CORP
+		DATE OF NAME CHANGE:	19920703
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>NT 10-K
+<SEQUENCE>1
+<FILENAME>b-25nov3020073.htm
+<TEXT>
+
+<HTML>
+<HEAD>
+   <TITLE>b-25nov3020073.htm -- Converted by SEC Publisher, created by BCL Technologies Inc., for SEC Filing</TITLE>
+</HEAD>
+
+<BODY bgcolor="#ffffff">
+
+<!--$$/page=-->
+<A name="page_1"></A>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"><I><FONT face="TimesNewRomanPS-ItalicMT,Times New Roman,Times,serif" size=2>(Check One):</FONT></I>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="47%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">UNITED STATES</FONT></B>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="28%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"><FONT face=Wingdings-Regular,WingDings size=2></FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2><FONT face=Wingdings>x</FONT>&nbsp;&nbsp;&nbsp;Form 10-KSB</FONT>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="47%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">SECURITIES AND EXCHANGE</FONT></B>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="28%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%">&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="47%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">COMMISSION</FONT></B>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="28%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Form 20-F</FONT>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="47%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">Washington, D.C. 20549</FONT></B>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="28%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"></TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="47%">&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="28%">&nbsp; </TD></TR>
+<TR>
+     <TD width="20%"><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Form 11-K</FONT>&nbsp; </TD>
+     <TD width="2%"></TD>
+     <TD width="47%"></TD>
+     <TD width="2%"></TD>
+     <TD width="28%">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR>
+     <TD width="20%" background=""></TD>
+     <TD width="2%" background=""></TD>
+     <TD width="47%" background=""></TD>
+     <TD width="2%" background=""></TD>
+     <TD width="28%" background=""></TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Form 10-QSB</FONT>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="47%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=5>FORM 12b-25</FONT></B>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="28%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>SEC File Number: </FONT><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>0-4465</FONT></B>&nbsp; </TD></TR>
+<TR>
+     <TD width="20%"></TD>
+     <TD width="2%"></TD>
+     <TD width="47%"></TD>
+     <TD width="2%"></TD>
+     <TD width="28%">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Form N-SAR</FONT>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="47%">&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="28%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>CUSIP Number: 715709 10 1</FONT>&nbsp; </TD></TR>
+<TR>
+     <TD width="20%"></TD>
+     <TD width="2%"></TD>
+     <TD width="47%"></TD>
+     <TD width="2%"></TD>
+     <TD width="28%">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="20%"><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Form N-CSR</FONT>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=center width="47%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">NOTIFICATION OF LATE FILING</FONT></B>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="28%">&nbsp; </TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%" colSpan=3><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>For Period Ended: </FONT><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>November 30, 2007</FONT></B>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD align=right width="35%"><FONT face=Wingdings-Regular,WingDings size=4>&#168;</FONT></TD>
+     <TD width="1%"></TD>
+     <TD align=left width="64%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Transition Report on Form 10-K</FONT>&nbsp;&nbsp;&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD align=right width="35%"><FONT face=Wingdings-Regular,WingDings size=4>&#168;</FONT></TD>
+     <TD width="1%"></TD>
+     <TD align=left width="64%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Transition Report on Form 20-F</FONT>&nbsp;&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD align=right width="35%"><FONT face=Wingdings-Regular,WingDings size=4>&#168;</FONT></TD>
+     <TD width="1%"></TD>
+     <TD align=left width="64%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Transition Report on Form 11-K</FONT>&nbsp;&nbsp;&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD align=right width="35%"><FONT face=Wingdings-Regular,WingDings size=4>&#168;</FONT></TD>
+     <TD width="1%"></TD>
+     <TD align=left width="64%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Transition Report on Form 10-Q</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=right width="35%"><FONT face=Wingdings-Regular,WingDings size=4>&#168;</FONT></TD>
+     <TD width="1%">&nbsp; </TD>
+     <TD noWrap align=left width="64%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Transition Report on Form N-SAR</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=right width="35%"><FONT face=Wingdings-Regular,WingDings size=4>&#168;</FONT></TD>
+     <TD width="1%">&nbsp; </TD>
+     <TD noWrap align=left width="64%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Transition Report on Form N-CSR</FONT>&nbsp; </TD></TR></TABLE><BR>
+<TABLE style="WIDTH: 600px; HEIGHT: 25px" cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For the Transition Period Ended:</FONT>&nbsp;___________________________</TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="99%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>Nothing in this form shall be construed to imply that the Commission has verified any information</FONT></B>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="99%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>contained herein.</FONT></B> </TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>If the notification relates to a portion of the filing checked above, identify the Item(s) to which the</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>notification relates: <FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>_____</FONT>&nbsp; </FONT></TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR>
+     <TD noWrap align=center width="100%" background="">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>PART I - REGISTRANT INFORMATION</FONT></B></TD></TR>
+<TR>
+     <TD noWrap align=center width="100%" background="">&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">Pervasip Corp.</FONT></B> </TD></TR>
+<TR>
+     <TD align=center width="100%">_______________________________________________________</TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=1>Full name of registrant</FONT></B> </TD></TR>
+<TR>
+     <TD width="100%"></TD></TR>
+<TR>
+     <TD align=center width="100%">_______________________________________________________</TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=1>Former name if applicable</FONT></B> </TD></TR></TABLE><BR>
+<HR align=center width="100%" noShade SIZE=2>
+
+
+<A name="page_2"></A>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">75 South Broadway, Suite 302</FONT></B>&nbsp;</TD></TR>
+<TR>
+     <TD width="100%">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=1>Address of principal executive office</FONT></B> <B><I><FONT face="TimesNewRomanPS-BoldItalicMT,Times New Roman,Times,serif" size=1>(Street and number)</FONT></I></B>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif">White Plains, New York 10601</FONT></B>&nbsp;</TD></TR>
+<TR>
+     <TD width="100%">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=1>City, state and zip code</FONT></B></TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>PART II - RULES 12b-25(b) and (c)</FONT></B></TD></TR>
+<TR>
+     <TD width="100%">&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>pursuant to Rule 12b-25(b), the following should be completed. (Check box if appropriate.)</FONT>&nbsp;</TD></TR></TABLE><BR>
+<TABLE style="WIDTH: 601px; HEIGHT: 201px" cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"><FONT face=Wingdings>x</FONT></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(a)</FONT></TD>
+     <TD width="1%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2></FONT></TD>
+     <TD noWrap align=left width="87%" background=""><FONT size=1><FONT size=2>The reasons described in reasonable detail in Part III of this form could not be eliminated without</FONT></FONT></TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background="">&nbsp;</TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>unreasonable effort or expense;</FONT></TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(b)</FONT></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>The subject annual report, semi-annual report, transition report on Form 10-KSB, Form 20-F, Form</FONT></TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background="">&nbsp;</TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>11-K, Form N-SAR or Form N-CSR, or portion thereof, will be filed on or before the fifteenth</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background="">&nbsp;</TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>calendar day following the prescribed due date; or the subject quarterly report or transition report on</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background="">&nbsp;</TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Form 10-QSB, or portion thereof will be filed on or before the fifth calendar day following the</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background="">&nbsp;</TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>prescribed due date; and</FONT></TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=center width="5%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(c)</FONT></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>The accountant&#146;s statement or other exhibit required by Rule 12b-25(c) has been attached if</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="5%"></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="5%" background="">&nbsp;</TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="87%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>applicable.</FONT></TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR>
+     <TD align=center width="100%" background="">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>PART III &#150; NARRATIVE</FONT></B></TD></TR>
+<TR>
+     <TD width="100%" rowSpan=2>&nbsp;</TD></TR>
+<TR></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>State below in reasonable detail why Forms 10-KSB, 20-F, 11-K, 10-QSB, N-SAR, N-CSR, or the</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>transition report or portion thereof, could not be filed within the prescribed time period.</FONT>&nbsp;</TD></TR>
+<TR>
+     <TD width="100%">&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>The preparation of our Annual Report on Form 10-KSB for the fiscal year ended November 30, 2007</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>cannot be filed with the Securities and Exchange Commission within the prescribed time period due to</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>unexpected delays and complications including obtaining valuation information from outside parties.</FONT>&nbsp;</TD></TR>
+<TR>
+     <TD width="100%" rowSpan=2>&nbsp;</TD></TR>
+<TR></TR>
+<TR>
+     <TD width="100%">&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>As a result of the foregoing, our Annual Report on Form 10-KSB for the year ended November 30, 2007</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>will be filed on or before March 14, 2008, which is within the extension period provided under Rule 12b-</FONT>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>25.</FONT>&nbsp;</TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD align=center width="99%" colSpan=3><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>PART IV - OTHER INFORMATION</FONT></B>&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="4%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(1)</FONT>&nbsp;</TD>
+     <TD width="2%">&nbsp;</TD>
+     <TD noWrap align=left width="93%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Name and telephone number of person to contact in regard to this notification:</FONT>&nbsp;</TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><U><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Eric M. Hellige (212) 421-4100</FONT></U>&nbsp;</TD></TR>
+<TR>
+     <TD noWrap align=left width="100%" background="">&nbsp;</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(2)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of</FONT>&nbsp;</TD></TR></TABLE><BR>
+<HR align=center width="100%" noShade SIZE=2>
+
+<!--$$/page=-->
+<A name="page_3"></A>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>such shorter period that the registrant was required to file such report(s) been filed? If the answer is no,</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>identify report(s). <FONT face=Wingdings>x </FONT></FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Yes&nbsp; &nbsp;</FONT><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>No</FONT>&nbsp; </TD></TR>
+<TR>
+     <TD noWrap align=left width="100%" background=""></TD></TR>
+<TR>
+     <TD noWrap align=left width="100%" background="">
+<HR style="WIDTH: 593px; HEIGHT: 1px" noShade SIZE=1>
+</TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="3%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(3)</FONT>&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="94%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Is it anticipated that any significant change in results of operations from the corresponding period for</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="3%">&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="94%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>the last fiscal year will be reflected by the earnings statements to be included in the subject report or</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="3%">&nbsp; </TD>
+     <TD width="2%">&nbsp; </TD>
+     <TD noWrap align=left width="94%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>portion thereof?&nbsp; &nbsp;<FONT face=Wingdings>x </FONT></FONT><FONT face=Wingdings-Regular,WingDings size=2></FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Yes&nbsp;&nbsp;&nbsp; &nbsp;</FONT><FONT face=Wingdings-Regular,WingDings size=2>&#168; </FONT><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>No</FONT>&nbsp; </TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>appropriate, state the reasons why a reasonable estimate of the results cannot be made.</FONT>&nbsp; </TD></TR>
+<TR>
+     <TD width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD width="50%">&nbsp; </TD></TR>
+<TR>
+     <TD width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD width="50%">&nbsp; </TD></TR>
+<TR>
+     <TD width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD width="50%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>We are not able to release any financial information at this time due to the potential impact on our</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>financial results of certain valuations that are being performed by outside entities.</FONT>&nbsp; </TD></TR>
+<TR>
+     <TD width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD width="50%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>As reported in our Form 10-Q for the quarter ended August 31, 2007, our financial statements for the</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>2007 fiscal year will include discontinued operations as a result of the sale of two wholly owned</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>subsidiaries in June 2007.</FONT>&nbsp; </TD></TR>
+<TR>
+     <TD width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD width="50%">&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Revenues for the year ended November 30, 2007 were approximately $1,000,000 as compared to</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="49%" background=""></TD>
+     <TD width="1%">&nbsp;</TD>
+     <TD noWrap align=left width="50%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>revenues of approximately $200,000 for the year ended November 30, 2006.</FONT>&nbsp; </TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR>
+     <TD noWrap align=center width="100%" background="">
+<HR style="WIDTH: 593px; HEIGHT: 1px" noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>Pervasip Corp.</FONT></B></TD></TR>
+<TR>
+     <TD width="100%">
+<HR style="WIDTH: 427px; HEIGHT: 1px" noShade SIZE=1>
+</TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=1>(Name of Registrant as Specified in Charter)</FONT></B>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>has caused this notification to be signed on its behalf by the undersigned thereunto duly authorized.</FONT>&nbsp; </TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="41%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Date: February 28, 2008</FONT>&nbsp; </TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=right width="15%" background="">&nbsp; <FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>By:</FONT></TD>
+     <TD width="1%"></TD>
+     <TD noWrap align=left width="38%" background="">&nbsp;<FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>/s/ Paul H. Riss</FONT>&nbsp;</TD></TR>
+<TR>
+     <TD noWrap align=left width="41%" background=""></TD>
+     <TD width="1%" background=""></TD>
+     <TD noWrap align=left width="15%" background=""></TD>
+     <TD width="1%" background=""></TD>
+     <TD noWrap align=left width="38%" background="">
+<HR noShade SIZE=1>
+</TD></TR>
+<TR>
+     <TD noWrap align=left width="41%" background=""></TD>
+     <TD width="1%" background=""></TD>
+     <TD noWrap align=left width="15%" background=""></TD>
+     <TD width="1%" background=""></TD>
+     <TD noWrap align=left width="38%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Paul H Riss</FONT>&nbsp; </TD></TR>
+<TR>
+     <TD noWrap align=left width="41%" background=""></TD>
+     <TD width="1%" background=""></TD>
+     <TD noWrap align=left width="15%" background=""></TD>
+     <TD width="1%" background=""></TD>
+     <TD noWrap align=left width="38%" background=""><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>Chief Executive Officer</FONT></TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>INSTRUCTION: The form may be signed by an executive officer of the registrant or by any other duly</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>authorized representative. The name and title of the person signing the form shall be typed or printed</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>beneath the signature. If the statement is signed on behalf of the registrant by an authorized representative</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>(other than an executive officer), evidence of the representative&#146;s authority to sign on behalf of the</FONT>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD noWrap align=left width="100%"><FONT face="TimesNewRomanPSMT,Times New Roman,Times,serif" size=2>registrant shall be filed with the form.</FONT>&nbsp; </TD></TR></TABLE><BR>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>ATTENTION</FONT></B></TD></TR></TABLE><BR>
+<HR align=center width="100%" noShade SIZE=2>
+
+<!--$$/page=-->
+<A name="page_4"></A>
+<TABLE cellSpacing=1 cellPadding=0 width=600 border=0>
+<TR vAlign=bottom>
+     <TD noWrap align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>Intentional misstatements or omissions of fact constitute Federal criminal violations (See 18 U.S.C.</FONT></B>&nbsp; </TD></TR>
+<TR vAlign=bottom>
+     <TD align=center width="100%"><B><FONT face="TimesNewRomanPS-BoldMT,Times New Roman,Times,serif" size=2>1001).</FONT></B> </TD></TR></TABLE><BR>
+<HR align=center width="100%" noShade SIZE=2>
+
+</BODY>
+
+</HTML>
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
+-----END PRIVACY-ENHANCED MESSAGE-----

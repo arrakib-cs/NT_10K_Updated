@@ -1,0 +1,242 @@
+[
+  {
+    "key": "0001074828/0001199835-07-000728",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1074828/0001199835-07-000728.txt"
+  },
+  {
+    "key": "0001074828/0001199835-08-000024",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1074828/0001199835-08-000024.txt"
+  },
+  {
+    "key": "0001075636/0001297077-08-000028",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1075636/0001297077-08-000028.txt"
+  },
+  {
+    "key": "0001075636/0001297077-08-000039",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1075636/0001297077-08-000039.txt"
+  },
+  {
+    "key": "0001076462/0001017386-07-000074",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1076462/0001017386-07-000074.txt"
+  },
+  {
+    "key": "0001076462/0001017386-07-000075",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1076462/0001017386-07-000075.txt"
+  },
+  {
+    "key": "0001077924/0001077629-06-000036",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1077924/0001077629-06-000036.txt"
+  },
+  {
+    "key": "0001077924/0001077629-06-000053",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1077924/0001077629-06-000053.txt"
+  },
+  {
+    "key": "0001079222/0001079222-03-000008",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1079222/0001079222-03-000008.txt"
+  },
+  {
+    "key": "0001080504/0000077877-10-000016",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1080504/0000077877-10-000016.txt"
+  },
+  {
+    "key": "0001081188/0001081188-17-000007",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1081188/0001081188-17-000007.txt"
+  },
+  {
+    "key": "0001081260/0001050502-03-000261",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1081260/0001050502-03-000261.txt"
+  },
+  {
+    "key": "0001081260/0001050502-03-000332",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1081260/0001050502-03-000332.txt"
+  },
+  {
+    "key": "0001082285/0001137171-04-000357",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082285/0001137171-04-000357.txt"
+  },
+  {
+    "key": "0001082285/0001137171-04-000419",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082285/0001137171-04-000419.txt"
+  },
+  {
+    "key": "0001083273/0001023175-06-000100",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083273/0001023175-06-000100.txt"
+  },
+  {
+    "key": "0001083273/0001023175-06-000112",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083273/0001023175-06-000112.txt"
+  },
+  {
+    "key": "0001083446/0001016295-08-000039",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083446/0001016295-08-000039.txt"
+  },
+  {
+    "key": "0001083446/0001016295-08-000056",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083446/0001016295-08-000056.txt"
+  },
+  {
+    "key": "0001083890/0000912057-00-016522",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083890/0000912057-00-016522.txt"
+  },
+  {
+    "key": "0001083890/0001094196-00-000027",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083890/0001094196-00-000027.txt"
+  },
+  {
+    "key": "0001083954/0001011034-02-000041",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1083954/0001011034-02-000041.txt"
+  },
+  {
+    "key": "0001084000/0001097630-02-000026",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084000/0001097630-02-000026.txt"
+  },
+  {
+    "key": "0001084000/0001097630-02-000027",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084000/0001097630-02-000027.txt"
+  },
+  {
+    "key": "0001084088/0001168460-02-000017",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084088/0001168460-02-000017.txt"
+  },
+  {
+    "key": "0001084088/0001168460-02-000028",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084088/0001168460-02-000028.txt"
+  },
+  {
+    "key": "0001084203/0001084203-02-000004",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084203/0001084203-02-000004.txt"
+  },
+  {
+    "key": "0001084203/0001084203-02-000008",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084203/0001084203-02-000008.txt"
+  },
+  {
+    "key": "0001085217/0001004878-01-000038",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1085217/0001004878-01-000038.txt"
+  },
+  {
+    "key": "0001085217/0001004878-01-000046",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1085217/0001004878-01-000046.txt"
+  },
+  {
+    "key": "0001085596/0001079372-06-000007",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1085596/0001079372-06-000007.txt"
+  },
+  {
+    "key": "0001085596/0001079372-06-000008",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1085596/0001079372-06-000008.txt"
+  },
+  {
+    "key": "0001087734/0001072588-11-000056",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1087734/0001072588-11-000056.txt"
+  },
+  {
+    "key": "0001087734/0001072588-11-000072",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1087734/0001072588-11-000072.txt"
+  },
+  {
+    "key": "0001089029/0001144204-08-060105",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1089029/0001144204-08-060105.txt"
+  },
+  {
+    "key": "0001089029/0001144204-08-063169",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1089029/0001144204-08-063169.txt"
+  },
+  {
+    "key": "0001089061/0001089061-08-000012",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1089061/0001089061-08-000012.txt"
+  },
+  {
+    "key": "0001089061/0001089061-08-000015",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1089061/0001089061-08-000015.txt"
+  },
+  {
+    "key": "0001089297/0001005477-00-002588",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1089297/0001005477-00-002588.txt"
+  },
+  {
+    "key": "0001089297/0001005477-00-003123",
+    "kind": "document",
+    "max_bytes": 134217728,
+    "url": "https://www.sec.gov/Archives/edgar/data/1089297/0001005477-00-003123.txt"
+  }
+]

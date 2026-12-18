@@ -16,7 +16,7 @@
       "B1":"Add earlier reporting history, exposure time and mature delays, verified outcomes and missing history flags.",
       "B2":"Add as-published log assets, profit, leverage, liquidity, auditor, industry and applicable regime.",
       "B3":"Add observable notice representation, reason indicators, timing and conditions.",
-      "B4":"Add validated narrative quality, commitment quality and prior commitment reliability components deployable at origin. A composite requires separate validation.",
+      "B4":"Add only the independently validated equal-weight TS_PRIMARY = MinMax((C + T + I)/3) with prior-only T and training-only normalization. Keep T in B1 and evaluate C and I separately as overlap diagnostics. Require complete components.",
       "B5":"Add frozen textual representations with documented corpus and training cutoff.",
       "B6":"Combine eligible base learners using strictly out-of-time development predictions under a locked rule."
     },
