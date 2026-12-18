@@ -1,0 +1,14 @@
+{
+  "validation_starts": [2010, 2013, 2016],
+  "test_start": 2020,
+  "bootstrap_draws": 1000,
+  "permutations": 30,
+  "grids": {
+    "Prior": [{}],
+    "Logit": [{"C": 0.05}, {"C": 1.0}],
+    "L1": [{"C": 0.025}, {"C": 0.25}],
+    "Forest": [{"max_depth": 4}, {"max_depth": 8}],
+    "XGB": [{"max_depth": 2}, {"max_depth": 4}]
+  },
+  "matched_style": ["word_count", "words_per_sentence", "long_word_share", "detail_count", "boilerplate_count"]
+}

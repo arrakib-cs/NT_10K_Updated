@@ -1,0 +1,26 @@
+{
+  "protocol": "NT10K-P1",
+  "decision_date": "2026-12-14",
+  "design_status": "locally specified before any prospective evaluation, not externally registered",
+  "open": "2027-01-01",
+  "close": "2029-12-31",
+  "followup_days": 365,
+  "holdout_access": "sealed",
+  "population": "All independent original NT 10-K notices first disseminated during the window, US domestic annual reports only. Keep unresolved cases. Separate transitions, amendments and duplicates for review.",
+  "origin": "First public dissemination of the original annual notice, America/New_York. Require the filing to remain unresolved then.",
+  "endpoint": "Missed independently reconstructed ordinary or relief-adjusted deadline, including a valid conditional extension where applicable. Require that the effective cutoff has not elapsed at origin.",
+  "eligibility": "Proven issuer continuity, public times and deadline evidence. Document exclusions including confirmed exits, lost coverage, competing outcomes and unreadable evidence in separate ledgers. Never condition entry on eventual filing.",
+  "primary_contrast": "B4 minus B3 mean log loss on the same notices, negative favors the added attributes.",
+  "primary_model": "L2 logistic. Standardize and median-impute training only, add availability indicators. Choose C from 0.01, 0.1, 1 on expanding mature development windows by mean log loss. All fitting, manual rules, feature definitions and calibration must be locked before accrual.",
+  "layers": {
+    "B0": "log assets, net income/assets, debt/assets, cash/assets, audit network, industry and filing regime",
+    "B1": "prior annual notices, evaluated breaches, lawfully mature delays and observed history length",
+    "B2": "Part II representation, explicit date, conditions, promised horizon, nonexclusive stated reasons",
+    "B3": "prior adjudicated unconditional commitments, count evaluated, share met and separate no-history indicator",
+    "B4": "independently validated verifiable details, remediation progress, specificity and severity, with contemporaneously deployable frozen extraction only",
+    "B5": "disabled"
+  },
+  "uncertainty": "Paired issuer-resampled 95% percentile interval, 4999 draws. Calendar-block sensitivity. Report discrimination, Brier, calibration and abstention separately. Holm for secondary nested contrasts.",
+  "behavior": "No tuning or model selection on 2020-2024 or prospective outcomes. Save timestamped prediction hashes before any resolution review. If no approved model or validation before accrual, do not open the test and re-register a later window.",
+  "seed": 104729
+}

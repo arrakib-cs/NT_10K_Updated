@@ -1,0 +1,152 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NT 10-K · Independent coding</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162b36;background:#f0f4f4;font:15px/1.5 system-ui,sans-serif}
+header,main{max-width:1600px;margin:auto;padding:14px 3vw}header{background:#16333e;color:#fff;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+button,input,select,textarea,.file{font:inherit;border:1px solid #95aeb5;border-radius:6px;padding:7px 10px;background:white;color:#16333e;max-width:100%}
+button,.file,summary{cursor:pointer;font-weight:600}button:hover,.file:hover{background:#dff2ee}button:disabled{opacity:.35}
+button.primary,button[aria-pressed=true]{color:#fff;background:#00685e;border-color:#06635c}
+button:focus-visible,.file:focus-within{outline:3px solid #dd8d23}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,1fr);gap:22px}
+section{background:white;padding:18px;border:1px solid #cedce1;border-radius:12px;min-width:0}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1,h2,p{margin:0 0 10px}h1{font-size:19px}h2{font-size:17px}
+blockquote,#text,#raw{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0;padding:13px;background:#f3f7f7;border-left:3px solid #6b9598}
+#text{font:18px/1.7 Georgia,serif;max-height:52vh;overflow:auto;color:#102e3a}
+#text::selection{background:#fbdf8f}#checks{display:grid;gap:5px;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px}
+#checks button{font-size:13px;padding:6px;text-align:left}#checks button.done{border-left:5px solid #008a75}
+#status{color:#85530b;padding:5px 3vw;background:#fff3cf}#review{background:#eff4fe;white-space:pre-wrap;overflow-wrap:anywhere}
+#dateBox,#notesBox{display:block;margin-top:10px}#dateBox[hidden]{display:none}textarea{width:100%;resize:vertical}small{font-size:13px;color:#485d65}header small{color:white}
+.file input{width:1px;height:1px;position:absolute;opacity:0}#progress{margin-left:auto}
+@media(max-width:850px){main{display:block}section{margin-bottom:14px}#checks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header><strong id="title"></strong><label>Coder ID <input id="coder" size="13" autocomplete="off" maxlength="40" placeholder="Your assigned ID"></label>
+<button id="save">Save progress</button><label class="file">Resume<input type="file" id="load" accept=".json"></label>
+<button id="export" class="primary">Export final CSV</button><span id="progress"></span></header>
+<div role="status" aria-live="polite" id="status">Work offline. Save progress before closing. This page does not store answers automatically.</div>
+<main>
+<section><div class="row"><button id="prev">← Previous</button><select id="jump" aria-label="Notice"></select><button id="next">Next →</button>
+<button id="incomplete">Find unfinished</button></div><br>
+<h1 id="notice"></h1><small id="id"></small>
+<p id="text" tabindex="0"></p>
+<small>Select the shortest complete passage supporting the active label. Include qualifications or negation. Use the original to check formatting.</small>
+<details><summary>Original text</summary><div id="raw"></div></details><br>
+<details open><summary>Coding guide</summary><p>Read the whole explanation. Mark only stated reasons for this delay. Several can apply. A legal deadline, a checkbox, and an expectation alone do not establish an undertaking. Separate the language used from the severity of the news.</p>
+<p>Choose Yes only with quoted support, No for assessed absence and Unknown for incomplete or ambiguous evidence. For blank text, use Unknown on every label. Explain each Unknown. Record additional evidence or alternative dates in notes.</p></details>
+</section>
+<section><div id="checks"></div><h2 id="question"></h2><p id="instruction"></p><div id="review"></div>
+<div id="answers" class="row"></div>
+<div class="row"><button id="use">Use selected passage</button><button id="clear">Clear passage</button></div>
+<blockquote id="quote"></blockquote><small id="offset"></small>
+<label id="dateBox" hidden>Target date <input type="date" id="date"></label>
+<label id="notesBox">Notes<textarea rows="3" id="notes" placeholder="Explain uncertainty, exceptions, checks or alternate evidence."></textarea></label>
+<div class="row"><button id="advance" class="primary">Next label →</button><span id="issue"></span></div></section>
+</main>
+<script type="application/json" id="packet">__PAYLOAD__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), p=JSON.parse($('packet').textContent), labels=Object.keys(p.labels);
+let i=0,j=0,records={},dirty=false;
+const fields=['value','start','end','evidence','target_date','notes'], empty=()=>Object.fromEntries(fields.map(k=>[k,'']));
+const key=(a,b)=>p.cases[a].id+'.'+labels[b], current=()=>records[key(i,j)]??=empty();
+const display=s=>s.replaceAll('_',' '), message=s=>$('status').textContent=s;
+const filename=p.stage+'_'+p.role;
+$('title').textContent='NT 10-K · '+display(filename);
+const options=[['1','Yes'],['0','No'],['U','Unknown'],['','Reset answer']];
+function button(host,title,click){let b=document.createElement('button');b.textContent=title;b.onclick=click;$(host).append(b);return b;}
+const menu=labels.map((label,k)=>button('checks',display(label),()=>{j=k;show()}));
+const answers=options.map(([v,t])=>button('answers',t,()=>{const q=current();q.value=v;if(v!=='1')q.target_date='';dirty=true;show()}));
+p.cases.forEach((_,k)=>$('jump').add(new Option((k+1)+' of '+p.cases.length,k)));
+function problem(a,b){
+ const q=records[key(a,b)], c=p.cases[a], l=labels[b];
+ if(!q||!q.value)return 'Choose an answer.';
+ if(!c.clean.trim() && q.value!=='U')return 'Blank text requires Unknown.';
+ if(q.value==='1'&&!q.evidence.trim())return 'Select supporting evidence.';
+ if(q.evidence&&(!/^\d+$/.test(q.start)||!/^\d+$/.test(q.end)||+q.end>Array.from(c.clean).length||
+     Array.from(c.clean).slice(+q.start,+q.end).join('')!==q.evidence))return 'Check evidence offsets.';
+ if(q.value==='U'&&!q.notes.trim())return 'Explain the uncertainty.';
+ const yes=name=>records[key(a,labels.indexOf(name))]?.value==='1';
+ if(q.value==='1'&&['explicit_commitment','unconditional_target'].includes(l)&&!yes('filing_expectation'))return 'Check filing expectation first.';
+ if(l==='unconditional_target'&&q.value==='1'){
+   if(!yes('filing_dated'))return 'Check dated filing first.';
+   if(!q.target_date||q.target_date<c.notice)return 'Select a target on or after the notice.';
+   if(p.role==='adjudicated'&&yes('explicit_commitment')&&!q.notes.trim())return 'Explain how this date is linked to the undertaking.';
+ }
+ if(p.role==='adjudicated'){
+    let r=p.review[c.id][l];
+    if(r.some(x=>x.value!==q.value||x.target_date!==q.target_date)&&!q.notes.trim())return 'Explain the resolution.';
+ }
+ return '';
+}
+function update(){
+ menu.forEach((b,k)=>{b.classList.toggle('done',!problem(i,k));b.setAttribute('aria-pressed',k===j)});
+ const n=p.cases.filter((c,a)=>labels.every((l,b)=>!problem(a,b))).length;
+ $('progress').textContent=n+' / '+p.cases.length+' complete';
+ $('issue').textContent=problem(i,j)||'Recorded';
+}
+function show(){
+ let c=p.cases[i],l=labels[j], q=current();
+ $('jump').value=String(i);$('prev').disabled=i===0;$('next').disabled=i===p.cases.length-1;
+ $('notice').textContent='Notice · '+c.notice;$('id').textContent=c.id;
+ if($('text').textContent!==(c.clean||'[No readable text]')){$('text').textContent=c.clean||'[No readable text]';$('text').scrollTop=0}
+ $('raw').textContent=c.raw;$('question').textContent=(j+1)+' / '+labels.length+' · '+display(l);
+ $('instruction').textContent=p.labels[l];$('quote').textContent=q.evidence||'No passage selected';
+ $('offset').textContent=q.evidence?'Characters '+q.start+' to '+q.end+' (exclusive)':'';
+ $('notes').value=q.notes;$('dateBox').hidden=l!=='unconditional_target'||q.value!=='1';$('date').min=c.notice;$('date').value=q.target_date;
+ answers.forEach((b,k)=>b.setAttribute('aria-pressed',!!q.value&&options[k][0]===q.value));
+ if(p.role==='adjudicated')$('review').textContent=p.review[c.id][l].map((x,k)=>'Reader '+(k+1)+' · '+options.find(v=>v[0]===x.value)[1]+' '+x.target_date+'\n'+x.evidence+' '+x.notes).join('\n');
+ update();
+}
+$('use').onmousedown=e=>e.preventDefault();
+$('use').onclick=()=>{
+ const s=window.getSelection(),host=$('text');
+ if(!s.rangeCount||s.isCollapsed||!host.contains(s.anchorNode)||!host.contains(s.focusNode)||!p.cases[i].clean)return message('Select a passage in this notice first.');
+ const r=s.getRangeAt(0), prefix=r.cloneRange();prefix.selectNodeContents(host);prefix.setEnd(r.startContainer,r.startOffset);
+ let start=Array.from(prefix.toString()).length,evidence=r.toString(),end=start+Array.from(evidence).length;
+ if(!evidence.trim())return message('Select a substantive passage.');
+ Object.assign(current(),{start:String(start),end:String(end),evidence});dirty=true;show();
+};
+$('clear').onclick=()=>{Object.assign(current(),{start:'',end:'',evidence:''});dirty=true;show()};
+$('coder').oninput=()=>dirty=true;
+$('date').oninput=()=>{current().target_date=$('date').value;dirty=true;update()};
+$('notes').oninput=()=>{current().notes=$('notes').value;dirty=true;update()};
+function jump(a){i=a;j=0;show()}
+$('prev').onclick=()=>jump(i-1);$('next').onclick=()=>jump(i+1);$('jump').onchange=()=>jump(+$('jump').value);
+$('advance').onclick=()=>{if(j<labels.length-1){j++;show()}else if(i<p.cases.length-1)jump(i+1);else findMissing()};
+function findMissing(){
+ for(let a=0;a<p.cases.length;a++)for(let b=0;b<labels.length;b++)if(problem(a,b)){
+   i=a;j=b;show();message('Please complete notice '+(a+1)+', label '+(b+1)+'.');return true}
+ message('All notices are complete. Check your answers and export the final CSV.');return false;
+}
+$('incomplete').onclick=findMissing;
+function download(content,type,name){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),5000);dirty=false;message('Download requested. Check that '+name+' is saved before closing.');
+}
+$('save').onclick=()=>download(JSON.stringify({version:p.version,i,j,coder:$('coder').value,records}),'application/json',filename+'_progress.json');
+$('load').onchange=async e=>{
+ let file=e.target.files[0];e.target.value='';if(!file)return;
+ try{
+  let d=JSON.parse(await file.text());
+  if(d.version!==p.version||typeof d.coder!=='string'||!Number.isInteger(d.i)||!p.cases[d.i]||!Number.isInteger(d.j)||!labels[d.j])throw Error();
+  const allowed=new Set(p.cases.flatMap((c,a)=>labels.map((l,b)=>key(a,b))));
+  for(const [k,q] of Object.entries(d.records)){
+    if(!allowed.has(k)||fields.some(f=>typeof q[f]!=='string')||!options.some(x=>x[0]===q.value))throw Error()
+  }
+  if(dirty&&!confirm('Replace unsaved answers with this checkpoint?'))return;
+  i=d.i;j=d.j;records=d.records;$('coder').value=d.coder;dirty=false;show();message('Progress restored for this packet.');
+ }catch{message('Invalid progress file. Choose a JSON checkpoint from this same role and packet.')}
+};
+$('export').onclick=()=>{
+ const coder=$('coder').value.trim();
+ if(!/^[A-Za-z0-9][A-Za-z0-9_-]{1,39}$/.test(coder))return message('Use a 2–40 character coder ID with letters, numbers, dashes or underscores, starting with a letter or number.');
+ if(findMissing())return;
+ let rows=[p.fields];
+ p.cases.forEach((c,a)=>labels.forEach((l,b)=>{let q=records[key(a,b)];rows.push([c.id,coder,l,...fields.map(f=>q[f])])}));
+ const csv=rows.map(row=>row.map(s=>'"'+s.replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n';
+ download(csv,'text/csv;charset=utf-8',p.role+'.csv');
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+show();
+</script></body></html>

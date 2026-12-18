@@ -1,0 +1,79 @@
+{
+  "utc": "2026-12-17T08:14:24.251152+00:00",
+  "manifest": "20261214T054800892966Z",
+  "snapshot_sha256": "7c995b42218ff5c877b88257d8254060f202763e0342fc03522c35f28400ec24",
+  "source": 19039,
+  "fields": 95,
+  "annual": 7460,
+  "firms": 2522,
+  "historical": {
+    "retained": 7393,
+    "collapsed_firm_year": 43,
+    "missing_text": 24
+  },
+  "sec_keys": 41073,
+  "sec_rows": 41073,
+  "issues": {
+    "PARTIALLY_RESOLVED": 28,
+    "BLOCKED_DATA_REQUIRED": 13,
+    "FIXED_AND_VERIFIED": 6,
+    "BLOCKED_HUMAN_VALIDATION": 7,
+    "BLOCKED_RESEARCH_DECISION": 2
+  },
+  "passed": 147,
+  "n": 511,
+  "positive": 240,
+  "auc": 0.6185808733087331,
+  "compared": {
+    "inputs": 4,
+    "code": 77,
+    "outputs": 208,
+    "supporting_inputs": 2
+  },
+  "mismatches": {
+    "inputs": [],
+    "code": [
+      "scripts/03_sec_stage.py",
+      "scripts/package_project.py",
+      "scripts/pipeline.py",
+      "scripts/sec_collect.py",
+      "src/data/sec_stage.py",
+      "src/data/sec_transport.py"
+    ],
+    "outputs": [
+      "output/audit/sec/document_requests.csv",
+      "output/audit/sec/exceptions.csv",
+      "output/audit/sec/filings.csv",
+      "output/audit/sec/issuer_requests.csv",
+      "output/audit/sec/master_requests.csv",
+      "output/audit/sec/names.csv",
+      "output/audit/sec/quarters.csv",
+      "output/audit/sec/sources.csv",
+      "output/audit/sec/summary.json",
+      "output/audit/sec/universe.csv"
+    ],
+    "supporting_inputs": []
+  },
+  "files": 688,
+  "retrospective_junit": {
+    "passed": 147
+  },
+  "retest": {
+    "passed": 211
+  },
+  "inventory_sha256": "1add8d18ffb7711f86d15e2e25e7e8fba412a5a2e7d8d82c640b3b828d2f8a1c",
+  "inventory_scope": "Private ledger includes input, code, config and derived artifacts. Excludes caches and environments.",
+  "forms": {
+    "NT 10-Q": 11579,
+    "NT 10-K": 7460
+  },
+  "core_inputs": {
+    "data/raw/merged_in_.csv": "dd44c37df10003b6adac46ebc67429d4ae4dd42af8aa79b45a141ff5deff9761",
+    "data/dictionaries/LM_MasterDictionary.csv": "686bb45fff069d2f6d00e4bf56a9bda25af82127862aae95646f01f13358d7af",
+    "data/reference/car_data.csv": "6a73c32563746e210e1ae0be40d7ebc56e042d64fd45124b71723cd13bd89d6a",
+    "data/reference/gvkey_cik_crosswalk.csv": "637c71f6f2388f65f6773b1769a426c421ebcaf879c6d72269e4e87a45f745ed"
+  },
+  "previous_manifest_sha256": "14b92663381df8bd9fdcc8c26ea6a0e47ac471f1c9f9d602ba0fc5feb3349038",
+  "predictions_sha256": "dee6c4ef7404deee9d7ee0e93397651b9c5a2e086678d8f51061efdbdefa3f89",
+  "retest_sha256": "8130ab5336b02b6e7b1ff0fd677f3f2a2f099c1b7cf440cae0e26bf9833ea6e4"
+}

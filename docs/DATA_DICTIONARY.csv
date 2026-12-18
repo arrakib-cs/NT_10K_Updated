@@ -1,0 +1,195 @@
+variable,source,definition,type,formula,units,availability,validation,role
+source_record_id,01/02 diagnostics,1-based logical source record excluding header,code,1-based logical source record excluding header,code,retrospective,derived diagnostic,audit
+FILE_DATE,merged_in_.csv,Notice filing day (M/D/YYYY),raw string,identity,date,NT filing day,"value preserved, semantics unverified",original
+NAME,merged_in_.csv,Issuer name as supplied,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+SIC_CODE_FKEY,merged_in_.csv,Industry code as supplied,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+FISCAL_YE,merged_in_.csv,Issuer fiscal month/day code,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+CURR_AUD_FKEY,merged_in_.csv,Current auditor key,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+CURR_AUD_NAME,merged_in_.csv,Current auditor name,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+CUR_AUDITOR_PCAOB,merged_in_.csv,PCAOB identifier,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PREV_AUD_FKEY,merged_in_.csv,Prior auditor key,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PREV_AUD_NAME,merged_in_.csv,Prior auditor name,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+MR_FILE_DATE,merged_in_.csv,Most recent filing date in vendor snapshot,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+MR_NT_FILE_DATE,merged_in_.csv,Most recent NT in snapshot,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+IS_ACCEL_FILER,merged_in_.csv,Accelerated filer indicator at unspecified effective time,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+ACCEL_FILER_PE_NUM,merged_in_.csv,Period for accelerated-filer status,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+ACCEL_FILER_FORM_FKEY,merged_in_.csv,Form for status reference,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+ACCEL_FILER_LARGE,merged_in_.csv,Large accelerated flag,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+ACCEL_FILER_SMALL,merged_in_.csv,Small filer flag,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+CO_IS_TERM_DEREG,merged_in_.csv,Termination or deregistration flag,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+CURR_PRICE_CLOSE,merged_in_.csv,Snapshot closing price,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+CURR_TSO,merged_in_.csv,Snapshot shares outstanding,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+CURR_TSO_MC,merged_in_.csv,Snapshot capitalization,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+CUSIP_NUMBER,merged_in_.csv,"Supplied issue code, leading zeros uncertain",raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PE_DATE_NUM,merged_in_.csv,Notified reporting period end,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+TEN_K_TRANS_REPORT,merged_in_.csv,Transition flag in notices,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PART2_A_CHECK,merged_in_.csv,Part II(a) checkbox coding,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PART2_B_CHECK,merged_in_.csv,"Part II(b) checkbox coding, insufficient to verify eligibility",raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PART2_C_CHECK,merged_in_.csv,Part II(c) checkbox coding,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+NARRATIVE_TEXT,merged_in_.csv,Unmodified narrative,raw string,identity,source string or code,NT filing day,"value preserved, semantics unverified",original
+PART4_3_CHECK,merged_in_.csv,Part IV item 3 coding,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+AUD_AT_FILE_DATE,merged_in_.csv,Auditor code at filing per vendor,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+FORM_FKEY,merged_in_.csv,Notice form (selection key),raw string,identity,source string or code,NT filing day,"value preserved, semantics unverified",original
+AC_FORM_FKEY,merged_in_.csv,Proposed associated annual report form,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+AC_FILE_DATE,merged_in_.csv,Proposed annual filing date,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+AC_FILE_SIZE,merged_in_.csv,Associated file size,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+NT_REAS_KEYS,merged_in_.csv,Vendor reason identifiers,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+NT_REAS_TITLES,merged_in_.csv,Vendor reason labels,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+NT_REAS_DESCRIP,merged_in_.csv,Vendor reason descriptions,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+PRIORQU_TSO_MARKCAP,merged_in_.csv,Prior-quarter capitalization,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+year,merged_in_.csv,"Original merge year coincides with notice year, financial calendar year and cyear",raw string,identity,year,unverified,"value preserved, semantics unverified",original
+DeadlineDays,merged_in_.csv,Supplied deadline interval in calendar days,raw string,identity,days,unverified,"value preserved, semantics unverified",original
+StatDeadline,merged_in_.csv,Unverified supplied due date,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+DelayDays,merged_in_.csv,AC_FILE_DATE less StatDeadline in days,raw string,identity,days,unverified,"value preserved, semantics unverified",original
+big4,merged_in_.csv,Vendor large-auditor indicator,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+delay_dum,merged_in_.csv,"Legacy delay indicator, coding unverified",raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+nt_filed,merged_in_.csv,Notice indicator,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+delay_count,merged_in_.csv,"Legacy delay count, lookback unknown",raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+nt_count,merged_in_.csv,"Legacy notice count, coverage unknown",raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+cusip8,merged_in_.csv,Short security identifier,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+cusip8_delay,merged_in_.csv,Delay-file security identifier,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+nt_10q,merged_in_.csv,Quarterly notice indicator,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+nt_10k,merged_in_.csv,Annual notice indicator,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+ff12,merged_in_.csv,Supplied 12-industry label,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+delay_bin,merged_in_.csv,Legacy delay group,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+bin_n,merged_in_.csv,Legacy bin code,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+gvkey,merged_in_.csv,Supplied company key,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+datadate,merged_in_.csv,Financial reporting period end,raw string,identity,date,unverified,"value preserved, semantics unverified",original
+cusip,merged_in_.csv,Financial security identifier,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+exchg,merged_in_.csv,Exchange code,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+fyear,merged_in_.csv,Financial fiscal year,raw string,identity,year,unverified,"value preserved, semantics unverified",original
+at,merged_in_.csv,Assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+sale,merged_in_.csv,Sales,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+firm_age,merged_in_.csv,Firm age per database,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+sprate,merged_in_.csv,Credit rating field,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+rd2at,merged_in_.csv,R&D to assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+ebitdp2at,merged_in_.csv,"Earnings measure to assets, numerator undocumented",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+tobQ,merged_in_.csv,"Tobin Q proxy, reported assets plus market less book equity over assets",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+leverage2at,merged_in_.csv,Reported debt over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+leverage2at2,merged_in_.csv,Alternative leverage to assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+Cash2at,merged_in_.csv,Cash and short term investments over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+MKCAP,merged_in_.csv,Equity market value,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+M2B,merged_in_.csv,Market-to-book ratio,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+capx2at,merged_in_.csv,Capital expenditure over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+altz,merged_in_.csv,"Altman distress proxy, version unknown",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+ROA1,merged_in_.csv,Reported net income over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+ROA2,merged_in_.csv,Alternative profitability to assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+ROE,merged_in_.csv,"Return on equity, book denominator unavailable",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+LntobQ,merged_in_.csv,log1p(tobQ),raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+LNMKCAP,merged_in_.csv,log1p(MKCAP),raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+LNTA,merged_in_.csv,log1p(at),raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+LNSALES,merged_in_.csv,log1p(sale),raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_firm_age,merged_in_.csv,Supplied lag (timing unverified) of Firm age per database,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_sprate,merged_in_.csv,Supplied lag (timing unverified) of Credit rating field,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_at,merged_in_.csv,Supplied lag (timing unverified) of Assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_lnta,merged_in_.csv,Supplied lag (timing unverified) of log1p(at),raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_ebitdp2at,merged_in_.csv,"Supplied lag (timing unverified) of Earnings measure to assets, numerator undocumented",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_tobq,merged_in_.csv,"Supplied lag (timing unverified) of Tobin Q proxy, reported assets plus market less book equity over assets",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_ROA1,merged_in_.csv,Supplied lag (timing unverified) of Reported net income over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_ROA2,merged_in_.csv,Supplied lag (timing unverified) of Alternative profitability to assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_ROE,merged_in_.csv,"Supplied lag (timing unverified) of Return on equity, book denominator unavailable",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_leverage2at,merged_in_.csv,Supplied lag (timing unverified) of Reported debt over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_leverage2at2,merged_in_.csv,Supplied lag (timing unverified) of Alternative leverage to assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_Cash2at,merged_in_.csv,Supplied lag (timing unverified) of Cash and short term investments over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_capx2at,merged_in_.csv,Supplied lag (timing unverified) of Capital expenditure over assets,raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+lag_altz,merged_in_.csv,"Supplied lag (timing unverified) of Altman distress proxy, version unknown",raw string,identity,source scale unknown,unverified,"value preserved, semantics unverified",original
+cyear,merged_in_.csv,Calendar year on financial merge,raw string,identity,year,unverified,"value preserved, semantics unverified",original
+cusip8_comp,merged_in_.csv,Financial short security identifier,raw string,identity,source string or code,unverified,"value preserved, semantics unverified",original
+notice_date,FILE_DATE,Parse FILE_DATE according to 01_dates,date,Parse FILE_DATE according to 01_dates,date,retrospective,derived diagnostic,audit
+report_period,PE_DATE_NUM,Parse PE_DATE_NUM according to 01_dates,date,Parse PE_DATE_NUM according to 01_dates,date,retrospective,derived diagnostic,audit
+provided_deadline,StatDeadline,Parse StatDeadline according to 01_dates,date,Parse StatDeadline according to 01_dates,date,retrospective,derived diagnostic,audit
+provided_actual_date,AC_FILE_DATE,Parse AC_FILE_DATE according to 01_dates,date,Parse AC_FILE_DATE according to 01_dates,date,retrospective,derived diagnostic,audit
+financial_period,datadate,Parse datadate according to 01_dates,date,Parse datadate according to 01_dates,date,retrospective,derived diagnostic,audit
+accel_period,ACCEL_FILER_PE_NUM,Parse ACCEL_FILER_PE_NUM according to 01_dates,date,Parse ACCEL_FILER_PE_NUM according to 01_dates,date,retrospective,derived diagnostic,audit
+latest_filing,MR_FILE_DATE,Parse MR_FILE_DATE according to 01_dates,date,Parse MR_FILE_DATE according to 01_dates,date,retrospective,derived diagnostic,audit
+latest_notice,MR_NT_FILE_DATE,Parse MR_NT_FILE_DATE according to 01_dates,date,Parse MR_NT_FILE_DATE according to 01_dates,date,retrospective,derived diagnostic,audit
+notice_year,notice_date,Year of notice_date,integer,Year of notice_date,year,retrospective,derived diagnostic,audit
+report_period_year,report_period,Year of report_period,integer,Year of report_period,year,retrospective,derived diagnostic,audit
+actual_year,provided_actual_date,Year of provided_actual_date,integer,Year of provided_actual_date,year,retrospective,derived diagnostic,audit
+financial_period_year,financial_period,Year of financial_period,integer,Year of financial_period,year,retrospective,derived diagnostic,audit
+provided_delay,01/02 diagnostics,Numeric DelayDays,number,Numeric DelayDays,days,supplied matched filing date,match unverified,provisional outcome
+date_parse_issue,01/02 diagnostics,At least one invalid core date among first five in 01_dates,boolean,At least one invalid core date among first five in 01_dates,indicator,retrospective,derived diagnostic,audit
+missing_narrative,01/02 diagnostics,Blank after stripping whitespace,boolean,Blank after stripping whitespace,indicator,retrospective,derived diagnostic,audit
+duplicate_period_candidate,01/02 diagnostics,"Repeated gvkey and parsed report_period, all members",boolean,"Repeated gvkey and parsed report_period, all members",indicator,retrospective,derived diagnostic,audit
+duplicate_all_raw,01/02 diagnostics,All original values identical to another row,boolean,All original values identical to another row,indicator,retrospective,derived diagnostic,audit
+nonstandard_underlying_form,01/02 diagnostics,Stripped AC_FORM_FKEY differs from 10-K,boolean,Stripped AC_FORM_FKEY differs from 10-K,indicator,retrospective,derived diagnostic,audit
+financial_period_after_notice,01/02 diagnostics,financial_period > notice_date,boolean,financial_period > notice_date,indicator,retrospective,derived diagnostic,audit
+negative_provided_delay,01/02 diagnostics,provided_delay < 0,boolean,provided_delay < 0,indicator,retrospective,derived diagnostic,audit
+provided_delay_over_365,01/02 diagnostics,provided_delay > 365,boolean,provided_delay > 365,indicator,retrospective,derived diagnostic,audit
+provided_delay_mismatch,01/02 diagnostics,provided_delay differs from supplied date subtraction,boolean,provided_delay differs from supplied date subtraction,indicator,retrospective,derived diagnostic,audit
+accel_after_notice,01/02 diagnostics,accel_period > notice_date,boolean,accel_period > notice_date,indicator,retrospective,derived diagnostic,audit
+actual_before_notice,01/02 diagnostics,provided_actual_date < notice_date,boolean,provided_actual_date < notice_date,indicator,retrospective,derived diagnostic,audit
+period_after_notice,01/02 diagnostics,report_period > notice_date,boolean,report_period > notice_date,indicator,retrospective,derived diagnostic,audit
+invalid_firm,01/02 diagnostics,gvkey contains nondigits or is empty,boolean,gvkey contains nondigits or is empty,indicator,retrospective,derived diagnostic,audit
+event_id,01/02 diagnostics,"candidate- plus source_record_id, unique within source hash only",code,"candidate- plus source_record_id, unique within source hash only",code,retrospective,derived diagnostic,audit
+financial_fiscal_year,fyear,Year of fyear,integer,Year of fyear,year,retrospective,derived diagnostic,audit
+annual_class,01/02 diagnostics,"Underlying form class per config regular_forms, amendments and transition distinct",code,"Underlying form class per config regular_forms, amendments and transition distinct",code,retrospective,derived diagnostic,audit
+provisional_resolution_days,01/02 diagnostics,provided_actual_date minus notice_date,number,provided_actual_date minus notice_date,days,supplied matched filing date,match unverified,provisional outcome
+nominal_gap_days,01/02 diagnostics,provided_deadline minus report_period,number,provided_deadline minus report_period,days,retrospective,derived diagnostic,audit
+provisional_cutoff,01/02 diagnostics,provided_deadline plus 15 calendar days without holiday adjustment,date,provided_deadline plus 15 calendar days without holiday adjustment,date,retrospective,derived diagnostic,audit
+supplied_weekend,01/02 diagnostics,Supplied deadline is Saturday or Sunday,boolean,Supplied deadline is Saturday or Sunday,indicator,retrospective,derived diagnostic,audit
+nominal_mismatch,01/02 diagnostics,nominal_gap_days differs from DeadlineDays,boolean,nominal_gap_days differs from DeadlineDays,indicator,retrospective,derived diagnostic,audit
+shared_actual_date,01/02 diagnostics,Repeated firm and proposed filing day,boolean,Repeated firm and proposed filing day,indicator,retrospective,derived diagnostic,audit
+provisional_over_15,01/02 diagnostics,"1 if provided_delay > 15, only for coherent nonnegative regular-form scenarios",boolean,"1 if provided_delay > 15, only for coherent nonnegative regular-form scenarios",indicator,supplied matched filing date,match unverified,provisional outcome
+outcome_available_date,01/02 diagnostics,"Proposed filing day for nonmissing proxy, conservative maturity time",date,"Proposed filing day for nonmissing proxy, conservative maturity time",date,supplied matched filing date,match unverified,provisional outcome
+verified_cik,requires independent event adjudication,verified cik (unpopulated),identifier,verified cik (unpopulated),identifier,retrospective,"blocked, all missing",verified field reserved
+notice_accession,requires independent event adjudication,notice accession (unpopulated),identifier,notice accession (unpopulated),identifier,retrospective,"blocked, all missing",verified field reserved
+annual_accession,requires independent event adjudication,annual accession (unpopulated),identifier,annual accession (unpopulated),identifier,retrospective,"blocked, all missing",verified field reserved
+statutory_deadline,requires independent event adjudication,statutory deadline (unpopulated),date,statutory deadline (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+extended_deadline,requires independent event adjudication,extended deadline (unpopulated),date,extended deadline (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+actual_filing_date,requires independent event adjudication,actual filing date (unpopulated),date,actual filing date (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+statutory_delay,requires independent event adjudication,statutory delay (unpopulated),days,statutory delay (unpopulated),days,retrospective,"blocked, all missing",verified field reserved
+regulatory_breach,requires independent event adjudication,regulatory breach (unpopulated),indicator,regulatory breach (unpopulated),indicator,retrospective,"blocked, all missing",verified field reserved
+commitment_date,requires independent event adjudication,commitment date (unpopulated),date,commitment date (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+commitment_breach,requires independent event adjudication,commitment breach (unpopulated),indicator,commitment breach (unpopulated),indicator,retrospective,"blocked, all missing",verified field reserved
+observation_end,requires independent event adjudication,observation end (unpopulated),date,observation end (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+right_censored,requires independent event adjudication,right censored (unpopulated),indicator,right censored (unpopulated),indicator,retrospective,"blocked, all missing",verified field reserved
+commitment_available_date,requires independent event adjudication,commitment available date (unpopulated),date,commitment available date (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+legal_available_date,requires independent event adjudication,legal available date (unpopulated),date,legal available date (unpopulated),date,retrospective,"blocked, all missing",verified field reserved
+prior_nt_count,01/02 diagnostics,Distinct other periods observed for this firm strictly before NT,integer,Distinct other periods observed for this firm strictly before NT,events,"strictly before notice, supplied date proxy",partial observed history,historical feature
+repeat_filer,01/02 diagnostics,prior_nt_count greater than zero,boolean,prior_nt_count greater than zero,indicator,"strictly before notice, supplied date proxy",partial observed history,historical feature
+history_days,01/02 diagnostics,Days since first observed other-period NT or zero if none,number,Days since first observed other-period NT or zero if none,days,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_observed_count,01/02 diagnostics,Prior singleton periods with matured usable proxy and unambiguous filing day,integer,Prior singleton periods with matured usable proxy and unambiguous filing day,events,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_mean_delay,01/02 diagnostics,Mean provided_delay in prior_observed_count set,number,Mean provided_delay in prior_observed_count set,days,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_last_delay,01/02 diagnostics,"Latest matured delay by filing, notice, source order",number,"Latest matured delay by filing, notice, source order",days,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_proxy_over15_share,01/02 diagnostics,Fraction exceeding 15 in matured prior set,float,Fraction exceeding 15 in matured prior set,fraction,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_verified_breaches,01/02 diagnostics,Count of verified prior breaches with known outcomes,integer,Count of verified prior breaches with known outcomes,events,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_commitments_observed,01/02 diagnostics,Prior adjudicated promises with observable fulfillment outcome,integer,Prior adjudicated promises with observable fulfillment outcome,events,"strictly before notice, supplied date proxy",partial observed history,historical feature
+prior_commitment_reliability,01/02 diagnostics,"Fraction of such promises kept, undefined for empty set",float,"Fraction of such promises kept, undefined for empty set",fraction,"strictly before notice, supplied date proxy",partial observed history,historical feature
+eligible_econometrics,01/02 diagnostics,Pass all econometrics gates in output/tables/10_attrition.csv,boolean,Pass all econometrics gates in output/tables/10_attrition.csv,indicator,retrospective,derived diagnostic,sample
+eligible_prediction,01/02 diagnostics,Pass all prediction gates in output/tables/10_attrition.csv,boolean,Pass all prediction gates in output/tables/10_attrition.csv,indicator,retrospective,derived diagnostic,sample
+eligible_survival,01/02 diagnostics,Pass all survival gates in output/tables/10_attrition.csv,boolean,Pass all survival gates in output/tables/10_attrition.csv,indicator,retrospective,derived diagnostic,sample
+eligible_market,01/02 diagnostics,Pass all market gates in output/tables/10_attrition.csv,boolean,Pass all market gates in output/tables/10_attrition.csv,indicator,retrospective,derived diagnostic,sample
+eligible_strict_prediction,01/02 diagnostics,Pass all strict_prediction gates in output/tables/10_attrition.csv,boolean,Pass all strict_prediction gates in output/tables/10_attrition.csv,indicator,retrospective,derived diagnostic,sample
+filing_expectation,NARRATIVE_TEXT,filing predicate including negative statements,integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+filing_negation,NARRATIVE_TEXT,filing predicate near negative or inability cue,integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+filing_conditional,NARRATIVE_TEXT,filing predicate with a condition in the sentence,integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+filing_dated,NARRATIVE_TEXT,filing predicate followed by a target preposition and date literal,integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+filing_relative,NARRATIVE_TEXT,filing predicate followed by relative timing language,integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_accounting,NARRATIVE_TEXT,"accounting topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_audit,NARRATIVE_TEXT,"audit topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_control,NARRATIVE_TEXT,"control topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_operational,NARRATIVE_TEXT,"operational topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_external,NARRATIVE_TEXT,"external topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_legal,NARRATIVE_TEXT,"legal topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+reason_transaction,NARRATIVE_TEXT,"transaction topic mention, causation unverified",integer,"1 if any matching evidence span, 0 if no hit, missing if unusable",flag,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+word_count,NARRATIVE_TEXT,Unicode letter sequences,integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+words_per_sentence,NARRATIVE_TEXT,Sentence length proxy for readability,float,word_count / sentence_count,words,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+long_word_share,NARRATIVE_TEXT,Long word frequency,float,tokens of 7+ letters / word_count,fraction,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+lm_positive_share,NARRATIVE_TEXT + LM_MasterDictionary.csv,Positive token frequency,float,tokens with LM Positive > 0 / word_count,fraction,retrospective lexicon snapshot,"provisional text cue, independent validation pending",provisional narrative
+lm_negative_share,NARRATIVE_TEXT + LM_MasterDictionary.csv,Negative token frequency,float,tokens with LM Negative > 0 / word_count,fraction,retrospective lexicon snapshot,"provisional text cue, independent validation pending",provisional narrative
+lm_uncertainty_share,NARRATIVE_TEXT + LM_MasterDictionary.csv,Uncertainty token frequency,float,tokens with LM Uncertainty > 0 / word_count,fraction,retrospective lexicon snapshot,"provisional text cue, independent validation pending",provisional narrative
+lm_strong_modal_share,NARRATIVE_TEXT + LM_MasterDictionary.csv,Strong_Modal token frequency,float,tokens with LM Strong_Modal > 0 / word_count,fraction,retrospective lexicon snapshot,"provisional text cue, independent validation pending",provisional narrative
+detail_count,NARRATIVE_TEXT,"amounts, percentages or specified quantities",integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+date_count,NARRATIVE_TEXT,date expressions including partial or invalid dates,integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+organization_count,NARRATIVE_TEXT,possible named organizations,integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+milestone_count,NARRATIVE_TEXT,phrases about completion or progress,integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+boilerplate_count,NARRATIVE_TEXT,fixed generic phrases,integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+sentence_count,NARRATIVE_TEXT,sentence segments containing letters,integer,nonoverlapping matches of corresponding rule in src/features/narrative.py,count,NT filing (date only),"provisional text cue, independent validation pending",provisional narrative
+lexicon_coverage,NARRATIVE_TEXT + LM_MasterDictionary.csv,Dictionary coverage,float,tokens found in LM / word_count,fraction,retrospective lexicon snapshot,"provisional text cue, independent validation pending",provisional narrative
+narrative_clean,NARRATIVE_TEXT,Readable text with original case and punctuation,string,"Visible HTML text, NFC, controls and spaces normalized",text,NT filing (date only),"derived, cross-check raw",provisional narrative
+narrative_sha256,NARRATIVE_TEXT,Exact cleaned-text fingerprint,string,SHA256(UTF8(narrative_clean)) for nonempty text,digest,NT filing (date only),derived identifier only,text diagnostic
+candidate_filing_date,NARRATIVE_TEXT + FILE_DATE,Possible explicit calendar target for filing,date,"one linked full date >= notice, no conflicting cue; never used to score fulfillment",ISO date,NT filing (date only),"provisional text cue, independent validation pending",text diagnostic
+candidate_date_status,NARRATIVE_TEXT + FILE_DATE,Filing target screen or reason withheld,string,"filing_candidates rules, retain all conflict codes",category,NT filing (date only),"provisional text cue, independent validation pending",text diagnostic
+narrative_status,NARRATIVE_TEXT,Text extraction state,string,missing / parse_failure / no_words / placeholder / ok,category,NT filing (date only),quality flag,provisional narrative
+repeated_text_retrospective,NARRATIVE_TEXT,Repeated cleaned text among usable notices,integer,same cleaned digest on two or more usable rows,flag,full sample,audit only,text diagnostic

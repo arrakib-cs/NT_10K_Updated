@@ -1,0 +1,35 @@
+# Python
+.venv/
+.venv*/
+.pytest_cache/
+*.joblib
+*.pkl
+.cache/
+*.key
+*.pem
+credentials*
+secrets*
+config/*local*
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+.env.*
+
+# Research datasets
+data/raw/
+data/reference/
+data/dictionaries/
+data/external/
+data/interim/
+data/processed/
+
+# Generated results
+output/
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+{
+  "structured": [
+    "filing_expectation",
+    "filing_negation",
+    "filing_conditional",
+    "filing_dated",
+    "filing_relative",
+    "reason_accounting",
+    "reason_audit",
+    "reason_control",
+    "reason_operational",
+    "reason_external",
+    "reason_legal",
+    "reason_transaction"
+  ],
+  "narrative": [
+    "word_count",
+    "words_per_sentence",
+    "long_word_share",
+    "lm_positive_share",
+    "lm_negative_share",
+    "lm_uncertainty_share",
+    "lm_strong_modal_share",
+    "detail_count",
+    "date_count",
+    "organization_count",
+    "milestone_count",
+    "boilerplate_count"
+  ],
+  "reasons": [
+    "reason_accounting",
+    "reason_audit",
+    "reason_control",
+    "reason_operational",
+    "reason_external",
+    "reason_legal",
+    "reason_transaction"
+  ]
+}
