@@ -1,0 +1,5 @@
+origin_usable,first_observed,period_gap,complete_coverage,review_status,n
+True,False,False,False,awaiting_independent_review,300
+True,False,True,False,awaiting_independent_review,41
+True,True,False,False,awaiting_independent_review,38
+False,False,False,False,awaiting_independent_review,6

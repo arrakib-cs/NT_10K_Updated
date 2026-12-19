@@ -1,0 +1,31 @@
+formula_checks ['field', 'formula', 'rows', 'matching', 'missing_both', 'max_abs_error', 'tolerance']
+table_check_summary ['table', 'agrees', 'examined']
+script10_historical_metrics ['split', 'model', 'N_train', 'N_test', 'AUC_ROC', 'Accuracy', 'Recall', 'Specificity', 'Precision']
+              scope    n  firms  nominal  rolled  change  schedule  unknown  signed
+                all 7460   2522     3626    2401    1225      1643     1599       0
+            archive 7393   2522     3585    2371    1214      1629     1585       0
+             screen 5861   2096     2558    1470    1088      1110        0       0
+           complete 2283    938     1070     644     426       434        0       0
+historical complete 7199   2477     3478    2305    1173      1580     1552       0  linked_notices  aligned_pairs  nonpositive_assets  eligible_controls                                                                                                    basis
+            303            176                   0                  0 Public XBRL candidates. Mapping, unit scale, original version and denominator require independent review
+            field     n  equal_or_both_missing  correlation
+0  Trust_Score_EW  7393                      1     0.914465
+1     CREDIBILITY  7393                   1350     0.999181
+2      TIMELINESS  7393                   7393     1.000000
+3       INTEGRITY  7393                      2     0.817838
+4     CONSISTENCY  7393                   4607     0.997284
+5    TRANSPARENCY  7393                   7391     0.999665    professor  outside  six_plus_sic
+0      False      229            32
+1       True       33          7166
+family  metric           
+A       average_precision    13
+        brier                13
+        log_loss             13
+        pr_auc               13
+        roc_auc              13
+B       average_precision    13
+        brier                13
+        log_loss             13
+        pr_auc               13
+        roc_auc              13
+dtype: int64

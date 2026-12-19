@@ -1,0 +1,21 @@
+Test,DV,Beta,P_parametric,P_empirical,Pass,P,Note,N
+Placebo_Shuffle_1000perm,ln_delay,-1.336,0.0,0.0,True,,,
+Placebo_FutureTrust,ln_delay,-0.5954,,,False,0.0,Want insignificant,
+Placebo_FakeYear,ln_delay,-0.0988,,,True,0.1731,Want insignificant,
+Reverse_delay_dum,Trust_Score_EW,-0.0545,,,False,0.0,Want insignificant,
+Reverse_delay_days,Trust_Score_EW,-0.0002,,,False,0.0,Want insignificant,
+Threshold_15d,ld_15,-0.4742,,,True,0.0,,
+Threshold_30d,ld_30,-0.3865,,,True,0.0,,
+Threshold_60d,ld_60,-0.2438,,,True,0.0,,
+Threshold_90d,ld_90,-0.1805,,,True,0.0,,
+CONSISTENCY_interaction,ln_delay,0.3736,,,True,0.0,CONSISTENCY moderates for repeat filers?,
+TrustSensitivity_2comp_textonly,ln_delay,-0.5256,,,True,0.0,CREDIBILITY+INTEGRITY only (text),
+TrustSensitivity_3comp_current,ln_delay,-1.3125,,,True,0.0,CREDIBILITY+TIMELINESS+INTEGRITY (current),
+Size_Small,ln_delay,-0.3816,,,True,0.0,,3617.0
+Size_Large,ln_delay,-2.3193,,,True,0.0,,3614.0
+Big4_1,ln_delay,-2.8628,,,True,0.0,,816.0
+Big4_0,ln_delay,-1.1457,,,True,0.0,,6415.0
+NT_First-ti,ln_delay,-0.5553,,,True,0.0021,,3035.0
+NT_Repeat N,ln_delay,-1.0853,,,True,0.0,,4196.0
+Distress_High,ln_delay,-0.6581,,,True,0.0,,3616.0
+Distress_Low ,ln_delay,-2.0225,,,True,0.0,,3615.0

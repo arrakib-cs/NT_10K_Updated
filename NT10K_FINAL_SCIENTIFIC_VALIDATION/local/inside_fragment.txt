@@ -1,0 +1,56 @@
+        # Inspect the embedded Office files rather than trusting external workbook logs.
+        expected={(r['workbook'],r['sheet']):int(r['rows']) for r in rows('17_Independent_Audit/threshold_worksheets.csv')}
+        checked=set()
+        touched=set()
+        words=set()
+        reg={r['file']:r['sha256'] for r in rows('17_Independent_Audit/documents.csv')}
+        decisions={(v['model'],v['policy']):v for v in rows('10_Machine_Learning/decisions.csv')}
+        def value(c):
+            return c.findtext('.//{*}t') if c.get('t')=='inlineStr' else c.findtext('{*}v')
+        def unpack(r):
+            return {c.get('r').rstrip('0123456789'):value(c) for c in r}
+        for path_in_zip in files:
+            short=path_in_zip.rsplit('/',1)[-1]
+            if path_in_zip.endswith('.docx'):
+                data=z.read(path_in_zip)
+                check(hashlib.sha256(data).hexdigest()==reg[short],short)
+                if short[:2] in ('01','02','08','09','11'):
+                    with ZipFile(io.BytesIO(data)) as doc:
+                        content=' '.join(ET.fromstring(doc.read('word/document.xml')).itertext())
+                        check(all(s in content for s in ('REPORTING V2','default threshold of 0.5','development-selected')),short)
+                        if short[:2] in ('02','08'):
+                            check(all(s in content for s in ('0.286814','34.85%','63.06%','70.27%')),short)
+                        words.add(short)
+            if not path_in_zip.endswith('.xlsx'):continue
+            with ZipFile(io.BytesIO(z.read(path_in_zip))) as x:
+                titles=ET.fromstring(x.read('xl/workbook.xml')).findall('.//{*}sheet')
+                for j,sheet in enumerate(titles,1):
+                    key=short,sheet.get('name')
+                    xml=x.read('xl/worksheets/sheet%d.xml'%j)
+                    check(b'<t>threshold</t>' not in xml,'ambiguous worksheet '+str(key))
+                    if key not in expected:
+                        check(b'<t>accuracy</t>' not in xml,'unlisted metric worksheet')
+                        continue
+                    block=ET.fromstring(xml).find('{*}sheetData')
+                    fields={v:k for k,v in unpack(block[3]).items()}
+                    check('Reporting V2' in unpack(block[0])['A'] and len(block)-4==expected[key],str(key))
+                    check('0.5' in unpack(block[1])['A'] or 'Calibration' in unpack(block[1])['A'],'caption')
+                    for line in list(block)[4:]:
+                        vals=unpack(line)
+                        if sel in fields:
+                            model=vals[fields['model']]
+                            same(vals[fields[sel]],models[model][sel])
+                        if 'accuracy' in fields:
+                            policy=vals.get(fields.get('policy'),'default')
+                            cutoff=0.5 if policy=='default' else float(models[model][sel])
+                            same(vals[fields[act]],cutoff)
+                            if sel in fields:
+                                reference=decisions[model,policy]
+                                for field in ('tn','fp','fn','tp','accuracy','recall','specificity','f1','mcc'):
+                                    same(vals[fields[field]],reference[field])
+                    checked.add(key);touched.add(short)
+        check(checked==set(expected) and len(checked)==23 and len(touched)==12 and len(words)==5,'V2 Office coverage')
+        check('REPORTING V2' in z.read('START_HERE.md').decode().upper(),'version marker')
+        check('default' in z.read('14_Figures/14_decisions.svg').decode().lower() and 'Development-selected' in z.read('14_Figures/14_decisions.svg').decode(),'figure labels')
+        check(len(rows('INVENTORY.csv'))==len(manifest)-1,'inventory coverage')
+

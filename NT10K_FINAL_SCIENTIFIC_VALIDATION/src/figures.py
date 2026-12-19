@@ -93,7 +93,7 @@ def run():
         a=f.add_axes([.08+.46*j,.15,.37,.54])
         mat=np.array([[r.tn,r.fp],[r.fn,r.tp]])
         a.imshow(mat,cmap='GnBu',vmin=0,vmax=160)
-        a.set(xticks=[0,1],xticklabels=['Negative','Positive'],yticks=[0,1],yticklabels=['Met','Exceeded'],title=f'{r.policy.title()}  ·  {r.threshold:.3f}')
+        a.set(xticks=[0,1],xticklabels=['Negative','Positive'],yticks=[0,1],yticklabels=['Met','Exceeded'],title=f'{("Default" if r.policy=="default" else "Development-selected")}  ·  {r.classification_metrics_threshold:.3f}')
         for i,k in np.ndindex(mat.shape):a.text(k,i,str(mat[i,k]),color='white' if mat[i,k]>90 else navy,ha='center',va='center',size=16)
     end('decisions','decisions')
     start('Walk-forward discrimination','Matched Ridge  •  Three development windows followed by historical evaluation')

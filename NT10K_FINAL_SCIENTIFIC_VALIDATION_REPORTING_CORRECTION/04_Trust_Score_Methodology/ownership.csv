@@ -1,0 +1,41 @@
+item,indicator,owners,duplicates,cross_domain,domain_weight,positive,with_span
+C1,claim,C1,0,False,0.05,1727,1727
+C1,claim_subject,C1,0,False,0.05,1531,1531
+C1,claim_object,C1 I5,1,True,0.05,1727,1727
+C1,horizon,C1,0,False,0.05,240,240
+C2,issue,C2 I1,1,True,0.05,4682,4682
+C2,specific_issue,C2,0,False,0.05,914,914
+C2,detail_anchor,C2,0,False,0.05,18,18
+C2,quantified_issue,C2,0,False,0.05,18,18
+C3,checkable,C3,0,False,0.05,2464,2464
+C3,owner_act,C3 I2,1,True,0.05,86,86
+C3,testable_time,C3,0,False,0.05,187,187
+C3,checkpoint,C3,0,False,0.05,3,3
+C4,linked_pair,C4,0,False,0.05,669,669
+C4,same_actor,C4,0,False,0.05,0,0
+C4,ordered_work,C4,0,False,0.05,0,0
+C4,consistent_target,C4,0,False,0.05,60,60
+C5,limit,C5,0,False,0.05,1288,1288
+C5,dependency,C5,0,False,0.05,29,29
+C5,condition_object,C5,0,False,0.05,25,25
+C5,conditional_path,C5,0,False,0.05,25,25
+I1,issue,C2 I1,1,True,0.05,4682,4682
+I1,causal_issue,I1 I5,1,False,0.05,845,845
+I1,specific_cause,I1,0,False,0.05,79,79
+I1,cause_consequence,I1,0,False,0.05,674,674
+I2,actor,I2,0,False,0.05,86,86
+I2,owner_act,C3 I2,1,True,0.05,86,86
+I2,owner_object,I2 I5,1,False,0.05,86,86
+I2,responsible_stage,I2,0,False,0.05,17,17
+I3,response,I3,0,False,0.05,11,11
+I3,repair_object,I3,0,False,0.05,11,11
+I3,assigned_repair,I3,0,False,0.05,1,1
+I3,repair_status,I3,0,False,0.05,4,4
+I4,open,I4,0,False,0.05,3161,3161
+I4,progress,I4,0,False,0.05,609,609
+I4,stage_object,I4 I5,1,False,0.05,3441,3441
+I4,remaining_step,I4,0,False,0.05,1492,1492
+I5,causal_issue,I1 I5,1,False,0.05,845,845
+I5,owner_object,I2 I5,1,False,0.05,86,86
+I5,stage_object,I4 I5,1,False,0.05,3441,3441
+I5,claim_object,C1 I5,1,True,0.05,1727,1727

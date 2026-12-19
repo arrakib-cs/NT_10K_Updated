@@ -14,7 +14,7 @@ def run():
         errors=[abs(ap-m.average_precision),abs(pr-m.pr_auc)]
         for rule in ['default','development']:
             r=decisions.loc[(name,rule)]
-            labels=(p>=r.threshold).astype(int)
+            labels=(p>=r.classification_metrics_threshold).astype(int)
             tn,fp,fn,tp=map(float,np.bincount(labels+y*2,minlength=4))
             require([tn,fp,fn,tp]==[r.tn,r.fp,r.fn,r.tp],'cell cross-check')
             den=np.sqrt((tp+fp)*(tp+fn)*(tn+fp)*(tn+fn))

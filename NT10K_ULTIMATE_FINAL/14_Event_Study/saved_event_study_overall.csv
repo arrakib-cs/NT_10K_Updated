@@ -1,0 +1,7 @@
+Window,Mean_CAR,Mean_CAR_pct,t_stat,p_value,N,Sig,Weight
+"CAR(-1,+1) VW",-0.01999,-1.999,-10.39,0.0,2075,***,value-weighted
+"CAR(-2,+2) VW",-0.02344,-2.344,-10.577,0.0,2074,***,value-weighted
+"CAR(-5,+5) VW",-0.03073,-3.073,-10.045,0.0,2069,***,value-weighted
+"CAR(-10,+10) VW",-0.05159,-5.159,-12.434,0.0,2063,***,value-weighted
+"CAR(-1,+1) EW",-0.02015,-2.015,-10.548,0.0,2075,***,equal-weighted
+"CAR(-5,+5) EW",-0.03262,-3.262,-10.836,0.0,2069,***,equal-weighted

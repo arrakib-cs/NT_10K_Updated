@@ -1,0 +1,3 @@
+path,files,bytes,sha256,documents,workbooks,figures,tests,proof,modified_utc
+D:\NT10K_Research_Rebuild\NT10K_ULTIMATE_FINAL_PROFESSOR_SUBMISSION.zip,238,7613588,12f00a13660bd1922ea8bd14338d876389876f2f9496ee2312930724144481a5,16,29,22,passed,"CRC, inventory, SHA-256, XML, metrics, pairs, thresholds, evidence",2026-12-19T02:10:41.264568+00:00
+D:\NT10K_Research_Rebuild\NT10K_ULTIMATE_FINAL_INDEPENDENT_AUDIT.zip,513,8437679,39a3ff38c745fc1605d33e28263c22a60cf6c1a8a07ac7e6a36f64a69e66b055,16,29,22,passed,"CRC, inventory, SHA-256, XML, metrics, pairs, thresholds, evidence",2026-12-19T02:10:42.563534+00:00

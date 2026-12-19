@@ -1,0 +1,9 @@
+# Annual obligations and source review
+
+The 385-probability-sample rows include every difficult or missing case. S1_sample_flow contains design-weighted estimates. Four singleton strata prevent an ordinary design-based variance estimate. Keep the six evaluation leads separate. The S1 tables replay preserved source diagnostics. The new review_strata table counts the audited frame directly.
+
+Have independent reviewers complete separate local copies of the two legal forms. Use the public filing and its original accession, verify the historical issuer and period, inspect the header, amendment chain, original public availability and acceptance time. Cite the precise contemporaneous class evidence and rule, holiday or closure treatment, relief and notification conditions. A mark in Part II alone cannot prove eligibility. Record the decision, source hash, declaration and any conflicting evidence. Reconcile disagreements before any signed ingestion. A lead requires an observation end, event date and exit reason if the original is absent. Do not infer nonfiling from an incomplete search.
+
+Assess each historical annual obligation separately. The supporting register has 379 usable origins. Only 339 have any five-year support. A period with no visible NT does not prove timely compliance. No signed ordinary or extension history is available. The project must resolve these gaps before claiming coverage of ordinary years.
+
+The archived financial diagnostic counts 142 extreme ratio screens above the 1,000 threshold among 414 very small asset cases. Review denominator scale and the source units before winsorization. Require matching consolidated entities, period, units, currency, prior public timestamps, accession versions, restatement flags and verified denominator. Do not substitute revised facts for their historical vintage.

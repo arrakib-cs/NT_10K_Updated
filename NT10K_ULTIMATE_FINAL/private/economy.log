@@ -1,0 +1,6 @@
+              sample     n  estimate        se         p
+0           supplied  2062  0.015167  0.010661  0.154976
+1        matched old   443  0.038015  0.030570  0.214803
+2    processed three   443  0.043838  0.035295  0.215359
+3        matched new   443 -0.017783  0.034184  0.603373
+4  date and security   443 -0.017783  0.034184  0.603373

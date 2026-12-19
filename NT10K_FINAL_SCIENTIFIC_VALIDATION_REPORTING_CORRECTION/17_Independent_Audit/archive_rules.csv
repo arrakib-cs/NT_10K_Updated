@@ -1,0 +1,4 @@
+components,n,compared,matched,max_error,rule
+3,7393,7393,1,0.247944083,require all then fit outer range on complete scores
+4,7393,3327,1,0.009711138,require all then fit outer range on complete scores
+4,7393,7393,7393,1.0441175701814132e-09,available-component mean then outer range on all rows

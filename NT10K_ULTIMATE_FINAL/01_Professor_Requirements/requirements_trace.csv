@@ -1,0 +1,29 @@
+id,instruction,status,implementation,source,result,check_and_scope
+1,2000–2024 window,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,03_Original_Project_Replication/reconciliation.csv,All annual source years in range
+2,Preserve both notice forms,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,02_Master_Data_and_Provenance/preservation.csv,Immutable full source indexed by hash
+3,Annual notices only,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,03_Original_Project_Replication/reconciliation.csv,"Normalized annual filter, one row per source key"
+4,Exclude undisclosed status,PARTIALLY_RESOLVED,src/master.py,merged_in_ and professor panel,03_Original_Project_Replication/reconciliation.csv,No unknown supplied values. Historical status needs review
+5,Exclude transitions,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,03_Original_Project_Replication/reconciliation.csv,No positive transition flag
+6,Exclude missing CUSIP,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,03_Original_Project_Replication/reconciliation.csv,No blank identifier. Security continuity separate
+7,Exclude financial firms,PARTIALLY_RESOLVED,src/master.py,merged_in_ and professor panel,05_Financial_Variable_Recovery/industry.csv,No observed finance SIC. 34 annual codes missing
+8,Match Cao et al. length,BLOCKED_BY_DATA,src/master.py,merged_in_ and professor panel,04_SEC_Outcome_Validation/outcomes.csv,Publisher record located. Exact equation requires methods text
+9,Keep raw variables,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,02_Master_Data_and_Provenance/preservation.csv,Literal cells verified against annual master
+10,Retain raw and winsorized,FIXED_AND_VERIFIED,src/master.py,merged_in_ and professor panel,05_Financial_Variable_Recovery/winsor.csv,Both orderings plus archive columns
+11,Retain dependent variables,PARTIALLY_RESOLVED,src/master.py,merged_in_ and professor panel,04_SEC_Outcome_Validation/outcomes.csv,Exact severe_q3 alias not found. Proxy labelled
+12,Preserve financial controls,PARTIALLY_RESOLVED,src/master.py,merged_in_ and professor panel,05_Financial_Variable_Recovery/financial_gate.csv,Preserved. Forecast vintages unresolved
+13,Historical Timeliness,PARTIALLY_RESOLVED,src/audit.py,V2 matched panel and archived fields,06_Timeliness_Validation/prior_support.csv,Strict earlier opportunities. Legal eligibility pending
+14,Rebuild three-part score,PARTIALLY_RESOLVED,src/audit.py,V2 matched panel and archived fields,12_Machine_Learning/ridge_grid.csv,Equal weights. Construct validity pending
+15,Repeat earlier ML,PARTIALLY_RESOLVED,src/forecast.py,saved incremental probabilities,03_Original_Project_Replication/random_replay.csv,Saved vectors replayed. Historical model state unavailable
+16,Add one component,FIXED_AND_VERIFIED,src/forecast.py,V2 matched panel and archived fields,12_Machine_Learning/six_paths.csv,Each component in every order
+17,Compare exclusions,FIXED_AND_VERIFIED,src/audit.py,V2 matched panel and archived fields,15_Statistical_Validation/ridge_edges.csv,Twelve edges and M1 versus M0 per family
+18,Keep Transparency separate,FIXED_AND_VERIFIED,src/master.py,V2 matched panel and archived fields,10_Transparency_Consistency/transparency.csv,Stored and contextual candidates
+19,Keep Consistency outside M1,FIXED_AND_VERIFIED,src/master.py,V2 matched panel and archived fields,10_Transparency_Consistency/language_links.csv,Retained with missing first observations
+20,Repeat-filer interaction,FIXED_AND_VERIFIED,src/economy.py,V2 matched panel and archived fields,13_Econometrics/moderation.csv,Archive consistency on repeat observations
+21,Econometric robustness,FIXED_AND_VERIFIED,src/economy.py,V2 matched panel and archived fields,13_Econometrics/replication.csv,"Year and industry controls, issuer clustering and within checks"
+22,Truncated OLS,FIXED_AND_VERIFIED,src/economy.py,V2 matched panel and archived fields,13_Econometrics/replication.csv,Positive clipped days. Selected sample
+23,Falsification and reverse tests,FIXED_AND_VERIFIED,src/economy.py,V2 matched panel and archived fields,13_Econometrics/placebos.csv,Failures retained. No causal resolution
+24,Investigate missing SIC,PARTIALLY_RESOLVED,src/master.py,merged_in_ and professor panel,05_Financial_Variable_Recovery/industry.csv,Mapping cross-check complete. Vintage unresolved
+25,Supplied CAR analysis,PARTIALLY_RESOLVED,src/economy.py,car_data and car_merged,14_Event_Study/car_models.csv,Replayed. Missing independent daily return chain
+26,Use firm in manuscript,FIXED_AND_VERIFIED,src/papers.py,original manuscript and literature,18_Final_Manuscript/literature.csv,Manuscript terminology scanned
+27,Retain supported theory,FIXED_AND_VERIFIED,src/papers.py,original manuscript and literature,18_Final_Manuscript/literature.csv,"Information asymmetry, reporting history and response"
+28,ML structure and Tables 4–7,PARTIALLY_RESOLVED,src/papers.py,original manuscript and literature,12_Machine_Learning/ridge_grid.csv,Four ML panels. Original reference paper and email absent

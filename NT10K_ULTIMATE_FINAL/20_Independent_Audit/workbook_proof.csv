@@ -1,0 +1,146 @@
+workbook,worksheet,rows,cells,source
+Professor_Requirements_Traceability.xlsx,Requirements Trace,28,196,requirements_trace
+Professor_Requirements_Traceability.xlsx,Comparison,8,24,comparison
+Original_Variable_Preservation_Audit.xlsx,Preservation,95,855,preservation
+Original_Variable_Preservation_Audit.xlsx,Field Map,717,5019,field_map
+Original_Variable_Preservation_Audit.xlsx,2 Identity,20,40,V2_2_identity
+Professor_Sample_Reconciliation.xlsx,Reconciliation,22,132,reconciliation
+Professor_Sample_Reconciliation.xlsx,Sample Intersection,2,6,sample_intersection
+Professor_Sample_Reconciliation.xlsx,2 Flow,11,55,V2_2_flow
+Professor_Sample_Reconciliation.xlsx,Status,9,63,status
+Professor_Sample_Reconciliation.xlsx,Applicability Flow,6,42,applicability_flow
+Professor_Sample_Reconciliation.xlsx,Label Counts,5,45,label_counts
+Professor_Sample_Reconciliation.xlsx,Joint Transitions,14,84,joint_transitions
+Financial_Variable_Comparison.xlsx,Financial Gate,1,5,financial_gate
+Financial_Variable_Comparison.xlsx,Winsor,84,1008,winsor
+Financial_Variable_Comparison.xlsx,2 Finances,42,756,V2_2_finances
+Financial_Variable_Comparison.xlsx,Prior Public Facts,18,162,prior_public_facts
+Financial_Variable_Comparison.xlsx,2 Vintages,16,112,V2_2_vintages
+Financial_Variable_Comparison.xlsx,3 S1 Roa,3,33,V2_3_S1_roa
+Financial_Variable_Comparison.xlsx,Rating Codes,9,18,rating_codes
+Financial_Variable_Comparison.xlsx,Industry,12,48,industry
+Original_vs_New_Project.xlsx,Comparison,8,24,comparison
+Original_vs_New_Project.xlsx,Reconciliation,22,132,reconciliation
+Original_vs_New_Project.xlsx,Outcomes,9,54,outcomes
+Original_vs_New_Project.xlsx,Random Replay,8,96,random_replay
+Original_vs_New_Project.xlsx,Ridge Grid,16,832,ridge_grid
+Original_vs_New_Project.xlsx,Car Versions,6,24,car_versions
+Old_vs_New_Timeliness.xlsx,Histories,78,1872,histories
+Old_vs_New_Timeliness.xlsx,5 Coverage,5,55,V2_5_coverage
+Old_vs_New_Timeliness.xlsx,Prior Support,16,96,prior_support
+Old_vs_New_Timeliness.xlsx,5 Stability,800,20000,V2_5_stability
+Old_vs_New_Trust_Score.xlsx,Composite Stats,33,792,composite_stats
+Old_vs_New_Trust_Score.xlsx,Formula Checks,25,175,formula_checks
+Old_vs_New_Trust_Score.xlsx,Car Versions,6,24,car_versions
+Old_vs_New_Trust_Score.xlsx,17 Archive Rules,3,18,V2_17_archive_rules
+Trust_Score_Alternatives.xlsx,Choices,13,676,choices
+Trust_Score_Alternatives.xlsx,Composite Stats,33,792,composite_stats
+Trust_Score_Alternatives.xlsx,10 Bounds,224,2016,V2_10_bounds
+Trust_Score_Descriptive_Statistics.xlsx,5 Distribution,108,2592,V2_5_distribution
+Trust_Score_Descriptive_Statistics.xlsx,Descriptives,11,99,descriptives
+Trust_Score_Descriptive_Statistics.xlsx,8 Pearson,12,156,V2_8_pearson
+Trust_Score_Descriptive_Statistics.xlsx,8 Spearman,12,156,V2_8_spearman
+Trust_Score_Descriptive_Statistics.xlsx,8 Partial,7,56,V2_8_partial
+Trust_Score_Descriptive_Statistics.xlsx,8 Vif,7,21,V2_8_vif
+Trust_Score_Descriptive_Statistics.xlsx,4 Ownership,40,320,V2_4_ownership
+M0_M7_Composite_Ablations.xlsx,Composite,320,16640,composite
+M0_M7_Composite_Ablations.xlsx,Path Average,156,1248,path_average
+M0_M7_Separate_Feature_Ablations.xlsx,Separate,180,9360,separate
+M0_M7_Separate_Feature_Ablations.xlsx,Path Average,156,1248,path_average
+With_Without_Timeliness.xlsx,Add Timeliness,860,16340,add_Timeliness
+With_Without_Timeliness.xlsx,Ridge Grid,16,832,ridge_grid
+With_Without_Credibility.xlsx,Add Credibility,860,16340,add_Credibility
+With_Without_Credibility.xlsx,Ridge Grid,16,832,ridge_grid
+With_Without_Integrity.xlsx,Add Integrity,860,16340,add_Integrity
+With_Without_Integrity.xlsx,Ridge Grid,16,832,ridge_grid
+Individual_Component_Results.xlsx,Standalone,242,12584,standalone
+Individual_Component_Results.xlsx,12 Marginal,645,7740,V2_12_marginal
+Incremental_Component_Comparisons.xlsx,Ridge Edges,130,2470,ridge_edges
+Incremental_Component_Comparisons.xlsx,Six Paths,936,13104,six_paths
+Incremental_Component_Comparisons.xlsx,Path Average,156,1248,path_average
+Incremental_Component_Comparisons.xlsx,Extra Edges,130,1690,extra_edges
+ALL_ML_RESULTS.xlsx,10 Models,500,26000,V2_10_models
+ALL_ML_RESULTS.xlsx,10 Decisions,1000,15000,V2_10_decisions
+ALL_ML_RESULTS.xlsx,Extra Models,80,3120,extra_models
+ALL_ML_RESULTS.xlsx,Feature Weights,112,336,feature_weights
+ALL_ML_RESULTS.xlsx,10 Selection,16,832,V2_10_selection
+ALL_ML_RESULTS.xlsx,10 Grid,93,558,V2_10_grid
+ALL_ML_RESULTS.xlsx,Model Inventory,30,150,model_inventory
+Original_vs_New_ML_Results.xlsx,Random Replay,8,96,random_replay
+Original_vs_New_ML_Results.xlsx,Historical Script10,20,120,historical_script10
+Original_vs_New_ML_Results.xlsx,17 Archive Replay,505,10605,V2_17_archive_replay
+Original_vs_New_ML_Results.xlsx,Ridge Grid,16,832,ridge_grid
+Strong_Baseline_Comparisons.xlsx,Baseline,12,624,baseline
+Strong_Baseline_Comparisons.xlsx,Extra Models,80,3120,extra_models
+Strong_Baseline_Comparisons.xlsx,Extra Edges,130,1690,extra_edges
+Strong_Baseline_Comparisons.xlsx,Feature Weights,112,336,feature_weights
+Temporal_Validation_Results.xlsx,Time Series,44,2288,time_series
+Temporal_Validation_Results.xlsx,10 Validation,1460,55480,V2_10_validation
+Temporal_Validation_Results.xlsx,10 Folds,4,44,V2_10_folds
+Temporal_Validation_Results.xlsx,12 Calendar,50,450,V2_12_calendar
+Cold_Start_Prediction.xlsx,Cold,20,1040,cold
+Cold_Start_Prediction.xlsx,Applicability Flow,6,42,applicability_flow
+Statistical_Comparison_Results.xlsx,12 Primary,50,950,V2_12_primary
+Statistical_Comparison_Results.xlsx,12 Pairs,3620,68780,V2_12_pairs
+Statistical_Comparison_Results.xlsx,12 Intervals,2500,15000,V2_12_intervals
+Statistical_Comparison_Results.xlsx,12 Refit,3,18,V2_12_refit
+Statistical_Comparison_Results.xlsx,12 Marginal,645,7740,V2_12_marginal
+Calibration_Results.xlsx,10 Decisions,1000,15000,V2_10_decisions
+Calibration_Results.xlsx,10 Calibration,2595,12975,V2_10_calibration
+Calibration_Results.xlsx,10 Models,500,26000,V2_10_models
+Transparency_Consistency_Results.xlsx,Transparency,13,117,transparency
+Transparency_Consistency_Results.xlsx,Language Links,8,72,language_links
+Transparency_Consistency_Results.xlsx,Moderation,56,1008,moderation
+Transparency_Consistency_Results.xlsx,Span Check,32,128,span_check
+ALL_ECONOMETRIC_RESULTS.xlsx,Replication,51,918,replication
+ALL_ECONOMETRIC_RESULTS.xlsx,11 Econometrics,123,2583,V2_11_econometrics
+ALL_ECONOMETRIC_RESULTS.xlsx,11 Sensitivity,61,732,V2_11_sensitivity
+ALL_ECONOMETRIC_RESULTS.xlsx,Moderation,56,1008,moderation
+ALL_ECONOMETRIC_RESULTS.xlsx,Placebos,14,252,placebos
+ALL_ECONOMETRIC_RESULTS.xlsx,11 Influence,4,28,V2_11_influence
+ALL_ECONOMETRIC_RESULTS.xlsx,11 Feedback,2,8,V2_11_feedback
+Event_Study_Results.xlsx,Car Versions,6,24,car_versions
+Event_Study_Results.xlsx,Car Coverage,66,198,car_coverage
+Event_Study_Results.xlsx,Sheet Overlap,60,240,sheet_overlap
+Event_Study_Results.xlsx,Saved Event Study Overall,6,48,saved_event_study_overall
+Event_Study_Results.xlsx,Saved Event Study By Tertile,12,60,saved_event_study_by_tertile
+Event_Study_Results.xlsx,Saved Event Study Regressions,6,54,saved_event_study_regressions
+Event_Study_Results.xlsx,Car Models,50,900,car_models
+Event_Study_Results.xlsx,Car Windows,1200,14400,car_windows
+Event_Study_Results.xlsx,11 Market Replay,8,144,V2_11_market_replay
+Robustness_Results.xlsx,Placebos,14,252,placebos
+Robustness_Results.xlsx,Saved Placebo Heterogeneity,20,180,saved_placebo_heterogeneity
+Robustness_Results.xlsx,Saved 10 Robustness Pca,1,6,saved_10_robustness_pca
+Robustness_Results.xlsx,11 Sensitivity,61,732,V2_11_sensitivity
+Robustness_Results.xlsx,11 Influence,4,28,V2_11_influence
+Robustness_Results.xlsx,8 Robustness,12,72,V2_8_robustness
+Robustness_Results.xlsx,8 I5,1,6,V2_8_I5
+Final_Research_Issue_Ledger.xlsx,Issue Ledger,107,1391,issue_ledger
+Final_Research_Issue_Ledger.xlsx,Requirements Trace,28,196,requirements_trace
+NT10K_ALL_FINAL_RESULTS.xlsx,Comparison,8,24,comparison
+NT10K_ALL_FINAL_RESULTS.xlsx,Requirements Trace,28,196,requirements_trace
+NT10K_ALL_FINAL_RESULTS.xlsx,Reconciliation,22,132,reconciliation
+NT10K_ALL_FINAL_RESULTS.xlsx,Preservation,95,855,preservation
+NT10K_ALL_FINAL_RESULTS.xlsx,Outcomes,9,54,outcomes
+NT10K_ALL_FINAL_RESULTS.xlsx,Label Counts,5,45,label_counts
+NT10K_ALL_FINAL_RESULTS.xlsx,Financial Gate,1,5,financial_gate
+NT10K_ALL_FINAL_RESULTS.xlsx,Winsor,84,1008,winsor
+NT10K_ALL_FINAL_RESULTS.xlsx,5 Coverage,5,55,V2_5_coverage
+NT10K_ALL_FINAL_RESULTS.xlsx,Composite Stats,33,792,composite_stats
+NT10K_ALL_FINAL_RESULTS.xlsx,8 Pearson,12,156,V2_8_pearson
+NT10K_ALL_FINAL_RESULTS.xlsx,Descriptives,11,99,descriptives
+NT10K_ALL_FINAL_RESULTS.xlsx,Historical Correlations,13,182,historical_correlations
+NT10K_ALL_FINAL_RESULTS.xlsx,Random Replay,8,96,random_replay
+NT10K_ALL_FINAL_RESULTS.xlsx,Ridge Grid,16,832,ridge_grid
+NT10K_ALL_FINAL_RESULTS.xlsx,Ridge Edges,130,2470,ridge_edges
+NT10K_ALL_FINAL_RESULTS.xlsx,Primary Ci,80,480,primary_ci
+NT10K_ALL_FINAL_RESULTS.xlsx,12 Primary,50,950,V2_12_primary
+NT10K_ALL_FINAL_RESULTS.xlsx,Baseline,12,624,baseline
+NT10K_ALL_FINAL_RESULTS.xlsx,Extra Models,80,3120,extra_models
+NT10K_ALL_FINAL_RESULTS.xlsx,10 Decisions,1000,15000,V2_10_decisions
+NT10K_ALL_FINAL_RESULTS.xlsx,Selected Estimates,11,198,selected_estimates
+NT10K_ALL_FINAL_RESULTS.xlsx,11 Sensitivity,61,732,V2_11_sensitivity
+NT10K_ALL_FINAL_RESULTS.xlsx,Moderation,56,1008,moderation
+NT10K_ALL_FINAL_RESULTS.xlsx,Placebos,14,252,placebos
+NT10K_ALL_FINAL_RESULTS.xlsx,Event Focus,5,90,event_focus
+NT10K_ALL_FINAL_RESULTS.xlsx,Issue Ledger,107,1391,issue_ledger

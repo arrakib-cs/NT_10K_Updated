@@ -47,7 +47,7 @@ def ledger():
     require(len(t)==74 and z.issue_id.is_unique and z.evidence_source.map(lambda s:(F/s).is_file()).all() and not z.eq('').any().any(),'ledger')
     put(z,'issues',17)
 def run():
-    with patch.object(archive,'save',lambda x,k:put(x,k,17)):archive.run()
+    with patch.object(archive,'save',lambda x,k:put(pd.DataFrame(x).assign(classification_metrics_threshold=0.5),k,17)):archive.run()
     with patch.object(checks,'AU',dirs[17]):checks.run()
     put(get('input_checks'),'input_checks',17)
     ledger()

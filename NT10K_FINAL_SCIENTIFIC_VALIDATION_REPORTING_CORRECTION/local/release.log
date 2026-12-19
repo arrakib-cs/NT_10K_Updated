@@ -1,0 +1,2 @@
+{'reporting_checks': 13, 'decisions': 1000, 'file': 'NT10K_FINAL_SCIENTIFIC_PROFESSOR_SUBMISSION.zip', 'bytes': 6121666, 'files': 164, 'sha256': '63a1af79e3d043971bb9cb07deaaee3063a89a05f8c678aada488389e0d26cec', 'models': 500, 'paired': 3620, 'archived_tests': 400}
+{'reporting_checks': 13, 'decisions': 1000, 'file': 'NT10K_FINAL_SCIENTIFIC_INDEPENDENT_AUDIT.zip', 'bytes': 6882164, 'files': 421, 'sha256': '4e61b1d25894bf0fc29523b0749c52ddb6a4c460f33dfb0459edf32c59c913e1', 'models': 500, 'paired': 3620, 'archived_tests': 400}

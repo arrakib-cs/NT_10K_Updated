@@ -1,0 +1,718 @@
+field,source,source_field,type,missing,definition,derivation
+FILE_DATE,raw,FILE_DATE,object,0,FILE DATE,literal parsed source cell
+NAME,raw,NAME,object,0,NAME,literal parsed source cell
+SIC_CODE_FKEY,raw,SIC_CODE_FKEY,object,34,SIC CODE FKEY,literal parsed source cell
+FISCAL_YE,raw,FISCAL_YE,object,15,FISCAL YE,literal parsed source cell
+CURR_AUD_FKEY,raw,CURR_AUD_FKEY,object,0,CURR AUD FKEY,literal parsed source cell
+CURR_AUD_NAME,raw,CURR_AUD_NAME,object,5044,CURR AUD NAME,literal parsed source cell
+CUR_AUDITOR_PCAOB,raw,CUR_AUDITOR_PCAOB,object,0,CUR AUDITOR PCAOB,literal parsed source cell
+PREV_AUD_FKEY,raw,PREV_AUD_FKEY,object,0,PREV AUD FKEY,literal parsed source cell
+PREV_AUD_NAME,raw,PREV_AUD_NAME,object,587,PREV AUD NAME,literal parsed source cell
+MR_FILE_DATE,raw,MR_FILE_DATE,object,0,MR FILE DATE,literal parsed source cell
+MR_NT_FILE_DATE,raw,MR_NT_FILE_DATE,object,0,MR NT FILE DATE,literal parsed source cell
+IS_ACCEL_FILER,raw,IS_ACCEL_FILER,object,0,IS ACCEL FILER,literal parsed source cell
+ACCEL_FILER_PE_NUM,raw,ACCEL_FILER_PE_NUM,object,0,ACCEL FILER PE NUM,literal parsed source cell
+ACCEL_FILER_FORM_FKEY,raw,ACCEL_FILER_FORM_FKEY,object,0,ACCEL FILER FORM FKEY,literal parsed source cell
+ACCEL_FILER_LARGE,raw,ACCEL_FILER_LARGE,object,0,ACCEL FILER LARGE,literal parsed source cell
+ACCEL_FILER_SMALL,raw,ACCEL_FILER_SMALL,object,0,ACCEL FILER SMALL,literal parsed source cell
+CO_IS_TERM_DEREG,raw,CO_IS_TERM_DEREG,object,0,CO IS TERM DEREG,literal parsed source cell
+CURR_PRICE_CLOSE,raw,CURR_PRICE_CLOSE,object,4649,CURR PRICE CLOSE,literal parsed source cell
+CURR_TSO,raw,CURR_TSO,object,4843,CURR TSO,literal parsed source cell
+CURR_TSO_MC,raw,CURR_TSO_MC,object,4578,CURR TSO MC,literal parsed source cell
+CUSIP_NUMBER,raw,CUSIP_NUMBER,object,0,CUSIP NUMBER,literal parsed source cell
+PE_DATE_NUM,raw,PE_DATE_NUM,object,0,PE DATE NUM,literal parsed source cell
+TEN_K_TRANS_REPORT,raw,TEN_K_TRANS_REPORT,object,0,TEN K TRANS REPORT,literal parsed source cell
+PART2_A_CHECK,raw,PART2_A_CHECK,object,0,Supplied NT form response PART2_A,literal parsed source cell
+PART2_B_CHECK,raw,PART2_B_CHECK,object,0,Supplied NT form response PART2_B,literal parsed source cell
+PART2_C_CHECK,raw,PART2_C_CHECK,object,0,Supplied NT form response PART2_C,literal parsed source cell
+NARRATIVE_TEXT,raw,NARRATIVE_TEXT,object,24,NARRATIVE TEXT,literal parsed source cell
+PART4_3_CHECK,raw,PART4_3_CHECK,object,0,Supplied NT form response PART4_3,literal parsed source cell
+AUD_AT_FILE_DATE,raw,AUD_AT_FILE_DATE,object,0,AUD AT FILE DATE,literal parsed source cell
+FORM_FKEY,raw,FORM_FKEY,object,0,FORM FKEY,literal parsed source cell
+AC_FORM_FKEY,raw,AC_FORM_FKEY,object,0,Supplied matched form,literal parsed source cell
+AC_FILE_DATE,raw,AC_FILE_DATE,object,0,AC FILE DATE,literal parsed source cell
+AC_FILE_SIZE,raw,AC_FILE_SIZE,object,0,AC FILE SIZE,literal parsed source cell
+NT_REAS_KEYS,raw,NT_REAS_KEYS,object,2,NT REAS KEYS,literal parsed source cell
+NT_REAS_TITLES,raw,NT_REAS_TITLES,object,2,NT REAS TITLES,literal parsed source cell
+NT_REAS_DESCRIP,raw,NT_REAS_DESCRIP,object,2,NT REAS DESCRIP,literal parsed source cell
+PRIORQU_TSO_MARKCAP,raw,PRIORQU_TSO_MARKCAP,object,1785,PRIORQU TSO MARKCAP,literal parsed source cell
+year,raw,year,object,0,Calendar year of notice,literal parsed source cell
+DeadlineDays,raw,DeadlineDays,object,0,Supplied ordinary calendar term,literal parsed source cell
+StatDeadline,raw,StatDeadline,object,0,StatDeadline,literal parsed source cell
+DelayDays,raw,DelayDays,object,0,DelayDays,literal parsed source cell
+big4,raw,big4,object,0,big4,literal parsed source cell
+delay_dum,raw,delay_dum,object,0,delay dum,literal parsed source cell
+nt_filed,raw,nt_filed,object,0,nt filed,literal parsed source cell
+delay_count,raw,delay_count,object,0,delay count,literal parsed source cell
+nt_count,raw,nt_count,object,0,Stored historical count with unresolved chronology,literal parsed source cell
+cusip8,raw,cusip8,object,0,cusip8,literal parsed source cell
+cusip8_delay,raw,cusip8_delay,object,0,cusip8 delay,literal parsed source cell
+nt_10q,raw,nt_10q,object,0,nt 10q,literal parsed source cell
+nt_10k,raw,nt_10k,object,0,nt 10k,literal parsed source cell
+ff12,raw,ff12,object,0,Supplied industry group for descriptive models only,literal parsed source cell
+delay_bin,raw,delay_bin,object,0,delay bin,literal parsed source cell
+bin_n,raw,bin_n,object,0,bin n,literal parsed source cell
+gvkey,raw,gvkey,object,0,Supplied issuer key retained as a string,literal parsed source cell
+datadate,raw,datadate,object,0,datadate,literal parsed source cell
+cusip,raw,cusip,object,0,cusip,literal parsed source cell
+exchg,raw,exchg,object,0,exchg,literal parsed source cell
+fyear,raw,fyear,object,0,fyear,literal parsed source cell
+at,raw,at,object,0,at,literal parsed source cell
+sale,raw,sale,object,1282,sale,literal parsed source cell
+firm_age,raw,firm_age,object,0,firm age,literal parsed source cell
+sprate,raw,sprate,object,2697,sprate,literal parsed source cell
+rd2at,raw,rd2at,object,0,rd2at,literal parsed source cell
+ebitdp2at,raw,ebitdp2at,object,38,ebitdp2at,literal parsed source cell
+tobQ,raw,tobQ,object,144,tobQ,literal parsed source cell
+leverage2at,raw,leverage2at,object,4,leverage2at,literal parsed source cell
+leverage2at2,raw,leverage2at2,object,0,leverage2at2,literal parsed source cell
+Cash2at,raw,Cash2at,object,0,Cash2at,literal parsed source cell
+MKCAP,raw,MKCAP,object,143,MKCAP,literal parsed source cell
+M2B,raw,M2B,object,218,M2B,literal parsed source cell
+capx2at,raw,capx2at,object,54,capx2at,literal parsed source cell
+altz,raw,altz,object,1501,altz,literal parsed source cell
+ROA1,raw,ROA1,object,17,ROA1,literal parsed source cell
+ROA2,raw,ROA2,object,17,ROA2,literal parsed source cell
+ROE,raw,ROE,object,2945,ROE,literal parsed source cell
+LntobQ,raw,LntobQ,object,144,LntobQ,literal parsed source cell
+LNMKCAP,raw,LNMKCAP,object,143,LNMKCAP,literal parsed source cell
+LNTA,raw,LNTA,object,0,LNTA,literal parsed source cell
+LNSALES,raw,LNSALES,object,1282,LNSALES,literal parsed source cell
+lag_firm_age,raw,lag_firm_age,object,195,lag firm age,literal parsed source cell
+lag_sprate,raw,lag_sprate,object,2779,lag sprate,literal parsed source cell
+lag_at,raw,lag_at,object,366,lag at,literal parsed source cell
+lag_lnta,raw,lag_lnta,object,366,lag lnta,literal parsed source cell
+lag_ebitdp2at,raw,lag_ebitdp2at,object,412,lag ebitdp2at,literal parsed source cell
+lag_tobq,raw,lag_tobq,object,524,lag tobq,literal parsed source cell
+lag_ROA1,raw,lag_ROA1,object,376,lag ROA1,literal parsed source cell
+lag_ROA2,raw,lag_ROA2,object,376,lag ROA2,literal parsed source cell
+lag_ROE,raw,lag_ROE,object,2798,lag ROE,literal parsed source cell
+lag_leverage2at,raw,lag_leverage2at,object,370,lag leverage2at,literal parsed source cell
+lag_leverage2at2,raw,lag_leverage2at2,object,366,lag leverage2at2,literal parsed source cell
+lag_Cash2at,raw,lag_Cash2at,object,366,lag Cash2at,literal parsed source cell
+lag_capx2at,raw,lag_capx2at,object,419,lag capx2at,literal parsed source cell
+lag_altz,raw,lag_altz,object,1747,lag altz,literal parsed source cell
+cyear,raw,cyear,object,0,cyear,literal parsed source cell
+cusip8_comp,raw,cusip8_comp,object,0,cusip8 comp,literal parsed source cell
+prof__FILE_DATE,archive,FILE_DATE,object,67,FILE DATE,verbatim by retained source key
+prof__NAME,archive,NAME,object,67,NAME,verbatim by retained source key
+prof__SIC_CODE_FKEY,archive,SIC_CODE_FKEY,object,100,SIC CODE FKEY,verbatim by retained source key
+prof__FISCAL_YE,archive,FISCAL_YE,object,82,FISCAL YE,verbatim by retained source key
+prof__CURR_AUD_FKEY,archive,CURR_AUD_FKEY,object,67,CURR AUD FKEY,verbatim by retained source key
+prof__CURR_AUD_NAME,archive,CURR_AUD_NAME,object,5060,CURR AUD NAME,verbatim by retained source key
+prof__CUR_AUDITOR_PCAOB,archive,CUR_AUDITOR_PCAOB,object,67,CUR AUDITOR PCAOB,verbatim by retained source key
+prof__PREV_AUD_FKEY,archive,PREV_AUD_FKEY,object,67,PREV AUD FKEY,verbatim by retained source key
+prof__PREV_AUD_NAME,archive,PREV_AUD_NAME,object,652,PREV AUD NAME,verbatim by retained source key
+prof__MR_FILE_DATE,archive,MR_FILE_DATE,object,67,MR FILE DATE,verbatim by retained source key
+prof__MR_NT_FILE_DATE,archive,MR_NT_FILE_DATE,object,67,MR NT FILE DATE,verbatim by retained source key
+prof__IS_ACCEL_FILER,archive,IS_ACCEL_FILER,object,67,IS ACCEL FILER,verbatim by retained source key
+prof__ACCEL_FILER_PE_NUM,archive,ACCEL_FILER_PE_NUM,object,67,ACCEL FILER PE NUM,verbatim by retained source key
+prof__ACCEL_FILER_FORM_FKEY,archive,ACCEL_FILER_FORM_FKEY,object,67,ACCEL FILER FORM FKEY,verbatim by retained source key
+prof__ACCEL_FILER_LARGE,archive,ACCEL_FILER_LARGE,object,67,ACCEL FILER LARGE,verbatim by retained source key
+prof__ACCEL_FILER_SMALL,archive,ACCEL_FILER_SMALL,object,67,ACCEL FILER SMALL,verbatim by retained source key
+prof__CO_IS_TERM_DEREG,archive,CO_IS_TERM_DEREG,object,67,CO IS TERM DEREG,verbatim by retained source key
+prof__CURR_PRICE_CLOSE,archive,CURR_PRICE_CLOSE,object,4671,CURR PRICE CLOSE,verbatim by retained source key
+prof__CURR_TSO,archive,CURR_TSO,object,4860,CURR TSO,verbatim by retained source key
+prof__CURR_TSO_MC,archive,CURR_TSO_MC,object,4600,CURR TSO MC,verbatim by retained source key
+prof__CUSIP_NUMBER,archive,CUSIP_NUMBER,object,67,CUSIP NUMBER,verbatim by retained source key
+prof__PE_DATE_NUM,archive,PE_DATE_NUM,object,67,PE DATE NUM,verbatim by retained source key
+prof__TEN_K_TRANS_REPORT,archive,TEN_K_TRANS_REPORT,object,67,TEN K TRANS REPORT,verbatim by retained source key
+prof__PART2_A_CHECK,archive,PART2_A_CHECK,object,67,PART2 A CHECK,verbatim by retained source key
+prof__PART2_B_CHECK,archive,PART2_B_CHECK,object,67,PART2 B CHECK,verbatim by retained source key
+prof__PART2_C_CHECK,archive,PART2_C_CHECK,object,67,PART2 C CHECK,verbatim by retained source key
+prof__NARRATIVE_TEXT,archive,NARRATIVE_TEXT,object,67,NARRATIVE TEXT,verbatim by retained source key
+prof__PART4_3_CHECK,archive,PART4_3_CHECK,object,67,PART4 3 CHECK,verbatim by retained source key
+prof__AUD_AT_FILE_DATE,archive,AUD_AT_FILE_DATE,object,67,AUD AT FILE DATE,verbatim by retained source key
+prof__FORM_FKEY,archive,FORM_FKEY,object,67,FORM FKEY,verbatim by retained source key
+prof__AC_FORM_FKEY,archive,AC_FORM_FKEY,object,67,AC FORM FKEY,verbatim by retained source key
+prof__AC_FILE_DATE,archive,AC_FILE_DATE,object,67,AC FILE DATE,verbatim by retained source key
+prof__AC_FILE_SIZE,archive,AC_FILE_SIZE,object,67,AC FILE SIZE,verbatim by retained source key
+prof__NT_REAS_KEYS,archive,NT_REAS_KEYS,object,69,NT REAS KEYS,verbatim by retained source key
+prof__NT_REAS_TITLES,archive,NT_REAS_TITLES,object,69,NT REAS TITLES,verbatim by retained source key
+prof__NT_REAS_DESCRIP,archive,NT_REAS_DESCRIP,object,69,NT REAS DESCRIP,verbatim by retained source key
+prof__PRIORQU_TSO_MARKCAP,archive,PRIORQU_TSO_MARKCAP,object,1824,PRIORQU TSO MARKCAP,verbatim by retained source key
+prof__year,archive,year,object,67,year,verbatim by retained source key
+prof__DeadlineDays,archive,DeadlineDays,object,67,DeadlineDays,verbatim by retained source key
+prof__StatDeadline,archive,StatDeadline,object,67,StatDeadline,verbatim by retained source key
+prof__DelayDays,archive,DelayDays,object,67,DelayDays,verbatim by retained source key
+prof__big4,archive,big4,object,67,big4,verbatim by retained source key
+prof__delay_dum,archive,delay_dum,object,67,delay dum,verbatim by retained source key
+prof__nt_filed,archive,nt_filed,object,67,nt filed,verbatim by retained source key
+prof__delay_count,archive,delay_count,object,67,delay count,verbatim by retained source key
+prof__nt_count,archive,nt_count,object,67,nt count,verbatim by retained source key
+prof__cusip8,archive,cusip8,object,67,cusip8,verbatim by retained source key
+prof__cusip8_delay,archive,cusip8_delay,object,67,cusip8 delay,verbatim by retained source key
+prof__nt_10q,archive,nt_10q,object,67,nt 10q,verbatim by retained source key
+prof__nt_10k,archive,nt_10k,object,67,nt 10k,verbatim by retained source key
+prof__ff12,archive,ff12,object,67,ff12,verbatim by retained source key
+prof__delay_bin,archive,delay_bin,object,67,delay bin,verbatim by retained source key
+prof__bin_n,archive,bin_n,object,67,bin n,verbatim by retained source key
+prof__gvkey,archive,gvkey,object,67,gvkey,verbatim by retained source key
+prof__datadate,archive,datadate,object,67,datadate,verbatim by retained source key
+prof__cusip,archive,cusip,object,67,cusip,verbatim by retained source key
+prof__exchg,archive,exchg,object,67,exchg,verbatim by retained source key
+prof__fyear,archive,fyear,object,67,fyear,verbatim by retained source key
+prof__at,archive,at,object,67,at,verbatim by retained source key
+prof__sale,archive,sale,object,1338,sale,verbatim by retained source key
+prof__firm_age,archive,firm_age,object,67,firm age,verbatim by retained source key
+prof__sprate,archive,sprate,object,2743,sprate,verbatim by retained source key
+prof__rd2at,archive,rd2at,object,67,rd2at,verbatim by retained source key
+prof__ebitdp2at,archive,ebitdp2at,object,104,ebitdp2at,verbatim by retained source key
+prof__tobQ,archive,tobQ,object,210,tobQ,verbatim by retained source key
+prof__leverage2at,archive,leverage2at,object,71,leverage2at,verbatim by retained source key
+prof__leverage2at2,archive,leverage2at2,object,67,leverage2at2,verbatim by retained source key
+prof__Cash2at,archive,Cash2at,object,67,Cash2at,verbatim by retained source key
+prof__MKCAP,archive,MKCAP,object,209,MKCAP,verbatim by retained source key
+prof__M2B,archive,M2B,object,284,M2B,verbatim by retained source key
+prof__capx2at,archive,capx2at,object,116,capx2at,verbatim by retained source key
+prof__altz,archive,altz,object,1556,altz,verbatim by retained source key
+prof__ROA1,archive,ROA1,object,83,ROA1,verbatim by retained source key
+prof__ROA2,archive,ROA2,object,83,ROA2,verbatim by retained source key
+prof__ROE,archive,ROE,object,2987,ROE,verbatim by retained source key
+prof__LntobQ,archive,LntobQ,object,210,LntobQ,verbatim by retained source key
+prof__LNMKCAP,archive,LNMKCAP,object,209,LNMKCAP,verbatim by retained source key
+prof__LNTA,archive,LNTA,object,67,LNTA,verbatim by retained source key
+prof__LNSALES,archive,LNSALES,object,1338,LNSALES,verbatim by retained source key
+prof__lag_firm_age,archive,lag_firm_age,object,260,lag firm age,verbatim by retained source key
+prof__lag_sprate,archive,lag_sprate,object,2822,lag sprate,verbatim by retained source key
+prof__lag_at,archive,lag_at,object,430,lag at,verbatim by retained source key
+prof__lag_lnta,archive,lag_lnta,object,430,lag lnta,verbatim by retained source key
+prof__lag_ebitdp2at,archive,lag_ebitdp2at,object,476,lag ebitdp2at,verbatim by retained source key
+prof__lag_tobq,archive,lag_tobq,object,587,lag tobq,verbatim by retained source key
+prof__lag_ROA1,archive,lag_ROA1,object,440,lag ROA1,verbatim by retained source key
+prof__lag_ROA2,archive,lag_ROA2,object,440,lag ROA2,verbatim by retained source key
+prof__lag_ROE,archive,lag_ROE,object,2844,lag ROE,verbatim by retained source key
+prof__lag_leverage2at,archive,lag_leverage2at,object,434,lag leverage2at,verbatim by retained source key
+prof__lag_leverage2at2,archive,lag_leverage2at2,object,430,lag leverage2at2,verbatim by retained source key
+prof__lag_Cash2at,archive,lag_Cash2at,object,430,lag Cash2at,verbatim by retained source key
+prof__lag_capx2at,archive,lag_capx2at,object,483,lag capx2at,verbatim by retained source key
+prof__lag_altz,archive,lag_altz,object,1797,lag altz,verbatim by retained source key
+prof__cyear,archive,cyear,object,67,cyear,verbatim by retained source key
+prof__cusip8_comp,archive,cusip8_comp,object,67,cusip8 comp,verbatim by retained source key
+prof__narrative_clean,archive,narrative_clean,object,7460,narrative clean,verbatim by retained source key
+prof__delay_days,archive,delay_days,object,67,delay days,verbatim by retained source key
+prof__long_delay_30d,archive,long_delay_30d,object,67,long delay 30d,verbatim by retained source key
+prof__exceed_ext,archive,exceed_ext,object,67,exceed ext,verbatim by retained source key
+prof__ln_delay,archive,ln_delay,object,67,ln delay,verbatim by retained source key
+prof__delay_days_w,archive,delay_days_w,object,67,delay days w,verbatim by retained source key
+prof__ff12_label,archive,ff12_label,object,7460,ff12 label,verbatim by retained source key
+prof__narrative_cleaned,archive,narrative_cleaned,object,7460,narrative cleaned,verbatim by retained source key
+prof__word_count,archive,word_count,object,67,word count,verbatim by retained source key
+prof__sentence_count,archive,sentence_count,object,67,sentence count,verbatim by retained source key
+prof__avg_words_per_sentence,archive,avg_words_per_sentence,object,67,avg words per sentence,verbatim by retained source key
+prof__number_count,archive,number_count,object,67,number count,verbatim by retained source key
+prof__date_count,archive,date_count,object,67,date count,verbatim by retained source key
+prof__char_count,archive,char_count,object,67,char count,verbatim by retained source key
+prof__numerical_density,archive,numerical_density,object,67,numerical density,verbatim by retained source key
+prof__text_length_bin,archive,text_length_bin,object,7460,text length bin,verbatim by retained source key
+prof__ln_word_count,archive,ln_word_count,object,67,ln word count,verbatim by retained source key
+prof__ln_sentence_count,archive,ln_sentence_count,object,67,ln sentence count,verbatim by retained source key
+prof__CREDIBILITY,archive,CREDIBILITY,object,67,CREDIBILITY,verbatim by retained source key
+prof__CREDIBILITY_LM_old,archive,CREDIBILITY_LM_old,object,67,CREDIBILITY LM old,verbatim by retained source key
+prof__CONSISTENCY,archive,CONSISTENCY,object,4133,CONSISTENCY,verbatim by retained source key
+prof__CONSISTENCY_TFIDF,archive,CONSISTENCY_TFIDF,object,4133,CONSISTENCY TFIDF,verbatim by retained source key
+prof__CONSISTENCY_SELF,archive,CONSISTENCY_SELF,object,4133,CONSISTENCY SELF,verbatim by retained source key
+prof__TRANSP_REASON,archive,TRANSP_REASON,object,67,TRANSP REASON,verbatim by retained source key
+prof__TRANSP_PARTY,archive,TRANSP_PARTY,object,67,TRANSP PARTY,verbatim by retained source key
+prof__TRANSP_DATE,archive,TRANSP_DATE,object,67,TRANSP DATE,verbatim by retained source key
+prof__TRANSP_HISTORY,archive,TRANSP_HISTORY,object,67,TRANSP HISTORY,verbatim by retained source key
+prof__TRANSPARENCY,archive,TRANSPARENCY,object,67,TRANSPARENCY,verbatim by retained source key
+prof__NARRATIVE_COMPLEXITY,archive,NARRATIVE_COMPLEXITY,object,67,NARRATIVE COMPLEXITY,verbatim by retained source key
+prof__prior_nt,archive,prior_nt,object,67,prior nt,verbatim by retained source key
+prof__TIMELINESS,archive,TIMELINESS,object,67,TIMELINESS,verbatim by retained source key
+prof__TIMELINESS_HISTORY,archive,TIMELINESS_HISTORY,object,67,TIMELINESS HISTORY,verbatim by retained source key
+prof__TIMELINESS_RECENCY,archive,TIMELINESS_RECENCY,object,67,TIMELINESS RECENCY,verbatim by retained source key
+prof__first_nt_filer,archive,first_nt_filer,object,67,first nt filer,verbatim by retained source key
+prof__INTEGRITY,archive,INTEGRITY,object,67,INTEGRITY,verbatim by retained source key
+prof__INTEGRITY_PART2B,archive,INTEGRITY_PART2B,object,67,INTEGRITY PART2B,verbatim by retained source key
+prof__INTEGRITY_NC,archive,INTEGRITY_NC,object,67,INTEGRITY NC,verbatim by retained source key
+prof__INTEGRITY_ACC,archive,INTEGRITY_ACC,object,67,INTEGRITY ACC,verbatim by retained source key
+prof__INTEGRITY_LM,archive,INTEGRITY_LM,object,67,INTEGRITY LM,verbatim by retained source key
+prof__INTEGRITY_INV_NT_ref,archive,INTEGRITY_INV_NT_ref,object,67,INTEGRITY INV NT ref,verbatim by retained source key
+prof__INTEGRITY_LM_old,archive,INTEGRITY_LM_old,object,67,INTEGRITY LM old,verbatim by retained source key
+prof__rd2at_w,archive,rd2at_w,object,67,rd2at w,verbatim by retained source key
+prof__tobQ_w,archive,tobQ_w,object,210,tobQ w,verbatim by retained source key
+prof__leverage2at_w,archive,leverage2at_w,object,71,leverage2at w,verbatim by retained source key
+prof__Cash2at_w,archive,Cash2at_w,object,67,Cash2at w,verbatim by retained source key
+prof__capx2at_w,archive,capx2at_w,object,116,capx2at w,verbatim by retained source key
+prof__ROA1_w,archive,ROA1_w,object,83,ROA1 w,verbatim by retained source key
+prof__Trust_Score_EW,archive,Trust_Score_EW,object,67,Trust Score EW,verbatim by retained source key
+prof__Trust_Score_4comp,archive,Trust_Score_4comp,object,67,Trust Score 4comp,verbatim by retained source key
+prof__Trust_Score,archive,Trust_Score,object,67,Trust Score,verbatim by retained source key
+prof__Trust_Score_PCA,archive,Trust_Score_PCA,object,67,Trust Score PCA,verbatim by retained source key
+prof__Trust_Tertile,archive,Trust_Tertile,object,67,Trust Tertile,verbatim by retained source key
+prof__Trust_Quartile,archive,Trust_Quartile,object,67,Trust Quartile,verbatim by retained source key
+prof__High_Trust,archive,High_Trust,object,67,High Trust,verbatim by retained source key
+prof__CONSISTENCY_FIRST_FILER,archive,CONSISTENCY_FIRST_FILER,object,67,CONSISTENCY FIRST FILER,verbatim by retained source key
+prof__long_delay,archive,long_delay,object,67,long delay,verbatim by retained source key
+processed__gvkey,processed,gvkey,object,67,gvkey,verbatim by retained firm-year
+processed__year,processed,year,object,67,year,verbatim by retained firm-year
+processed__FILE_DATE,processed,FILE_DATE,object,7460,FILE DATE,verbatim by retained firm-year
+processed__NAME,processed,NAME,object,7460,NAME,verbatim by retained firm-year
+processed__SIC_CODE_FKEY,processed,SIC_CODE_FKEY,object,100,SIC CODE FKEY,verbatim by retained firm-year
+processed__FISCAL_YE,processed,FISCAL_YE,object,82,FISCAL YE,verbatim by retained firm-year
+processed__CURR_AUD_FKEY,processed,CURR_AUD_FKEY,object,67,CURR AUD FKEY,verbatim by retained firm-year
+processed__CURR_AUD_NAME,processed,CURR_AUD_NAME,object,7460,CURR AUD NAME,verbatim by retained firm-year
+processed__CUR_AUDITOR_PCAOB,processed,CUR_AUDITOR_PCAOB,object,67,CUR AUDITOR PCAOB,verbatim by retained firm-year
+processed__PREV_AUD_FKEY,processed,PREV_AUD_FKEY,object,67,PREV AUD FKEY,verbatim by retained firm-year
+processed__PREV_AUD_NAME,processed,PREV_AUD_NAME,object,7460,PREV AUD NAME,verbatim by retained firm-year
+processed__MR_FILE_DATE,processed,MR_FILE_DATE,object,7460,MR FILE DATE,verbatim by retained firm-year
+processed__MR_NT_FILE_DATE,processed,MR_NT_FILE_DATE,object,7460,MR NT FILE DATE,verbatim by retained firm-year
+processed__IS_ACCEL_FILER,processed,IS_ACCEL_FILER,object,67,IS ACCEL FILER,verbatim by retained firm-year
+processed__ACCEL_FILER_PE_NUM,processed,ACCEL_FILER_PE_NUM,object,7460,ACCEL FILER PE NUM,verbatim by retained firm-year
+processed__ACCEL_FILER_FORM_FKEY,processed,ACCEL_FILER_FORM_FKEY,object,7460,ACCEL FILER FORM FKEY,verbatim by retained firm-year
+processed__ACCEL_FILER_LARGE,processed,ACCEL_FILER_LARGE,object,67,ACCEL FILER LARGE,verbatim by retained firm-year
+processed__ACCEL_FILER_SMALL,processed,ACCEL_FILER_SMALL,object,67,ACCEL FILER SMALL,verbatim by retained firm-year
+processed__CO_IS_TERM_DEREG,processed,CO_IS_TERM_DEREG,object,67,CO IS TERM DEREG,verbatim by retained firm-year
+processed__CURR_PRICE_CLOSE,processed,CURR_PRICE_CLOSE,object,4671,CURR PRICE CLOSE,verbatim by retained firm-year
+processed__CURR_TSO,processed,CURR_TSO,object,4860,CURR TSO,verbatim by retained firm-year
+processed__CURR_TSO_MC,processed,CURR_TSO_MC,object,4600,CURR TSO MC,verbatim by retained firm-year
+processed__CUSIP_NUMBER,processed,CUSIP_NUMBER,object,3974,CUSIP NUMBER,verbatim by retained firm-year
+processed__PE_DATE_NUM,processed,PE_DATE_NUM,object,7460,PE DATE NUM,verbatim by retained firm-year
+processed__TEN_K_TRANS_REPORT,processed,TEN_K_TRANS_REPORT,object,67,TEN K TRANS REPORT,verbatim by retained firm-year
+processed__PART2_A_CHECK,processed,PART2_A_CHECK,object,67,PART2 A CHECK,verbatim by retained firm-year
+processed__PART2_B_CHECK,processed,PART2_B_CHECK,object,67,PART2 B CHECK,verbatim by retained firm-year
+processed__PART2_C_CHECK,processed,PART2_C_CHECK,object,67,PART2 C CHECK,verbatim by retained firm-year
+processed__NARRATIVE_TEXT,processed,NARRATIVE_TEXT,object,7460,NARRATIVE TEXT,verbatim by retained firm-year
+processed__PART4_3_CHECK,processed,PART4_3_CHECK,object,67,PART4 3 CHECK,verbatim by retained firm-year
+processed__AUD_AT_FILE_DATE,processed,AUD_AT_FILE_DATE,object,67,AUD AT FILE DATE,verbatim by retained firm-year
+processed__FORM_FKEY,processed,FORM_FKEY,object,7460,FORM FKEY,verbatim by retained firm-year
+processed__AC_FORM_FKEY,processed,AC_FORM_FKEY,object,7460,AC FORM FKEY,verbatim by retained firm-year
+processed__AC_FILE_DATE,processed,AC_FILE_DATE,object,7460,AC FILE DATE,verbatim by retained firm-year
+processed__AC_FILE_SIZE,processed,AC_FILE_SIZE,object,7460,AC FILE SIZE,verbatim by retained firm-year
+processed__NT_REAS_KEYS,processed,NT_REAS_KEYS,object,7460,NT REAS KEYS,verbatim by retained firm-year
+processed__NT_REAS_TITLES,processed,NT_REAS_TITLES,object,7460,NT REAS TITLES,verbatim by retained firm-year
+processed__NT_REAS_DESCRIP,processed,NT_REAS_DESCRIP,object,7460,NT REAS DESCRIP,verbatim by retained firm-year
+processed__PRIORQU_TSO_MARKCAP,processed,PRIORQU_TSO_MARKCAP,object,1824,PRIORQU TSO MARKCAP,verbatim by retained firm-year
+processed__DeadlineDays,processed,DeadlineDays,object,67,DeadlineDays,verbatim by retained firm-year
+processed__StatDeadline,processed,StatDeadline,object,7460,StatDeadline,verbatim by retained firm-year
+processed__DelayDays,processed,DelayDays,object,67,DelayDays,verbatim by retained firm-year
+processed__big4,processed,big4,object,67,big4,verbatim by retained firm-year
+processed__delay_dum,processed,delay_dum,object,67,delay dum,verbatim by retained firm-year
+processed__nt_filed,processed,nt_filed,object,67,nt filed,verbatim by retained firm-year
+processed__delay_count,processed,delay_count,object,67,delay count,verbatim by retained firm-year
+processed__nt_count,processed,nt_count,object,67,nt count,verbatim by retained firm-year
+processed__cusip8,processed,cusip8,object,3962,cusip8,verbatim by retained firm-year
+processed__cusip8_delay,processed,cusip8_delay,object,3962,cusip8 delay,verbatim by retained firm-year
+processed__nt_10q,processed,nt_10q,object,67,nt 10q,verbatim by retained firm-year
+processed__nt_10k,processed,nt_10k,object,67,nt 10k,verbatim by retained firm-year
+processed__delay_bin,processed,delay_bin,object,7460,delay bin,verbatim by retained firm-year
+processed__bin_n,processed,bin_n,object,67,bin n,verbatim by retained firm-year
+processed__datadate,processed,datadate,object,7460,datadate,verbatim by retained firm-year
+processed__cusip,processed,cusip,object,3974,cusip,verbatim by retained firm-year
+processed__exchg,processed,exchg,object,67,exchg,verbatim by retained firm-year
+processed__fyear,processed,fyear,object,67,fyear,verbatim by retained firm-year
+processed__at,processed,at,object,67,at,verbatim by retained firm-year
+processed__sale,processed,sale,object,1338,sale,verbatim by retained firm-year
+processed__firm_age,processed,firm_age,object,67,firm age,verbatim by retained firm-year
+processed__sprate,processed,sprate,object,2743,sprate,verbatim by retained firm-year
+processed__rd2at,processed,rd2at,object,67,rd2at,verbatim by retained firm-year
+processed__ebitdp2at,processed,ebitdp2at,object,104,ebitdp2at,verbatim by retained firm-year
+processed__tobQ,processed,tobQ,object,210,tobQ,verbatim by retained firm-year
+processed__leverage2at,processed,leverage2at,object,71,leverage2at,verbatim by retained firm-year
+processed__leverage2at2,processed,leverage2at2,object,67,leverage2at2,verbatim by retained firm-year
+processed__Cash2at,processed,Cash2at,object,67,Cash2at,verbatim by retained firm-year
+processed__MKCAP,processed,MKCAP,object,209,MKCAP,verbatim by retained firm-year
+processed__M2B,processed,M2B,object,284,M2B,verbatim by retained firm-year
+processed__capx2at,processed,capx2at,object,116,capx2at,verbatim by retained firm-year
+processed__altz,processed,altz,object,1556,altz,verbatim by retained firm-year
+processed__ROA1,processed,ROA1,object,83,ROA1,verbatim by retained firm-year
+processed__ROA2,processed,ROA2,object,83,ROA2,verbatim by retained firm-year
+processed__ROE,processed,ROE,object,2987,ROE,verbatim by retained firm-year
+processed__LntobQ,processed,LntobQ,object,210,LntobQ,verbatim by retained firm-year
+processed__LNMKCAP,processed,LNMKCAP,object,209,LNMKCAP,verbatim by retained firm-year
+processed__LNTA,processed,LNTA,object,67,LNTA,verbatim by retained firm-year
+processed__LNSALES,processed,LNSALES,object,1338,LNSALES,verbatim by retained firm-year
+processed__lag_firm_age,processed,lag_firm_age,object,260,lag firm age,verbatim by retained firm-year
+processed__lag_sprate,processed,lag_sprate,object,2822,lag sprate,verbatim by retained firm-year
+processed__lag_at,processed,lag_at,object,430,lag at,verbatim by retained firm-year
+processed__lag_lnta,processed,lag_lnta,object,430,lag lnta,verbatim by retained firm-year
+processed__lag_ebitdp2at,processed,lag_ebitdp2at,object,476,lag ebitdp2at,verbatim by retained firm-year
+processed__lag_tobq,processed,lag_tobq,object,587,lag tobq,verbatim by retained firm-year
+processed__lag_ROA1,processed,lag_ROA1,object,440,lag ROA1,verbatim by retained firm-year
+processed__lag_ROA2,processed,lag_ROA2,object,440,lag ROA2,verbatim by retained firm-year
+processed__lag_ROE,processed,lag_ROE,object,2844,lag ROE,verbatim by retained firm-year
+processed__lag_leverage2at,processed,lag_leverage2at,object,434,lag leverage2at,verbatim by retained firm-year
+processed__lag_leverage2at2,processed,lag_leverage2at2,object,430,lag leverage2at2,verbatim by retained firm-year
+processed__lag_Cash2at,processed,lag_Cash2at,object,430,lag Cash2at,verbatim by retained firm-year
+processed__lag_capx2at,processed,lag_capx2at,object,483,lag capx2at,verbatim by retained firm-year
+processed__lag_altz,processed,lag_altz,object,1797,lag altz,verbatim by retained firm-year
+processed__cyear,processed,cyear,object,67,cyear,verbatim by retained firm-year
+processed__cusip8_comp,processed,cusip8_comp,object,3962,cusip8 comp,verbatim by retained firm-year
+processed__narrative_clean,processed,narrative_clean,object,7460,narrative clean,verbatim by retained firm-year
+processed__delay_days,processed,delay_days,object,67,delay days,verbatim by retained firm-year
+processed__long_delay_30d,processed,long_delay_30d,object,67,long delay 30d,verbatim by retained firm-year
+processed__exceed_ext,processed,exceed_ext,object,67,exceed ext,verbatim by retained firm-year
+processed__ln_delay,processed,ln_delay,object,67,ln delay,verbatim by retained firm-year
+processed__delay_days_w,processed,delay_days_w,object,67,delay days w,verbatim by retained firm-year
+processed__ff12_label,processed,ff12_label,object,7460,ff12 label,verbatim by retained firm-year
+processed__narrative_cleaned,processed,narrative_cleaned,object,7460,narrative cleaned,verbatim by retained firm-year
+processed__word_count,processed,word_count,object,67,word count,verbatim by retained firm-year
+processed__sentence_count,processed,sentence_count,object,67,sentence count,verbatim by retained firm-year
+processed__avg_words_per_sentence,processed,avg_words_per_sentence,object,67,avg words per sentence,verbatim by retained firm-year
+processed__number_count,processed,number_count,object,67,number count,verbatim by retained firm-year
+processed__date_count,processed,date_count,object,67,date count,verbatim by retained firm-year
+processed__char_count,processed,char_count,object,67,char count,verbatim by retained firm-year
+processed__numerical_density,processed,numerical_density,object,67,numerical density,verbatim by retained firm-year
+processed__text_length_bin,processed,text_length_bin,object,7460,text length bin,verbatim by retained firm-year
+processed__ln_word_count,processed,ln_word_count,object,67,ln word count,verbatim by retained firm-year
+processed__ln_sentence_count,processed,ln_sentence_count,object,67,ln sentence count,verbatim by retained firm-year
+processed__CREDIBILITY,processed,CREDIBILITY,object,67,CREDIBILITY,verbatim by retained firm-year
+processed__CREDIBILITY_LM_old,processed,CREDIBILITY_LM_old,object,67,CREDIBILITY LM old,verbatim by retained firm-year
+processed__CONSISTENCY,processed,CONSISTENCY,object,4133,CONSISTENCY,verbatim by retained firm-year
+processed__CONSISTENCY_TFIDF,processed,CONSISTENCY_TFIDF,object,4133,CONSISTENCY TFIDF,verbatim by retained firm-year
+processed__CONSISTENCY_SELF,processed,CONSISTENCY_SELF,object,4133,CONSISTENCY SELF,verbatim by retained firm-year
+processed__TRANSP_REASON,processed,TRANSP_REASON,object,67,TRANSP REASON,verbatim by retained firm-year
+processed__TRANSP_PARTY,processed,TRANSP_PARTY,object,67,TRANSP PARTY,verbatim by retained firm-year
+processed__TRANSP_DATE,processed,TRANSP_DATE,object,67,TRANSP DATE,verbatim by retained firm-year
+processed__TRANSP_HISTORY,processed,TRANSP_HISTORY,object,67,TRANSP HISTORY,verbatim by retained firm-year
+processed__TRANSPARENCY,processed,TRANSPARENCY,object,67,TRANSPARENCY,verbatim by retained firm-year
+processed__NARRATIVE_COMPLEXITY,processed,NARRATIVE_COMPLEXITY,object,67,NARRATIVE COMPLEXITY,verbatim by retained firm-year
+processed__prior_nt,processed,prior_nt,object,67,prior nt,verbatim by retained firm-year
+processed__TIMELINESS,processed,TIMELINESS,object,67,TIMELINESS,verbatim by retained firm-year
+processed__TIMELINESS_HISTORY,processed,TIMELINESS_HISTORY,object,67,TIMELINESS HISTORY,verbatim by retained firm-year
+processed__TIMELINESS_RECENCY,processed,TIMELINESS_RECENCY,object,67,TIMELINESS RECENCY,verbatim by retained firm-year
+processed__first_nt_filer,processed,first_nt_filer,object,67,first nt filer,verbatim by retained firm-year
+processed__INTEGRITY,processed,INTEGRITY,object,67,INTEGRITY,verbatim by retained firm-year
+processed__INTEGRITY_PART2B,processed,INTEGRITY_PART2B,object,67,INTEGRITY PART2B,verbatim by retained firm-year
+processed__INTEGRITY_NC,processed,INTEGRITY_NC,object,67,INTEGRITY NC,verbatim by retained firm-year
+processed__INTEGRITY_ACC,processed,INTEGRITY_ACC,object,67,INTEGRITY ACC,verbatim by retained firm-year
+processed__INTEGRITY_LM,processed,INTEGRITY_LM,object,67,INTEGRITY LM,verbatim by retained firm-year
+processed__INTEGRITY_INV_NT_ref,processed,INTEGRITY_INV_NT_ref,object,67,INTEGRITY INV NT ref,verbatim by retained firm-year
+processed__INTEGRITY_LM_old,processed,INTEGRITY_LM_old,object,67,INTEGRITY LM old,verbatim by retained firm-year
+processed__rd2at_w,processed,rd2at_w,object,67,rd2at w,verbatim by retained firm-year
+processed__tobQ_w,processed,tobQ_w,object,210,tobQ w,verbatim by retained firm-year
+processed__leverage2at_w,processed,leverage2at_w,object,71,leverage2at w,verbatim by retained firm-year
+processed__Cash2at_w,processed,Cash2at_w,object,67,Cash2at w,verbatim by retained firm-year
+processed__capx2at_w,processed,capx2at_w,object,116,capx2at w,verbatim by retained firm-year
+processed__ROA1_w,processed,ROA1_w,object,83,ROA1 w,verbatim by retained firm-year
+processed__Trust_Score_EW,processed,Trust_Score_EW,object,67,Trust Score EW,verbatim by retained firm-year
+processed__Trust_Score_4comp,processed,Trust_Score_4comp,object,67,Trust Score 4comp,verbatim by retained firm-year
+processed__Trust_Score,processed,Trust_Score,object,67,Trust Score,verbatim by retained firm-year
+processed__Trust_Score_PCA,processed,Trust_Score_PCA,object,67,Trust Score PCA,verbatim by retained firm-year
+processed__Trust_Tertile,processed,Trust_Tertile,object,67,Trust Tertile,verbatim by retained firm-year
+processed__Trust_Quartile,processed,Trust_Quartile,object,67,Trust Quartile,verbatim by retained firm-year
+processed__High_Trust,processed,High_Trust,object,67,High Trust,verbatim by retained firm-year
+processed__CONSISTENCY_FIRST_FILER,processed,CONSISTENCY_FIRST_FILER,object,67,CONSISTENCY FIRST FILER,verbatim by retained firm-year
+processed__ff12,processed,ff12,object,100,ff12,verbatim by retained firm-year
+processed__long_delay,processed,long_delay,object,67,long delay,verbatim by retained firm-year
+processed__delay_days_clipped,processed,delay_days_clipped,object,67,delay days clipped,verbatim by retained firm-year
+processed__delay_norm,processed,delay_norm,object,67,delay norm,verbatim by retained firm-year
+processed__inverse_trust,processed,inverse_trust,object,67,inverse trust,verbatim by retained firm-year
+processed__uncertainty_proxy,processed,uncertainty_proxy,object,67,uncertainty proxy,verbatim by retained firm-year
+processed__Severity_Index_EW,processed,Severity_Index_EW,object,67,Severity Index EW,verbatim by retained firm-year
+processed__Severity_Index_DD,processed,Severity_Index_DD,object,67,Severity Index DD,verbatim by retained firm-year
+processed__Severity_Index,processed,Severity_Index,object,67,Severity Index,verbatim by retained firm-year
+processed__Severity_Tertile,processed,Severity_Tertile,object,67,Severity Tertile,verbatim by retained firm-year
+processed__High_Severity,processed,High_Severity,object,67,High Severity,verbatim by retained firm-year
+science__gvkey,V2,gvkey,object,0,Supplied issuer key retained as a string,V2 build and dictionary
+notice_date,V2,notice_date,object,0,Supplied NT 10-K date. Exact dissemination timestamp unavailable,V2 build and dictionary
+report_period,V2,report_period,object,0,Supplied fiscal end,V2 build and dictionary
+provided_deadline,V2,provided_deadline,object,0,Supplied unadjusted due date,V2 build and dictionary
+provided_actual_date,V2,provided_actual_date,object,0,Supplied annual match. Annual form and sequence checked separately,V2 build and dictionary
+science__AC_FORM_FKEY,V2,AC_FORM_FKEY,object,0,Supplied matched form,V2 build and dictionary
+science__DeadlineDays,V2,DeadlineDays,int64,0,Supplied ordinary calendar term,V2 build and dictionary
+historical_status,V2,historical_status,object,0,Earlier archival retention classification,V2 build and dictionary
+cik,V2,cik,object,2459,Candidate SEC issuer code,V2 build and dictionary
+accession,V2,accession,object,2459,Candidate annual notice accession,V2 build and dictionary
+original_filed,V2,original_filed,object,2530,Candidate SEC annual date,V2 build and dictionary
+candidate_actual,V2,candidate_actual,object,7424,Mechanical document-pair filing date,V2 build and dictionary
+status_candidate,V2,status_candidate,object,7416,Cover classification screen,V2 build and dictionary
+regulatory_box,V2,regulatory_box,object,7416,SEC document representation screen,V2 build and dictionary
+nominal,V2,nominal,object,0,Period plus supplied DeadlineDays in calendar days,V2 build and dictionary
+ordinary,V2,ordinary,object,0,Nominal rolled to next open business day if closed,V2 build and dictionary
+notice_limit,V2,notice_limit,object,0,First open business day strictly after ordinary,V2 build and dictionary
+conditional_end,V2,conditional_end,object,0,Ordinary plus 15 calendar days rolled forward if closed,V2 build and dictionary
+days_ordinary,V2,days_ordinary,int64,0,Supplied match minus ordinary in calendar days,V2 build and dictionary
+days_conditional,V2,days_conditional,int64,0,Supplied match minus conditional end in calendar days,V2 build and dictionary
+duration,V2,duration,int64,0,Supplied match minus notice in calendar days,V2 build and dictionary
+late,V2,late,int64,0,Supplied match strictly after conditional end. Provisional target,V2 build and dictionary
+old,V2,old,int64,0,Supplied match more than 15 days after nominal,V2 build and dictionary
+notice_timely,V2,notice_timely,bool,0,Notice no later than next business day after ordinary date,V2 build and dictionary
+notice_early,V2,notice_early,bool,0,Notice precedes modeled ordinary date,V2 build and dictionary
+assumed_B,V2,assumed_B,bool,0,Supplied Part II B indicator equals one,V2 build and dictionary
+schedule_supported,V2,schedule_supported,bool,0,Supplied term possible in period,V2 build and dictionary
+inferred_days,V2,inferred_days,float64,6566,Unique different historical term compatible with a notice on the due date or next business day,V2 build and dictionary
+inferred_late,V2,inferred_late,int64,0,Alternative screen with inferred_days when present. No substitution in main,V2 build and dictionary
+regime_sensitive,V2,regime_sensitive,bool,0,Candidate historical terms give different conditional labels,V2 build and dictionary
+holiday_shift,V2,holiday_shift,bool,0,Ordinary date rolled,V2 build and dictionary
+extension_roll,V2,extension_roll,bool,0,Conditional end rolled,V2 build and dictionary
+relief_window,V2,relief_window,bool,0,Ordinary date in broad 2020 relief screen,V2 build and dictionary
+original_supplied,V2,original_supplied,bool,0,"Permitted annual form family and ordered period, notice, supplied match and nonempty issuer",V2 build and dictionary
+SEC_lead,V2,SEC_lead,bool,0,Candidate metadata pair,V2 build and dictionary
+SEC_disagree,V2,SEC_disagree,bool,0,Candidate date conflicts with supplied original,V2 build and dictionary
+sec_pair,V2,sec_pair,bool,0,SEC document pairing screen passed,V2 build and dictionary
+screen,V2,screen,bool,0,"Valid supplied sequence, possible term, nonnegative ordinary delay, no flagged relief or metadata date conflict",V2 build and dictionary
+main,V2,main,bool,0,Screen plus notice no later than limit and Part II B equals one,V2 build and dictionary
+applicable_deadline,V2,applicable_deadline,float64,7460,Reserved for reviewed applicable date. Missing throughout,V2 build and dictionary
+days_applicable,V2,days_applicable,float64,7460,Original date minus verified applicable deadline. Missing throughout,V2 build and dictionary
+extension_miss,V2,extension_miss,float64,7460,Reviewed eligible missed extension. Missing throughout,V2 build and dictionary
+verified_actual,V2,verified_actual,float64,7460,Signed original observation date. Missing throughout,V2 build and dictionary
+unresolved,V2,unresolved,bool,0,No independent legal resolution,V2 build and dictionary
+confidence,V2,confidence,object,0,"Mechanical document lead, metadata lead or supplied only",V2 build and dictionary
+eligibility,V2,eligibility,object,0,Legal status held for independent review,V2 build and dictionary
+label_source,V2,label_source,object,0,Local events plus calendar scenario,V2 build and dictionary
+prior_count,V2,prior_count,int64,0,Distinct prior annual NT periods visible before current date and earlier fiscal end,V2 build and dictionary
+prior_known,V2,prior_known,int64,0,Unique prior periods with unique matured supplied annual matches passing main,V2 build and dictionary
+prior_open,V2,prior_open,int64,0,Prior count less prior known. Includes exclusions and uncertain links,V2 build and dictionary
+prior_last_date,V2,prior_last_date,object,3070,P1 latest prior maturity date,V2 build and dictionary
+prior_delay,V2,prior_delay,float64,3070,Average prior qualifying ordinary delay in days,V2 build and dictionary
+prior_last,V2,prior_last,float64,3070,Most recent qualifying proxy by notice chronology,V2 build and dictionary
+T_P1,V2,T_P1,float64,3070,Prior release P1 provisional historical rate,V2 build and dictionary
+T_lag,V2,T_lag,float64,4590,Same calculation omitting last qualifying prior notice,V2 build and dictionary
+science__ff12,V2,ff12,object,0,Supplied industry group for descriptive models only,V2 build and dictionary
+word_count,V2,word_count,float64,24,Supplied notice narrative tokens,V2 build and dictionary
+science__PART2_A_CHECK,V2,PART2_A_CHECK,int64,0,Supplied NT form response PART2_A,V2 build and dictionary
+science__PART2_B_CHECK,V2,PART2_B_CHECK,int64,0,Supplied NT form response PART2_B,V2 build and dictionary
+science__PART2_C_CHECK,V2,PART2_C_CHECK,int64,0,Supplied NT form response PART2_C,V2 build and dictionary
+science__PART4_3_CHECK,V2,PART4_3_CHECK,int64,0,Supplied NT form response PART4_3,V2 build and dictionary
+science__nt_count,V2,nt_count,int64,0,Stored historical count with unresolved chronology,V2 build and dictionary
+C,V2,C,float64,2702,"Mean C1 through C5, strict missing rule",V2 build and dictionary
+I,V2,I,float64,24,Mean I1 through I5,V2 build and dictionary
+severity,V2,severity,int64,0,Any inherited severity dictionary match. Separate binary covariate,V2 build and dictionary
+template,V2,template,int64,0,Inherited boilerplate dictionary match,V2 build and dictionary
+state,V2,state,object,0,P1 internal alignment evidence state,V2 build and dictionary
+text_sha,V2,text_sha,object,0,SHA-256 of input text,V2 build and dictionary
+aligned,V2,aligned,object,2459,Candidate SEC period and notice day agree,V2 build and dictionary
+original_accession,V2,original_accession,object,2530,Candidate annual accession,V2 build and dictionary
+original_form,V2,original_form,object,2530,SEC annual candidate type,V2 build and dictionary
+annual_amendments,V2,annual_amendments,float64,2459,Metadata annual amendment count,V2 build and dictionary
+prior_periods,V2,prior_periods,int64,0,Distinct visible earlier NT annual periods,V2 build and dictionary
+prior_duplicate_periods,V2,prior_duplicate_periods,int64,0,Visible earlier periods with multiple records,V2 build and dictionary
+prior_unique_observed,V2,prior_unique_observed,int64,0,Date-mature unique annual matches before screens,V2 build and dictionary
+ordinary_n,V2,ordinary_n,int64,0,Supported prior originals before extension conditions,V2 build and dictionary
+ordinary_success,V2,ordinary_success,int64,0,Prior original on or before modeled ordinary date,V2 build and dictionary
+prior_n,V2,prior_n,int64,0,Eligible unique earlier matured extension opportunities,V2 build and dictionary
+prior_success,V2,prior_success,int64,0,Eligible prior originals by rolled conditional end,V2 build and dictionary
+prior_failure,V2,prior_failure,int64,0,Eligible prior originals after rolled conditional end,V2 build and dictionary
+prior_missing,V2,prior_missing,int64,0,Prior periods less eligible opportunities including exclusions,V2 build and dictionary
+prior_immature,V2,prior_immature,int64,0,"Earlier periods without a match date strictly before origin, may overlap exclusions",V2 build and dictionary
+prior_latest,V2,prior_latest,object,3071,Latest prior outcome date used in T,V2 build and dictionary
+prior_mean_days,V2,prior_mean_days,float64,3071,Mean ordinary delay among prior opportunities,V2 build and dictionary
+prior_last_fail,V2,prior_last_fail,float64,3071,Proxy failure on latest eligible prior notice,V2 build and dictionary
+TIMELINESS_OLD,V2,TIMELINESS_OLD,float64,1,1 minus capped visible prior periods divided by three. Legacy shape with as-of inputs,V2 build and dictionary
+TIMELINESS_NEW,V2,TIMELINESS_NEW,float64,3071,prior_success divided by prior_n if positive,V2 build and dictionary
+T_VERIFIED,V2,T_VERIFIED,float64,7460,Reviewed extension rate unavailable,V2 build and dictionary
+T_COMMITMENT,V2,T_COMMITMENT,float64,7460,Independently reviewed voluntary promise rate unavailable,V2 build and dictionary
+verified_n,V2,verified_n,int64,0,Signed historical extension opportunities,V2 build and dictionary
+commitment_n,V2,commitment_n,int64,0,Signed promise opportunities,V2 build and dictionary
+overlap_n,V2,overlap_n,int64,0,Eligible conditional periods also present on ordinary clock,V2 build and dictionary
+history_state,V2,history_state,object,0,As-of coverage category,V2 build and dictionary
+T_ORDINARY,V2,T_ORDINARY,float64,2686,ordinary_success divided by ordinary_n,V2 build and dictionary
+n_1,V2,n_1,int64,0,Eligible opportunities in trailing 1 calendar years by prior notice,V2 build and dictionary
+wins_1,V2,wins_1,int64,0,Successes in trailing 1 calendar years by prior notice,V2 build and dictionary
+T_1,V2,T_1,float64,5586,Success rate in trailing 1 calendar years by prior notice,V2 build and dictionary
+n_3,V2,n_3,int64,0,Eligible opportunities in trailing 3 calendar years by prior notice,V2 build and dictionary
+wins_3,V2,wins_3,int64,0,Successes in trailing 3 calendar years by prior notice,V2 build and dictionary
+T_3,V2,T_3,float64,3876,Success rate in trailing 3 calendar years by prior notice,V2 build and dictionary
+n_5,V2,n_5,int64,0,Eligible opportunities in trailing 5 calendar years by prior notice,V2 build and dictionary
+wins_5,V2,wins_5,int64,0,Successes in trailing 5 calendar years by prior notice,V2 build and dictionary
+T_5,V2,T_5,float64,3510,Success rate in trailing 5 calendar years by prior notice,V2 build and dictionary
+decay_n_eff,V2,decay_n_eff,float64,0,Kish effective size from half-life weights,V2 build and dictionary
+T_decay,V2,T_decay,float64,3071,1095-day half-life weighted success by earlier notice age,V2 build and dictionary
+T_V2,V2,T_V2,float64,2591,Earlier V2 nominal 15-day historical rate,V2 build and dictionary
+TIMELINESS_ARCHIVE,V2,TIMELINESS_ARCHIVE,float64,0,1 minus clipped stored nt_count less one divided by three,V2 build and dictionary
+T,V2,T,float64,3071,Alias of TIMELINESS_NEW,V2 build and dictionary
+science__year,V2,year,int64,0,Calendar year of notice,V2 build and dictionary
+month,V2,month,int64,0,Calendar filing month,V2 build and dictionary
+words,V2,words,float64,24,Natural log of one plus supplied narrative word count,V2 build and dictionary
+complete,V2,complete,bool,0,Passes main outcome screen and matched raw component requirements,V2 build and dictionary
+has_history,V2,has_history,bool,0,At least one prior eligible opportunity,V2 build and dictionary
+validated,V2,validated,bool,0,Independently validated measurement flag,V2 build and dictionary
+T_change,V2,T_change,float64,3071,New minus as-of legacy T,V2 build and dictionary
+missing_C,V2,missing_C,bool,0,C unavailable,V2 build and dictionary
+missing_I,V2,missing_I,bool,0,I unavailable,V2 build and dictionary
+missing_T,V2,missing_T,bool,0,T unavailable,V2 build and dictionary
+score_source,V2,score_source,object,0,Component provenance,V2 build and dictionary
+M0,V2,M0,float64,7460,Baseline has no numeric score,V2 build and dictionary
+M1,V2,M1,float64,4747,Retrospective MinMax mean of normalized CTI,V2 build and dictionary
+C_norm,V2,C_norm,float64,2702,C normalized on complete retrospective reference,V2 build and dictionary
+T_norm,V2,T_norm,float64,3071,T normalized on complete retrospective reference,V2 build and dictionary
+I_norm,V2,I_norm,float64,24,I normalized on complete retrospective reference,V2 build and dictionary
+M2,V2,M2,float64,2702,Retrospective MinMax mean of normalized CI,V2 build and dictionary
+M3,V2,M3,float64,3088,Retrospective MinMax mean of normalized TI,V2 build and dictionary
+M4,V2,M4,float64,4747,Retrospective MinMax mean of normalized CT,V2 build and dictionary
+M5,V2,M5,float64,2702,Retrospective MinMax mean of normalized C,V2 build and dictionary
+M6,V2,M6,float64,3071,Retrospective MinMax mean of normalized T,V2 build and dictionary
+M7,V2,M7,float64,24,Retrospective MinMax mean of normalized I,V2 build and dictionary
+TRUST_SCORE_OLD,V2,TRUST_SCORE_OLD,float64,2702,As-of count penalty in an equal-weight P1 composite,V2 build and dictionary
+T_old_norm,V2,T_old_norm,float64,1,Legacy as-of T scaled to matched retrospective bounds,V2 build and dictionary
+TRUST_ARCHIVE_CONTROL,V2,TRUST_ARCHIVE_CONTROL,float64,2702,"Stored count in equal-weight P1 composite, retrospective only",V2 build and dictionary
+TRUST_V2_CONTROL,V2,TRUST_V2_CONTROL,float64,4408,Earlier nominal reliability with fixed P1 language,V2 build and dictionary
+TRUST_SCORE_NEW,V2,TRUST_SCORE_NEW,float64,4747,Reconstructed equal-weight M1,V2 build and dictionary
+score_change,V2,score_change,float64,4747,Reconstructed minus as-of legacy score,V2 build and dictionary
+matched_split,V2,matched_split,object,0,Final chronological matched assignment,V2 build and dictionary
+narrative_clean,V2,narrative_clean,object,24,"Annual narrative, training TF-IDF vocabulary only",V2 build and dictionary
+dup_period,V2,dup_period,bool,0,dup period,V2 build and dictionary
+dup_actual,V2,dup_actual,bool,0,dup actual,V2 build and dictionary
+dup_notice,V2,dup_notice,bool,0,dup notice,V2 build and dictionary
+dup_acc,V2,dup_acc,bool,0,dup acc,V2 build and dictionary
+multi_cik,V2,multi_cik,bool,0,multi cik,V2 build and dictionary
+multi_firm,V2,multi_firm,bool,0,multi firm,V2 build and dictionary
+class_6,V2,class_6,object,0,A/B signed C/D provisional success/failure E insufficient F unresolved follow-up,V2 build and dictionary
+rule_id,V2,rule_id,object,0,rule id,V2 build and dictionary
+strict_screen,V2,strict_screen,bool,0,Aligned unique identity and date sensitivity,V2 build and dictionary
+schedule_basis,V2,schedule_basis,object,0,schedule basis,V2 build and dictionary
+end_of_followup,V2,end_of_followup,float64,7460,No verified observation cutoff,V2 build and dictionary
+annual_class,V2,annual_class,object,0,annual class,V2 build and dictionary
+source_financial_period,V2,source_financial_period,object,0,Supplied linked date only,V2 build and dictionary
+safe_prior,V2,safe_prior,bool,0,Historical screening before SEC disagreement filter,V2 build and dictionary
+T0,V2,T0,float64,0,"Stored count proxy, quarantined",V2 build and dictionary
+T1,V2,T1,float64,1,Prior distinct NT count penalty,V2 build and dictionary
+T2,V2,T2,float64,3071,Proportion of usable prior periods meeting provisional end,V2 build and dictionary
+T4,V2,T4,float64,3071,Success weighted by notice age,V2 build and dictionary
+C_PRIMARY,V2,C_PRIMARY,float64,2702,C PRIMARY,V2 build and dictionary
+I_PRIMARY,V2,I_PRIMARY,float64,24,I PRIMARY,V2 build and dictionary
+T6,V2,T6,float64,7460,Signed ordinary compliance,V2 build and dictionary
+T7,V2,T7,float64,7460,Signed extension compliance,V2 build and dictionary
+T8,V2,T8,float64,7460,Signed fulfillment,V2 build and dictionary
+T5,V2,T5,float64,3071,Mean exponential excess-day discount,V2 build and dictionary
+T_asof,V2,T_asof,float64,3071,No retrospective SEC disagreement filter,V2 build and dictionary
+C_context,V2,C_context,float64,2702,Six factual context flags,V2 build and dictionary
+I_context,V2,I_context,float64,24,Six acknowledgment and response flags,V2 build and dictionary
+I_four,V2,I_four,float64,24,I without I5,V2 build and dictionary
+C_app,V2,C_app,float64,2701,P1 applicability sensitivity,V2 build and dictionary
+complexity,V2,complexity,float64,24,Comma semicolon and colon count per 100 words,V2 build and dictionary
+T3,V2,T3,float64,3071,Beta posterior mean,V2 build and dictionary
+weak,V2,weak,float64,3071,Half prior concentration,V2 build and dictionary
+strong,V2,strong,float64,3071,Twice prior concentration,V2 build and dictionary
+lower,V2,lower,float64,3071,Conditional posterior 2.5% endpoint,V2 build and dictionary
+upper,V2,upper,float64,3071,Conditional posterior 97.5% endpoint,V2 build and dictionary
+TS_A,V2,TS_A,float64,5177,Arithmetic,V2 build and dictionary
+TS_B,V2,TS_B,float64,5177,Smoothed T,V2 build and dictionary
+TS_C,V2,TS_C,float64,5177,Geometric,V2 build and dictionary
+TS_D,V2,TS_D,float64,5177,Harmonic,V2 build and dictionary
+TS_E,V2,TS_E,float64,5177,Midrank,V2 build and dictionary
+TS_F,V2,TS_F,float64,5177,Lower endpoint T,V2 build and dictionary
+TS_G,V2,TS_G,float64,5177,Minimum,V2 build and dictionary
+TS_PRIMARY,V2,TS_PRIMARY,float64,4747,TS PRIMARY,V2 build and dictionary
+support,V2,support,object,0,N band,V2 build and dictionary
+rubric__text_sha,P1 checks,text_sha,object,0,text sha,submission language rules
+rubric__C1,P1 checks,C1,object,24,C1,submission language rules
+rubric__C2,P1 checks,C2,object,24,C2,submission language rules
+rubric__C3,P1 checks,C3,object,24,C3,submission language rules
+rubric__C4,P1 checks,C4,object,2702,C4,submission language rules
+rubric__C5,P1 checks,C5,object,24,C5,submission language rules
+rubric__I1,P1 checks,I1,object,24,I1,submission language rules
+rubric__I2,P1 checks,I2,object,24,I2,submission language rules
+rubric__I3,P1 checks,I3,object,24,I3,submission language rules
+rubric__I4,P1 checks,I4,object,24,I4,submission language rules
+rubric__I5,P1 checks,I5,object,24,I5,submission language rules
+rubric__C,P1 checks,C,object,2702,C,submission language rules
+rubric__I,P1 checks,I,object,24,I,submission language rules
+rubric__A1,P1 checks,A1,object,2701,A1,submission language rules
+rubric__state,P1 checks,state,object,0,state,submission language rules
+rubric__conflict,P1 checks,conflict,object,0,conflict,submission language rules
+rubric__plan,P1 checks,plan,object,0,plan,submission language rules
+rubric__conditional,P1 checks,conditional,object,0,conditional,submission language rules
+rubric__denial,P1 checks,denial,object,0,denial,submission language rules
+rubric__severity,P1 checks,severity,object,0,severity,submission language rules
+rubric__template,P1 checks,template,object,0,template,submission language rules
+rubric__flag_actor,P1 checks,flag_actor,object,0,flag actor,submission language rules
+rubric__flag_assigned_repair,P1 checks,flag_assigned_repair,object,0,flag assigned repair,submission language rules
+rubric__flag_causal_issue,P1 checks,flag_causal_issue,object,0,flag causal issue,submission language rules
+rubric__flag_cause_consequence,P1 checks,flag_cause_consequence,object,0,flag cause consequence,submission language rules
+rubric__flag_checkable,P1 checks,flag_checkable,object,0,flag checkable,submission language rules
+rubric__flag_checkpoint,P1 checks,flag_checkpoint,object,0,flag checkpoint,submission language rules
+rubric__flag_claim,P1 checks,flag_claim,object,0,flag claim,submission language rules
+rubric__flag_claim_object,P1 checks,flag_claim_object,object,0,flag claim object,submission language rules
+rubric__flag_claim_subject,P1 checks,flag_claim_subject,object,0,flag claim subject,submission language rules
+rubric__flag_condition_object,P1 checks,flag_condition_object,object,0,flag condition object,submission language rules
+rubric__flag_conditional_path,P1 checks,flag_conditional_path,object,0,flag conditional path,submission language rules
+rubric__flag_consistent_target,P1 checks,flag_consistent_target,object,0,flag consistent target,submission language rules
+rubric__flag_dependency,P1 checks,flag_dependency,object,0,flag dependency,submission language rules
+rubric__flag_detail_anchor,P1 checks,flag_detail_anchor,object,0,flag detail anchor,submission language rules
+rubric__flag_horizon,P1 checks,flag_horizon,object,0,flag horizon,submission language rules
+rubric__flag_issue,P1 checks,flag_issue,object,0,flag issue,submission language rules
+rubric__flag_limit,P1 checks,flag_limit,object,0,flag limit,submission language rules
+rubric__flag_linked_pair,P1 checks,flag_linked_pair,object,0,flag linked pair,submission language rules
+rubric__flag_open,P1 checks,flag_open,object,0,flag open,submission language rules
+rubric__flag_ordered_work,P1 checks,flag_ordered_work,object,0,flag ordered work,submission language rules
+rubric__flag_owner_act,P1 checks,flag_owner_act,object,0,flag owner act,submission language rules
+rubric__flag_owner_object,P1 checks,flag_owner_object,object,0,flag owner object,submission language rules
+rubric__flag_progress,P1 checks,flag_progress,object,0,flag progress,submission language rules
+rubric__flag_quantified_issue,P1 checks,flag_quantified_issue,object,0,flag quantified issue,submission language rules
+rubric__flag_remaining_step,P1 checks,flag_remaining_step,object,0,flag remaining step,submission language rules
+rubric__flag_repair_object,P1 checks,flag_repair_object,object,0,flag repair object,submission language rules
+rubric__flag_repair_status,P1 checks,flag_repair_status,object,0,flag repair status,submission language rules
+rubric__flag_response,P1 checks,flag_response,object,0,flag response,submission language rules
+rubric__flag_responsible_stage,P1 checks,flag_responsible_stage,object,0,flag responsible stage,submission language rules
+rubric__flag_same_actor,P1 checks,flag_same_actor,object,0,flag same actor,submission language rules
+rubric__flag_specific_cause,P1 checks,flag_specific_cause,object,0,flag specific cause,submission language rules
+rubric__flag_specific_issue,P1 checks,flag_specific_issue,object,0,flag specific issue,submission language rules
+rubric__flag_stage_object,P1 checks,flag_stage_object,object,0,flag stage object,submission language rules
+rubric__flag_testable_time,P1 checks,flag_testable_time,object,0,flag testable time,submission language rules
+Y1,master.py,Y1,float64,67,Y1,see data guide and named construction
+Y2,master.py,Y2,float64,67,Y2,see data guide and named construction
+Y3,master.py,Y3,float64,67,Y3,see data guide and named construction
+Y4,master.py,Y4,float64,67,Y4,see data guide and named construction
+Y5,master.py,Y5,float64,67,Y5,see data guide and named construction
+Y6,master.py,Y6,float64,67,Y6,see data guide and named construction
+severe_q3_proxy,master.py,severe_q3_proxy,float64,67,severe q3 proxy,see data guide and named construction
+extreme30,master.py,extreme30,float64,67,extreme30,see data guide and named construction
+Y7,master.py,Y7,int64,0,Y7,see data guide and named construction
+Y8,master.py,Y8,float64,7460,Y8,see data guide and named construction
+Y9,master.py,Y9,float64,7460,Y9,see data guide and named construction
+development_gt_50,master.py,development_gt_50,bool,0,development gt 50,see data guide and named construction
+development_gt_75,master.py,development_gt_75,bool,0,development gt 75,see data guide and named construction
+flag__annual,master.py,annual,bool,0,annual,see data guide and named construction
+flag__in_period,master.py,in_period,bool,0,in period,see data guide and named construction
+flag__undisclosed,master.py,undisclosed,bool,0,undisclosed,see data guide and named construction
+flag__transition,master.py,transition,bool,0,transition,see data guide and named construction
+flag__no_cusip,master.py,no_cusip,bool,0,no cusip,see data guide and named construction
+flag__finance_sic,master.py,finance_sic,bool,0,finance sic,see data guide and named construction
+flag__missing_sic,master.py,missing_sic,bool,0,missing sic,see data guide and named construction
+flag__duplicate_year,master.py,duplicate_year,bool,0,duplicate year,see data guide and named construction
+flag__changed_security,master.py,changed_security,bool,0,changed security,see data guide and named construction
+flag__changed_name,master.py,changed_name,bool,0,changed name,see data guide and named construction
+flag__shared_cusip,master.py,shared_cusip,bool,0,shared cusip,see data guide and named construction
+flag__archive,master.py,archive,bool,0,archive,see data guide and named construction
+flag__professor,master.py,professor,bool,0,professor,see data guide and named construction
+flag__six,master.py,six,bool,0,six,see data guide and named construction
+flag__mapped_industry,master.py,mapped_industry,bool,0,mapped industry,see data guide and named construction
+flag__prof_sic,master.py,prof_sic,bool,0,prof sic,see data guide and named construction
+flag__prof_without_finance,master.py,prof_without_finance,bool,0,prof without finance,see data guide and named construction
+flag__strict_prof,master.py,strict_prof,bool,0,strict prof,see data guide and named construction
+flag__screened,master.py,screened,bool,0,screened,see data guide and named construction
+flag__matched,master.py,matched,bool,0,matched,see data guide and named construction
+flag__development,master.py,development,bool,0,development,see data guide and named construction
+flag__evaluation,master.py,evaluation,bool,0,evaluation,see data guide and named construction
+flag__prof_exclusions,master.py,prof_exclusions,object,7266,prof exclusions,see data guide and named construction
+flag__archive_mismatches,master.py,archive_mismatches,float64,67,archive mismatches,see data guide and named construction
+flag__archive_row,master.py,archive_row,float64,67,archive row,see data guide and named construction
+ff12_original,master.py,ff12_original,object,0,ff12 original,see data guide and named construction
+ff12_candidate,master.py,ff12_candidate,object,34,ff12 candidate,see data guide and named construction
+ff12_verified,master.py,ff12_verified,float64,7460,ff12 verified,see data guide and named construction
+ff12_missing,master.py,ff12_missing,bool,0,ff12 missing,see data guide and named construction
+ff12_mapping_source,master.py,ff12_mapping_source,object,0,ff12 mapping source,see data guide and named construction
+rd2at_W_all,master.py,rd2at_W_all,float64,67,rd2at W all,see data guide and named construction
+rd2at_before_drop,master.py,rd2at_before_drop,float64,261,rd2at before drop,see data guide and named construction
+rd2at_W_complete,master.py,rd2at_W_complete,float64,261,rd2at W complete,see data guide and named construction
+tobQ_W_all,master.py,tobQ_W_all,float64,210,tobQ W all,see data guide and named construction
+tobQ_before_drop,master.py,tobQ_before_drop,float64,261,tobQ before drop,see data guide and named construction
+tobQ_W_complete,master.py,tobQ_W_complete,float64,261,tobQ W complete,see data guide and named construction
+leverage2at_W_all,master.py,leverage2at_W_all,float64,71,leverage2at W all,see data guide and named construction
+leverage2at_before_drop,master.py,leverage2at_before_drop,float64,261,leverage2at before drop,see data guide and named construction
+leverage2at_W_complete,master.py,leverage2at_W_complete,float64,261,leverage2at W complete,see data guide and named construction
+Cash2at_W_all,master.py,Cash2at_W_all,float64,67,Cash2at W all,see data guide and named construction
+Cash2at_before_drop,master.py,Cash2at_before_drop,float64,261,Cash2at before drop,see data guide and named construction
+Cash2at_W_complete,master.py,Cash2at_W_complete,float64,261,Cash2at W complete,see data guide and named construction
+capx2at_W_all,master.py,capx2at_W_all,float64,116,capx2at W all,see data guide and named construction
+capx2at_before_drop,master.py,capx2at_before_drop,float64,261,capx2at before drop,see data guide and named construction
+capx2at_W_complete,master.py,capx2at_W_complete,float64,261,capx2at W complete,see data guide and named construction
+ROA1_W_all,master.py,ROA1_W_all,float64,83,ROA1 W all,see data guide and named construction
+ROA1_before_drop,master.py,ROA1_before_drop,float64,261,ROA1 before drop,see data guide and named construction
+ROA1_W_complete,master.py,ROA1_W_complete,float64,261,ROA1 W complete,see data guide and named construction
+specific_reason,master.py,specific_reason,int32,0,specific reason,see data guide and named construction
+responsible_action,master.py,responsible_action,int32,0,responsible action,see data guide and named construction
+time_signal,master.py,time_signal,int32,0,time signal,see data guide and named construction
+annual_target,master.py,annual_target,int32,0,annual target,see data guide and named construction
+past_reference,master.py,past_reference,int32,0,past reference,see data guide and named construction
+disclosure,master.py,disclosure,float64,2702,disclosure,see data guide and named construction
+prior_text_date,master.py,prior_text_date,object,2571,prior text date,see data guide and named construction
+continuity,master.py,continuity,float64,2571,continuity,see data guide and named construction
+public_candidate_assets,master.py,public_candidate_assets,bool,0,public candidate assets,see data guide and named construction
+public_candidate_net_income,master.py,public_candidate_net_income,bool,0,public candidate net income,see data guide and named construction
+pit_authorized,master.py,pit_authorized,bool,0,pit authorized,see data guide and named construction
+screen_failures,master.py,screen_failures,object,2283,screen failures,see data guide and named construction
+extra_pair_header,master.py,extra_pair_header,bool,0,extra pair header,see data guide and named construction

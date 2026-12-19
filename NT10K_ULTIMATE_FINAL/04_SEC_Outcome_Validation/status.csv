@@ -1,0 +1,10 @@
+historical_status,class_6,n,firms,notice,actual,regime_sensitive
+collapsed_firm_year,C,21,20,8,8,10
+collapsed_firm_year,D,11,11,6,6,0
+collapsed_firm_year,E,11,9,0,0,7
+missing_text,C,9,9,7,7,7
+missing_text,D,12,12,8,8,0
+missing_text,E,3,3,2,2,0
+retained,C,4361,1866,2941,2908,2642
+retained,D,1447,889,1005,993,57
+retained,E,1585,998,1024,998,572

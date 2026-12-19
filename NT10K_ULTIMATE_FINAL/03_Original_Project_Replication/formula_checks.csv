@@ -1,0 +1,26 @@
+field,formula,rows,matching,missing_both,max_abs_error,tolerance
+delay_days,raw DelayDays,7393,7393,0,0.0,1e-09
+long_delay_30d,DelayDays > 30,7393,7393,0,0.0,1e-09
+long_delay,DelayDays > historical median,7393,7393,0,0.0,1e-09
+exceed_ext,DelayDays > historical p75,7393,7393,0,0.0,1e-09
+exceed_ext,"DelayDays > 15 (diagnostic, not legal breach)",7393,5647,0,1.0,1e-09
+ln_delay,"log1p(max(0, DelayDays))",7393,7393,0,8.881784197001252e-16,1e-09
+delay_days_w,clip to full historical p01 and p99,7393,7393,0,0.0,1e-09
+prior_nt,"clip(nt_count - 1, 0, 3)",7393,7393,0,0.0,1e-09
+TIMELINESS,"1 - clip(nt_count - 1, 0, 3) / 3",7393,7393,0,5.551115123125783e-17,1e-09
+first_nt_filer,nt_count == 1,7393,7393,0,0.0,1e-09
+TRANSPARENCY,archived TRANSP_DATE,7393,7393,0,0.0,1e-09
+TRANSPARENCY,03b mean of four stored indicators,7393,1428,0,0.75,1e-09
+INTEGRITY_PART2B,average percentile rank PART2_B_CHECK,7393,7393,0,9.020562075079397e-17,1e-09
+INTEGRITY_NC,one minus average word count percentile rank,7393,7393,0,1.1102230246251565e-16,1e-09
+NARRATIVE_COMPLEXITY,one minus average word count percentile rank,7393,7393,0,1.1102230246251565e-16,1e-09
+INTEGRITY,55/25/10/10 on stored subcomponents,7393,0,0,0.3609630731773299,1e-09
+INTEGRITY,average percentile rank of 55/25/10/10 on stored subcomponents,7393,7365,0,0.0008115785202218451,1e-09
+CREDIBILITY,candidate 1 minus positive LM uncertainty entries per ASCII token,7393,0,0,0.9338563506019208,1e-09
+CREDIBILITY,candidate LM certainty percentile rank,7393,2,0,0.9886379007168944,1e-09
+Trust_Score_EW,"04 minmax(mean(minmax(component))), three components",7393,7393,0,1.1102230246251565e-16,1e-09
+Trust_Score,04 alias of equal-weighted score,7393,7393,0,1.1102230246251565e-16,1e-09
+Trust_Score_EW,unscaled mean of three stored components,7393,0,0,0.04026331214211636,1e-09
+Trust_Score_4comp,04 adds CONSISTENCY_TFIDF,7393,7393,0,2.220446049250313e-16,1e-09
+Trust_Score_PCA,"04 standardized PC1, sign selected using delay",7393,7393,0,2.3869795029440866e-15,1e-09
+Severity_Index,"05 circular severity, diagnostic only",7393,7393,0,2.220446049250313e-16,1e-09

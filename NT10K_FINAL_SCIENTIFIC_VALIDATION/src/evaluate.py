@@ -9,7 +9,7 @@ def threshold(y,p):
 def decision(y,p,cut):
     a=p>=cut
     tn,fp,fn,tp=sk.confusion_matrix(y,a,labels=[0,1]).ravel()
-    return dict(threshold=cut,tn=tn,fp=fp,fn=fn,tp=tp,recall=tp/(tp+fn),specificity=tn/(tn+fp),precision=rate(tp,tp+fp),accuracy=np.mean(y==a),balanced_accuracy=sk.balanced_accuracy_score(y,a),mcc=sk.matthews_corrcoef(y,a),f1=sk.f1_score(y,a))
+    return dict(classification_metrics_threshold=cut,tn=tn,fp=fp,fn=fn,tp=tp,recall=tp/(tp+fn),specificity=tn/(tn+fp),precision=rate(tp,tp+fp),accuracy=np.mean(y==a),balanced_accuracy=sk.balanced_accuracy_score(y,a),mcc=sk.matthews_corrcoef(y,a),f1=sk.f1_score(y,a))
 def budget(y,p,f):
     n=len(p)*f;v=np.sort(p)[-int(np.ceil(n))]
     hits=y[p>v].sum()+y[p==v].mean()*(n-(p>v).sum())
@@ -42,6 +42,7 @@ def run():
                 new.append(dict(orig,model=name,scope=scope,algorithm='Ridge',meta_train=tr.sum(),**dict(evaluate(v.y,p),intercept=v1,slope=v2)))
     raw=pd.concat([raw,*extra],ignore_index=True)
     m=pd.concat([m,pd.DataFrame(new)],ignore_index=True)
+    m['classification_metrics_threshold']=0.5
     val=m[m.origin<2020].copy()
     for f in ['npv','captured_per_100','top_decile_recall']:val.drop(columns=f,inplace=True)
     put(val,'validation',10)
@@ -55,12 +56,12 @@ def run():
         y=t.y.values;p=t.p.values
         require(dev.mature.max()<'2019-12-25' and fingerprint(t)==res.at[name,'test_hash'],'identity')
         cut=threshold(dev.y.values,dev.p.values)
-        res.at[name,'threshold']=cut
+        res.at[name,'development_selected_threshold']=cut
         res.at[name,'mcc']=sk.matthews_corrcoef(y,p>=.5)
         res.at[name,'npv']=rate(res.at[name,'tn'],res.at[name,'tn']+res.at[name,'fn'])
         res.at[name,'period']='2020–24'
         res.at[name,'prediction_id']=hashlib.sha256(p.tobytes()).hexdigest()[:18]
-        for label,c in [('default',.5),('development',cut)]:decs.append(dict(model=name,policy=label,**decision(y,p,c)))
+        for label,c in [('default',.5),('development',cut)]:decs.append(dict(model=name,policy=label,development_selected_threshold=cut,**decision(y,p,c)))
         for f in [5,10,20]:
             pp,rc=budget(y,p,f/100)
             res.at[name,f'ppv_{f}']=pp

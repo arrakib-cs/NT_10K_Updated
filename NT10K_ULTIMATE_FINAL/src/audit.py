@@ -1,0 +1,45 @@
+from .common import *
+def scientific():
+    v=read(ROOT/'output/study/private/vintage_review.csv')
+    g=read(V/'Final_Analysis_Dataset.csv')
+    e=v.merge(g[g.accession.ne('')][['cik','accession',KEY,'report_period','notice_date','main','complete','matched_split']],on=['cik','accession'],validate='m:1')
+    e['on_clock']=(e.notice_period==e.report_period)&(e.notice_filed==e.notice_date)&(e.selected_filed<e.notice_date)&(e.selected_filed!='')&(e.period_end<e.report_period)&e.unit.eq('USD')&e.prior_year.eq('True')&e.amended.eq('False')&e.revision.eq('False')&e.selected_form.eq('10-K')&e.selected_accession.eq(e.original_accession)
+    e['authorized']=False
+    save(e,'PIT_candidates')
+    save(e.groupby(['main','complete','matched_split','field','on_clock','authorized']).agg(rows=(KEY,'size'),notices=(KEY,'nunique'),issuers=('cik','nunique')).reset_index(),'prior_public_facts',5)
+    p=e[e.on_clock].pivot(index=KEY,columns='field',values='value').apply(num)
+    save([dict(linked_notices=e[KEY].nunique(),aligned_pairs=p.dropna().shape[0],nonpositive_assets=(p.assets<=0).sum(),eligible_controls=0,basis='Public XBRL candidates. Mapping, unit scale, original version and denominator require independent review')],'financial_gate',5)
+    g=panel()
+    a=csv(PROF);c=csv(D/'car_data.csv')
+    h=a.merge(c,on=['gvkey','year'],validate='1:1')
+    versions=[]
+    for k in 'Trust_Score_EW CREDIBILITY TIMELINESS INTEGRITY CONSISTENCY TRANSPARENCY'.split():
+        x=h[k+'_x'];y=h[k+'_y'];versions.append(dict(field=k,n=len(x),equal_or_both_missing=np.isclose(x,y,rtol=1e-8,atol=1e-8,equal_nan=True).sum(),correlation=x.corr(y)))
+    save(versions,'car_versions',14)
+    for k in ['formula_checks','table_check_summary','script10_historical_metrics']:
+        t=csv(H/(k+'.csv'));print(k,t.columns.tolist()[:9])
+        if k=='formula_checks':save(t,k,3)
+    lm=csv(ROOT/'data/dictionaries/LM_MasterDictionary.csv')
+    save([dict(category=k,dictionary_rows=len(lm),positive_entry=lm[k].gt(0).sum(),negative_entry=lm[k].lt(0).sum(),list_hash=hashlib.sha256(compact(sorted(lm.loc[lm[k]>0,'Word'])).encode()).hexdigest()) for k in 'Negative Positive Uncertainty Litigious Strong_Modal Weak_Modal Constraining'.split()],'lexicon',7)
+    s=g[g.complete]
+    save([dict(scope=label,n=len(d),firms=d.gvkey.nunique(),nominal=d.old.sum(),rolled=d.late.sum(),change=(d.old!=d.late).sum(),schedule=(d.old!=d.inferred_late).sum(),unknown=d.class_6.eq('E').sum(),signed=d.extension_miss.count()) for label,d in [('all',g),('archive',g[g.historical_status=='retained']),('screen',g[g.main]),('complete',s),('historical complete',g[g[KEY].isin(read(P/'identity_ledger.csv').query("professor=='True'")[KEY])])]],'label_counts',4)
+    save(g.groupby(['historical_status','class_6'],dropna=False).agg(n=(KEY,'size'),firms=('gvkey','nunique'),notice=('accession','count'),actual=('original_accession','count'),regime_sensitive=('regime_sensitive','sum')).reset_index(),'status',4)
+    save(g.groupby('state').agg(n=(KEY,'size'),C=('C','count'),I=('I','count'),history=('T','count'),screen=('main','sum'),matched=('complete','sum')).reset_index(),'applicability_flow',7)
+    save(s.groupby(['prior_n']).agg(n=(KEY,'size'),issuers=('gvkey','nunique'),ceiling=('T',lambda x:x.eq(1).sum()),wins=('prior_success','sum'),weighted_support=('decay_n_eff','mean'),posterior_width=('upper','mean')).reset_index().drop(columns='posterior_width'),'prior_support',6)
+    docs=read(ROOT/'output/submission/private/spans.csv')
+    text=g.set_index(KEY).narrative_clean.fillna('').to_dict()
+    assert all(text[k][int(a):int(b)]==q for k,_,a,b,q,_ in docs.itertuples(index=False,name=None))
+    save(docs.groupby(['flag','active']).agg(spans=(KEY,'size'),cases=(KEY,'nunique')).reset_index(),'span_check',8)
+    g0=read(P/'identity_ledger.csv')
+    save(pd.crosstab(g0.professor,g0.mapped_industry).rename(columns={'True':'six_plus_sic','False':'outside'}).reset_index(),'sample_intersection',3)
+    m=tab('models',10);p=tab('pairs',12)
+    q=p[(p.scope=='T2')&(p.algorithm=='Ridge')&p.component.isin(list('CTI')+['CTI'])]
+    save(q,'ridge_edges',15)
+    save(m[(m.scope=='T2')&(m.algorithm=='Ridge')],'ridge_grid',12)
+    save(m[m.scope.isin(['B0','B1','B3','B4','B5','B5T','cold','missing','available','seen','unseen','novel','weighted','cal','stack','choice','strict','group','no_prior'])],'comparators',12)
+    save([dict(reference=k,decision='retained. fixed choices',n=len(v),model_fingerprints=v.prediction_id.nunique(),cohorts=v.test_hash.nunique()) for k,v in m.groupby('scope')],'model_inventory',12)
+    save(csv(ROOT/'docs/literature_comparison.csv'),'literature',18)
+    print(load('label_counts').to_string(index=False),load('financial_gate').to_string(index=False))
+    print(load('car_versions'),load('sample_intersection'))
+    print(load('ridge_edges').groupby(['family','metric']).size())
+if __name__=='__main__':scientific()

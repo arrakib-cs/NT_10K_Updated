@@ -1,0 +1,24 @@
+workbook,sheet,rows,columns
+ALL_ML_RESULTS.xlsx,All estimates,500,49
+ALL_ML_RESULTS.xlsx,Decisions,1000,15
+ALL_ML_RESULTS.xlsx,Legacy replay,505,21
+All_Trust_Score_Alternatives.xlsx,Alternatives,13,49
+Calibration_Results.xlsx,Calibration,500,8
+Calibration_Results.xlsx,Decisions,1000,15
+Cold_Start_Prediction.xlsx,Without history,4,49
+Cold_Start_Prediction.xlsx,Missing flags,8,49
+Cold_Start_Prediction.xlsx,Available cases,8,49
+Individual_Component_Results.xlsx,Single components,182,49
+M0_M7_Composite_Ablations.xlsx,Composite,228,49
+M0_M7_Separate_Feature_Ablations.xlsx,Separate_Feature,168,49
+ML_Model_Benchmark.xlsx,Baseline selection,16,52
+ML_Model_Benchmark.xlsx,Information sets,12,49
+ML_Model_Benchmark.xlsx,Ridge main,16,49
+ML_Model_Benchmark.xlsx,Model extensions,16,49
+NT10K_ALL_FINAL_RESULTS.xlsx,Ridge main,16,49
+NT10K_ALL_FINAL_RESULTS.xlsx,Information sets,12,49
+NT10K_ALL_FINAL_RESULTS.xlsx,Baseline selection,16,52
+Old_vs_New_Timeliness.xlsx,Matched versions,136,49
+Old_vs_New_Timeliness.xlsx,Alternative windows,9,49
+Old_vs_New_Trust_Score.xlsx,Matched versions,136,49
+Temporal_Validation_Results.xlsx,Development,1460,36

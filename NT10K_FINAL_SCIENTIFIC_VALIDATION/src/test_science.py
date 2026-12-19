@@ -70,5 +70,5 @@ def test_no_type_leak():
     assert set(BASE+HIST).isdisjoint({'gvkey','cik','late','old','year','provided_actual_date','T0','TIMELINESS_ARCHIVE','M1','duration'})
 def test_classification_rule():
     p=predictions('fold_predictions');v=p[(p.model=='T2.Ridge.A.M1')&(p.fold<3)]
-    assert np.isclose(threshold(v.y,v.p),tab('models',10).set_index('model').at['T2.Ridge.A.M1','threshold'])
+    assert np.isclose(threshold(v.y,v.p),tab('models',10).set_index('model').at['T2.Ridge.A.M1','development_selected_threshold'])
 

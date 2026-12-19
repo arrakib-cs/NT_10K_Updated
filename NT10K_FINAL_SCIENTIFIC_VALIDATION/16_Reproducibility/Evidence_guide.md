@@ -21,3 +21,10 @@ The training-scaled full V2 restores its binary language components. T_V2 uses o
 ## Development incidents
 
 The cold-start prototype attempted to prepare unused empty historical controls. It now fits only available base fields in that branch. An independent Newton prototype failed and differed slightly from the original tolerance. The final joint resampling uses the original logistic solver and reproduces the no-resample point. The audit also stopped after a learner cache reload rounded XGBoost probabilities. Restoring the native float32 values before conversion to double precision removed the discrepancy without changing test tolerances. The initial test discovery conflicted with the upstream src namespace. A package marker fixed the collision. The final suite records dependency deprecation warnings separately from failures. The supplemental pilot design and its rare-case prevalence screens are provisional. Do not treat a completed software test as evidence of valid human ratings.
+
+## Classification thresholds
+
+Model and selection summaries show the default classification results at 0.5. The development-selected cutoff is a separate reference value. In decisions.csv, policy identifies the decision rule and classification_metrics_threshold gives the actual cutoff applied on that row. A development row uses development_selected_threshold. The two rules can coincide. Compare the same model across both rows using the Decisions sheets in ALL_ML_RESULTS and Calibration_Results. Validation and legacy replay metrics use 0.5.
+
+Classify as positive when predicted probability is at least the applied cutoff. This applies to the confusion matrix, accuracy, balanced accuracy, precision, recall, specificity, F1, MCC and NPV where reported. If no notices are flagged, the model summary records precision as zero and the decision table leaves it undefined. ROC area, PR area, average precision, log loss, Brier score and calibration use probabilities. Review-budget measures follow their own ranking rules.
+

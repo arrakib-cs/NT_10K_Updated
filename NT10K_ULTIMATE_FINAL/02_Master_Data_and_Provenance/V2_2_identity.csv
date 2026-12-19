@@ -1,0 +1,21 @@
+test,count
+dup_period,46
+dup_actual,59
+dup_notice,42
+dup_acc,0
+multi_cik,0
+multi_firm,0
+SEC_disagree,0
+regime_sensitive,3295
+relief_window,88
+notice_early,1438
+strict_screen,3259
+date inversion,1
+missing notice,2459
+missing SEC original,2530
+SEC aligned,4979
+changed as-of history,0
+annual amendment lead,1455
+archive inferred,891
+archive changed nominal to inference,1629
+signed,0

@@ -1,0 +1,4 @@
+sample,n,groups,checks,eligible_groups,returns,status
+pilot,60,60,48,,0,pending independent review
+probability,1588,1588,48,2027.0,0,pending independent review
+rare,86,86,48,2027.0,0,pending independent review

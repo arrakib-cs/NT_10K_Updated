@@ -10,6 +10,8 @@ def run():
     rows=[]
     def sheet(label,d,caption='Exploratory annual notices. All outcome labels are provisional. Blank cells indicate unavailable estimates.'):
         require(len(d)>0,label)
+        if 'accuracy' in d and 'policy' not in d:
+            caption+=' Classification metrics use 0.5. Selected cutoffs are separate.'
         return label,d,caption
     def t(title,k,i,note=''):
         return sheet(title,tab(k,i),note) if note else sheet(title,tab(k,i))
@@ -26,7 +28,7 @@ def run():
     sens=t('Sensitivity','sensitivity',11,'Mundlak terms without mean prefix are deviations. Two-way covariance clusters by issuer and year.')
     issues=t('Issue register','issues',17,'Inherited decisions apply only within their historical scope. Human and data gates remain active.')
     marginal=t('Average contribution','marginal',12,'Equal mean of the four addition paths per component. Pointwise intervals. A negative loss difference favors adding the component.')
-    dec=t('Decisions','decisions',10,'Default versus development threshold. Undefined precision blank. Risk metrics use continuous predictions.')
+    dec=t('Decisions','decisions',10,'Default rows use 0.5. Development rows use the development-selected threshold. Undefined precision blank. Risk metrics use continuous predictions.')
     book('NT10K_ALL_FINAL_RESULTS',main,pairs,flow,support,dist,controls,select,marginal,econ,sens,t('Pearson','pearson',8),t('Partial','partial',8),issues)
     old=chosen('Matched versions',"scope in ['T1','T2','T3','T_V2'] and spec in ['M1','M6']")
     book('Old_vs_New_Timeliness',support,dist,old,t('Stability','stability',5),chosen('Alternative windows',"scope in ['T_1','T_3','T_5']"))
@@ -45,7 +47,7 @@ def run():
     book('Temporal_Validation_Results',t('Rolling folds','folds',10),sheet('Development',v.drop(columns=['train_hash','test_hash'])),t('Tuning','grid',10),t('Ranges','bounds',10))
     book('Cold_Start_Prediction',chosen('Without history',"scope in ['cold','no_prior']"),chosen('Missing flags',"scope=='missing'"),chosen('Available cases',"scope=='available'"),t('Attrition','attrition',2))
     book('Statistical_Comparison_Results',pairs,t('Issuer refits','refit',12),sheet('Paired differences',p),t('Level intervals','intervals',12),t('Year omission','calendar',12))
-    book('Calibration_Results',sheet('Calibration',m[['model','n','prevalence','intercept','slope','threshold','log_loss','brier']]),dec,t('Reliability bins','calibration',10,'Ascending prediction bins. Identical predictions stay together.'))
+    book('Calibration_Results',sheet('Calibration',m[['model','n','prevalence','intercept','slope','development_selected_threshold','log_loss','brier']]),dec,t('Reliability bins','calibration',10,'Ascending prediction bins. Identical predictions stay together.'))
     book('ALL_ECONOMETRIC_RESULTS',econ,sens,t('Market archive','market_replay',11,'Quarantined archival results. No verified market study.'))
     book('Robustness_Results',sens,t('Influence','influence',11),t('Feedback','feedback',11),t('History concentration','coverage',5),t('Matched strata','robustness',8))
     book('Data_Quality_Audit',flow,t('Identity','identity',2),t('Labels','transitions',2),t('Financial gates','finances',2),t('Vintages','vintages',2),t('SEC files','evidence',3),t('New headers','additional',3),t('Evidence links','evidence_link',3),t('Eligibility','candidates',3),t('Annotation','review',9),t('Power','joint_power',9))

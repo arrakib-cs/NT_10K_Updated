@@ -64,49 +64,7 @@ The cold-start prototype attempted to prepare unused empty historical controls. 
     note(0,'COORDINATOR.md',"""Keep this directory private. Preserve the original pilot and return files. Send nothing automatically. Distribute only the assigned pilot ZIP to each authorized independent reviewer. Collect declarations separately. After checking all three signed declarations, put the independent A.csv, B.csv and C.csv sheets in review/pilot/returns. Use the locked interpreter with -B -m NT10K_FINAL_SCIENTIFIC_VALIDATION.src.review_returns --independence-checked to generate private disagreements. Add resolution.csv after adjudication and rerun for adjudicated comparisons. An input hash protects each completed set. Independent C ratings precede disclosure of disagreements. Retain exact notes on adjudicated differences. Confirm reviewer identity and independence manually before computing any statistic. Do not run a legacy release writer over certified results.
 
 Before fielding the reserved sample use pilot prevalence, missingness, group size, sampling weights and multiplicity to recalculate precision and obtain a signed design. For the representative study use inverse-probability weights and resample connected groups. The simple pilot comparator is insufficient for that analysis. Keep the rare supplement separate. Validate signed legal obligations and dated public vintages separately. No ratings or new data files can automatically unlock the analytic gates.""")
-    guide="""# NT 10-K | historical scientific validation
-
-Start with 01 and the manuscript in 15. The master workbook under 13 presents the principal results. Review 02 and 03 for provisional endpoints, 10–12 for prediction and inference, 16 for the evidence guide and 17 for verification. Every evaluation cohort was previously inspected. No legal, independent human or prospective validation is claimed.
-
-For public verification extract verify.py, then run Python with verify.py and the ZIP path. It uses standard-library checks on inventories, nested Office files, grouped loss, Brier and concordance sums, paired differences and test evidence. It cannot authenticate raw data or reconstruct cluster membership. INVENTORY.csv covers all payload files before the inventory. SHA256.json covers the inventory and payload.
-
-For full local reproduction use the authorized project root with the original six releases, processed data, prior private ledgers, source, S1 and SEC caches, locked 64-bit Python 3.12 environment and local PyArrow 18.1.0 dependency as recorded by professor/parquet.lock. Run .\\run_final_scientific_validation.ps1 from that root. The independent audit contains the source overlay under source. Use only an authorized copy of the project. Keep restricted rows and reviewer materials local. Stage hashes permit resumption. The -Rebuild option reruns analytical stages with verified learner checkpoints. Remove no raw files. A live request requires the runtime SEC contact variable only if a planned object is absent. The application does not authorize any larger collection.
-
-The local private directory contains the CSV and Parquet panel, historical support, component values, labels, feature availability, prediction ledger, case evidence links and three independent reader kits for each sample. The audit archive excludes the individual observations. No email was sent.
-"""
-    note(18,'START_HERE.md',guide)
-    members={'START_HERE.md':(guide+'\n').encode(),'verify.py':(F/'src/verify.py').read_bytes()}
-    for folder in dirs[1:]:
-        for f in folder.iterdir():
-            if f.suffix not in ['.csv','.md','.docx','.xlsx','.png','.svg','.txt'] or f.name in ['START_HERE.md','Draft_email.md']:continue
-            members[f.relative_to(F).as_posix()]=f.read_bytes()
-    counter=[]
-    for role in ('PROFESSOR_SUBMISSION','INDEPENDENT_AUDIT'):
-        pool=members.copy()
-        if role.startswith('INDEPENDENT'):
-            with zipfile.ZipFile(ROOT/'NT10K_PROFESSOR_REQUESTED_ANALYSIS.zip') as z:
-                for k in z.namelist():
-                    if k.startswith('09_Reproducibility/source/'):pool[k.split('/',1)[1]]=z.read(k)
-            for f in [F/'__init__.py',*(F/'src').glob('*.py'),F/'src/protocol.md',ROOT/'run_final_scientific_validation.ps1',ROOT/'requirements.txt']:
-                pool['source/'+f.relative_to(ROOT).as_posix()]=f.read_bytes()
-            for folder in ['src','study','phase_next','submission','professor','TRUST_SCORE_V2','tests','audit_tools']:
-                for f in (ROOT/folder).rglob('*.py'):
-                    if 'private' in f.parts or 'cache' in f.parts:continue
-                    key='source/'+f.relative_to(ROOT).as_posix()
-                    if key not in pool:pool[key]=f.read_bytes()
-        check_body({k:b for k,b in pool.items() if not k.endswith(('.docx','.xlsx'))})
-        for k,b in pool.items():
-            if k.endswith(('.docx','.xlsx')):
-                with zipfile.ZipFile(io.BytesIO(b)) as z:check_body({n:z.read(n) for n in z.namelist() if n.endswith('.xml')})
-        inv=pd.DataFrame([dict(file=k,bytes=len(b),sha256=h(b)) for k,b in sorted(pool.items())])
-        pool['INVENTORY.csv']=inv.to_csv(index=False,lineterminator='\n').encode()
-        pool['SHA256.json']=json.dumps({k:h(v) for k,v in sorted(pool.items())},indent=2).encode()
-        dest=ROOT/('NT10K_FINAL_SCIENTIFIC_'+role+'.zip');tmp=V/dest.name
-        normalize(tmp,pool);verify(tmp)
-        if dest.exists() and digest(dest)!=digest(tmp):
-            old=V/'previous'/digest(dest);old.mkdir(exist_ok=True,parents=True)
-            shutil.copyfile(dest,old/dest.name);require(digest(dest)==digest(old/dest.name),'backup')
-        shutil.copyfile(tmp,dest);result=verify(dest);print(result);counter.append(result)
-        inv.to_csv(F/(role+'_inventory.csv'),index=False)
-    save(counter,'Verified_packages',F)
+    # Always use the reporting-only V2 packaging path for this frozen release.
+    from ..reporting.run import run as publish_v2
+    publish_v2()
 if __name__=='__main__':run()

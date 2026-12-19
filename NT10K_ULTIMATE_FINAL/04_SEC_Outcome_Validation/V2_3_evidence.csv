@@ -1,0 +1,9 @@
+role,receipt,aligned,core_match,documents
+annual_amendment,present,False,True,16
+annual_amendment,present,True,True,96
+annual_amendment,quarantine,False,False,1
+notice,present,False,True,62
+notice,present,True,True,323
+notice_amendment,present,True,True,3
+original,present,False,True,52
+original,present,True,True,294

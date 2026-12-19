@@ -1,0 +1,15 @@
+old_state,state,n,main,A1
+conflict,absent,227,134,227
+conflict,observed,49,26,49
+conflict,unknown_conflict,31,18,0
+conflict,unknown_scope,43,37,0
+insufficient,absent,261,211,261
+insufficient,not_applicable_screen,1,1,1
+insufficient,observed,16,10,16
+insufficient,unknown_conflict,21,20,0
+insufficient,unknown_scope,678,579,0
+scorable,absent,3584,2765,3584
+scorable,observed,621,489,621
+scorable,unknown_conflict,127,99,0
+scorable,unknown_scope,1777,1451,0
+unusable,unusable,24,21,0

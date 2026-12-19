@@ -1,0 +1,96 @@
+workbook,worksheet,rows,cells
+NT10K_ALL_FINAL_RESULTS.xlsx,Ridge main,16,784
+NT10K_ALL_FINAL_RESULTS.xlsx,Primary comparisons,50,900
+NT10K_ALL_FINAL_RESULTS.xlsx,Attrition,11,55
+NT10K_ALL_FINAL_RESULTS.xlsx,Prior support,5,55
+NT10K_ALL_FINAL_RESULTS.xlsx,Distribution,108,2592
+NT10K_ALL_FINAL_RESULTS.xlsx,Information sets,12,588
+NT10K_ALL_FINAL_RESULTS.xlsx,Baseline selection,16,832
+NT10K_ALL_FINAL_RESULTS.xlsx,Average contribution,645,7740
+NT10K_ALL_FINAL_RESULTS.xlsx,Estimates,123,2583
+NT10K_ALL_FINAL_RESULTS.xlsx,Sensitivity,61,732
+NT10K_ALL_FINAL_RESULTS.xlsx,Pearson,12,156
+NT10K_ALL_FINAL_RESULTS.xlsx,Partial,7,56
+NT10K_ALL_FINAL_RESULTS.xlsx,Issue register,96,1152
+Old_vs_New_Timeliness.xlsx,Prior support,5,55
+Old_vs_New_Timeliness.xlsx,Distribution,108,2592
+Old_vs_New_Timeliness.xlsx,Matched versions,136,6664
+Old_vs_New_Timeliness.xlsx,Stability,800,20000
+Old_vs_New_Timeliness.xlsx,Alternative windows,9,441
+Old_vs_New_Trust_Score.xlsx,Matched versions,136,6664
+Old_vs_New_Trust_Score.xlsx,Distribution,108,2592
+Old_vs_New_Trust_Score.xlsx,Differences,360,6480
+All_Trust_Score_Alternatives.xlsx,Alternatives,13,637
+All_Trust_Score_Alternatives.xlsx,Against M1,65,1170
+All_Trust_Score_Alternatives.xlsx,Distribution,108,2592
+Trust_Score_Descriptive_Statistics.xlsx,Distribution,108,2592
+Trust_Score_Descriptive_Statistics.xlsx,Correlation,12,156
+Trust_Score_Descriptive_Statistics.xlsx,Rank correlation,12,156
+Trust_Score_Descriptive_Statistics.xlsx,Indicator dependence,34,1190
+Trust_Score_Descriptive_Statistics.xlsx,Variance inflation,7,21
+Trust_Score_Descriptive_Statistics.xlsx,Ownership,40,320
+Trust_Score_Descriptive_Statistics.xlsx,Credibility,6,138
+Trust_Score_Descriptive_Statistics.xlsx,Integrity,6,138
+M0_M7_Composite_Ablations.xlsx,Composite,228,11172
+M0_M7_Composite_Ablations.xlsx,Addition paths,1260,22680
+M0_M7_Separate_Feature_Ablations.xlsx,Separate_Feature,168,8232
+M0_M7_Separate_Feature_Ablations.xlsx,Addition paths,1320,23760
+With_Without_Timeliness.xlsx,Complete versus reduced,215,3870
+With_Without_Timeliness.xlsx,All paths,860,15480
+With_Without_Timeliness.xlsx,Average contribution,645,7740
+With_Without_Credibility.xlsx,Complete versus reduced,215,3870
+With_Without_Credibility.xlsx,All paths,860,15480
+With_Without_Credibility.xlsx,Average contribution,645,7740
+With_Without_Integrity.xlsx,Complete versus reduced,215,3870
+With_Without_Integrity.xlsx,All paths,860,15480
+With_Without_Integrity.xlsx,Average contribution,645,7740
+Individual_Component_Results.xlsx,Single components,182,8918
+Individual_Component_Results.xlsx,Average contribution,645,7740
+Incremental_Component_Comparisons.xlsx,Primary comparisons,50,900
+Incremental_Component_Comparisons.xlsx,Average contribution,645,7740
+Incremental_Component_Comparisons.xlsx,All edges,2580,46440
+ALL_ML_RESULTS.xlsx,All estimates,500,24500
+ALL_ML_RESULTS.xlsx,Decisions,1000,15000
+ALL_ML_RESULTS.xlsx,Legacy replay,505,10605
+ML_Model_Benchmark.xlsx,Baseline selection,16,832
+ML_Model_Benchmark.xlsx,Information sets,12,588
+ML_Model_Benchmark.xlsx,Ridge main,16,784
+ML_Model_Benchmark.xlsx,Model extensions,16,784
+Temporal_Validation_Results.xlsx,Rolling folds,4,44
+Temporal_Validation_Results.xlsx,Development,1460,52560
+Temporal_Validation_Results.xlsx,Tuning,93,558
+Temporal_Validation_Results.xlsx,Ranges,224,2016
+Cold_Start_Prediction.xlsx,Without history,4,196
+Cold_Start_Prediction.xlsx,Missing flags,8,392
+Cold_Start_Prediction.xlsx,Available cases,8,392
+Cold_Start_Prediction.xlsx,Attrition,89,1068
+Statistical_Comparison_Results.xlsx,Primary comparisons,50,900
+Statistical_Comparison_Results.xlsx,Issuer refits,3,18
+Statistical_Comparison_Results.xlsx,Paired differences,3620,65160
+Statistical_Comparison_Results.xlsx,Level intervals,2500,15000
+Statistical_Comparison_Results.xlsx,Year omission,50,450
+Calibration_Results.xlsx,Calibration,500,4000
+Calibration_Results.xlsx,Decisions,1000,15000
+Calibration_Results.xlsx,Reliability bins,2595,12975
+ALL_ECONOMETRIC_RESULTS.xlsx,Estimates,123,2583
+ALL_ECONOMETRIC_RESULTS.xlsx,Sensitivity,61,732
+ALL_ECONOMETRIC_RESULTS.xlsx,Market archive,8,144
+Robustness_Results.xlsx,Sensitivity,61,732
+Robustness_Results.xlsx,Influence,4,28
+Robustness_Results.xlsx,Feedback,2,8
+Robustness_Results.xlsx,History concentration,5,55
+Robustness_Results.xlsx,Matched strata,12,72
+Data_Quality_Audit.xlsx,Attrition,11,55
+Data_Quality_Audit.xlsx,Identity,20,40
+Data_Quality_Audit.xlsx,Labels,32,192
+Data_Quality_Audit.xlsx,Financial gates,42,756
+Data_Quality_Audit.xlsx,Vintages,16,112
+Data_Quality_Audit.xlsx,SEC files,8,40
+Data_Quality_Audit.xlsx,New headers,3,15
+Data_Quality_Audit.xlsx,Evidence links,7,49
+Data_Quality_Audit.xlsx,Eligibility,6,30
+Data_Quality_Audit.xlsx,Annotation,3,21
+Data_Quality_Audit.xlsx,Power,7,49
+Final_Research_Issue_Ledger.xlsx,Issue register,96,1152
+Final_Research_Issue_Ledger.xlsx,Prior archives,6,18
+Final_Research_Issue_Ledger.xlsx,Refits,300,2400

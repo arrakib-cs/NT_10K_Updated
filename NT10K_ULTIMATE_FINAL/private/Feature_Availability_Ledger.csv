@@ -1,0 +1,235 @@
+variable,definition,source,clock,missing,use,limitation
+source_record_id,Private unique supplied observation. Preserve repeated firms and periods,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+gvkey,Supplied issuer key retained as a string,Supplied fields or P1 label ledger,retrospective or unsupported date,0,grouping and linkage only,identity unresolved
+notice_date,Supplied NT 10-K date. Exact dissemination timestamp unavailable,Supplied fields or P1 label ledger,notice date assumed,0,controls or calendar,version unconfirmed
+report_period,Supplied fiscal end,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+provided_deadline,Supplied unadjusted due date,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+provided_actual_date,Supplied annual match. Annual form and sequence checked separately,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+AC_FORM_FKEY,Supplied matched form,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+DeadlineDays,Supplied ordinary calendar term,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+historical_status,Earlier archival retention classification,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+cik,Candidate SEC issuer code,Supplied fields or P1 label ledger,retrospective or unsupported date,2459,excluded,excluded from features
+accession,Candidate annual notice accession,Supplied fields or P1 label ledger,retrospective or unsupported date,2459,excluded,excluded from features
+original_filed,Candidate SEC annual date,Supplied fields or P1 label ledger,retrospective or unsupported date,2530,excluded,excluded from features
+candidate_actual,Mechanical document-pair filing date,Supplied fields or P1 label ledger,retrospective or unsupported date,7424,excluded,excluded from features
+status_candidate,Cover classification screen,Supplied fields or P1 label ledger,retrospective or unsupported date,7416,excluded,excluded from features
+regulatory_box,SEC document representation screen,Supplied fields or P1 label ledger,retrospective or unsupported date,7416,excluded,excluded from features
+nominal,Period plus supplied DeadlineDays in calendar days,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+ordinary,Nominal rolled to next open business day if closed,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+notice_limit,First open business day strictly after ordinary,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+conditional_end,Ordinary plus 15 calendar days rolled forward if closed,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+days_ordinary,Supplied match minus ordinary in calendar days,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+days_conditional,Supplied match minus conditional end in calendar days,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+duration,Supplied match minus notice in calendar days,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+late,Supplied match strictly after conditional end. Provisional target,Supplied fields or P1 label ledger,supplied annual filing date,0,outcome only,excluded from features
+old,Supplied match more than 15 days after nominal,Supplied fields or P1 label ledger,supplied annual filing date,0,outcome only,excluded from features
+notice_timely,Notice no later than next business day after ordinary date,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+notice_early,Notice precedes modeled ordinary date,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+assumed_B,Supplied Part II B indicator equals one,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+schedule_supported,Supplied term possible in period,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+inferred_days,Unique different historical term compatible with a notice on the due date or next business day,Supplied fields or P1 label ledger,retrospective or unsupported date,6566,excluded,excluded from features
+inferred_late,Alternative screen with inferred_days when present. No substitution in main,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+regime_sensitive,Candidate historical terms give different conditional labels,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+holiday_shift,Ordinary date rolled,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+extension_roll,Conditional end rolled,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+relief_window,Ordinary date in broad 2020 relief screen,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+original_supplied,"Permitted annual form family and ordered period, notice, supplied match and nonempty issuer",Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+SEC_lead,Candidate metadata pair,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+SEC_disagree,Candidate date conflicts with supplied original,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+sec_pair,SEC document pairing screen passed,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+screen,"Valid supplied sequence, possible term, nonnegative ordinary delay, no flagged relief or metadata date conflict",Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+main,Screen plus notice no later than limit and Part II B equals one,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+applicable_deadline,Reserved for reviewed applicable date. Missing throughout,Supplied fields or P1 label ledger,retrospective or unsupported date,7460,excluded,excluded from features
+days_applicable,Original date minus verified applicable deadline. Missing throughout,Supplied fields or P1 label ledger,retrospective or unsupported date,7460,excluded,excluded from features
+extension_miss,Reviewed eligible missed extension. Missing throughout,Supplied fields or P1 label ledger,retrospective or unsupported date,7460,excluded,excluded from features
+verified_actual,Signed original observation date. Missing throughout,Supplied fields or P1 label ledger,retrospective or unsupported date,7460,excluded,excluded from features
+unresolved,No independent legal resolution,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+confidence,"Mechanical document lead, metadata lead or supplied only",Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+eligibility,Legal status held for independent review,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+label_source,Local events plus calendar scenario,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+prior_count,Distinct prior annual NT periods visible before current date and earlier fiscal end,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+prior_known,Unique prior periods with unique matured supplied annual matches passing main,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+prior_open,Prior count less prior known. Includes exclusions and uncertain links,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+prior_last_date,P1 latest prior maturity date,Supplied fields or P1 label ledger,retrospective or unsupported date,3070,excluded,excluded from features
+prior_delay,Average prior qualifying ordinary delay in days,Supplied fields or P1 label ledger,retrospective or unsupported date,3070,excluded,excluded from features
+prior_last,Most recent qualifying proxy by notice chronology,Supplied fields or P1 label ledger,retrospective or unsupported date,3070,excluded,excluded from features
+T_P1,Prior release P1 provisional historical rate,Derived by professor.panel,retrospective or unsupported date,3070,excluded,excluded from features
+T_lag,Same calculation omitting last qualifying prior notice,Supplied fields or P1 label ledger,retrospective or unsupported date,4590,excluded,excluded from features
+ff12,Supplied industry group for descriptive models only,Supplied fields or P1 label ledger,retrospective or unsupported date,0,retrospective regressions only,excluded from features
+word_count,Supplied notice narrative tokens,Supplied fields or P1 label ledger,notice date assumed,24,controls or calendar,version unconfirmed
+PART2_A_CHECK,Supplied NT form response PART2_A,Supplied fields or P1 label ledger,notice date assumed,0,controls or calendar,version unconfirmed
+PART2_B_CHECK,Supplied NT form response PART2_B,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+PART2_C_CHECK,Supplied NT form response PART2_C,Supplied fields or P1 label ledger,notice date assumed,0,controls or calendar,version unconfirmed
+PART4_3_CHECK,Supplied NT form response PART4_3,Supplied fields or P1 label ledger,notice date assumed,0,controls or calendar,version unconfirmed
+nt_count,Stored historical count with unresolved chronology,Supplied fields or P1 label ledger,retrospective or unsupported date,0,excluded,excluded from features
+C,"Mean C1 through C5, strict missing rule",P1 language rules,at notice,2702,experimental raw component,unvalidated
+I,Mean I1 through I5,P1 language rules,at notice,24,experimental raw component,unvalidated
+severity,Any inherited severity dictionary match. Separate binary covariate,P1 language rules,notice date assumed,0,controls or calendar,version unconfirmed
+template,Inherited boilerplate dictionary match,P1 language rules,notice date assumed,0,controls or calendar,version unconfirmed
+state,P1 internal alignment evidence state,P1 language rules,retrospective or unsupported date,0,excluded,excluded from features
+text_sha,SHA-256 of input text,P1 language rules,retrospective or unsupported date,0,excluded,excluded from features
+aligned,Candidate SEC period and notice day agree,Candidate SEC metadata,retrospective or unsupported date,2459,excluded,excluded from features
+original_accession,Candidate annual accession,Candidate SEC metadata,retrospective or unsupported date,2530,excluded,excluded from features
+original_form,SEC annual candidate type,Candidate SEC metadata,retrospective or unsupported date,2530,excluded,excluded from features
+annual_amendments,Metadata annual amendment count,Candidate SEC metadata,retrospective or unsupported date,2459,excluded,excluded from features
+prior_periods,Distinct visible earlier NT annual periods,Derived by professor.panel,strictly prior,0,strong history input,provisional links
+prior_duplicate_periods,Visible earlier periods with multiple records,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_unique_observed,Date-mature unique annual matches before screens,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+ordinary_n,Supported prior originals before extension conditions,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+ordinary_success,Prior original on or before modeled ordinary date,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_n,Eligible unique earlier matured extension opportunities,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_success,Eligible prior originals by rolled conditional end,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_failure,Eligible prior originals after rolled conditional end,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_missing,Prior periods less eligible opportunities including exclusions,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_immature,"Earlier periods without a match date strictly before origin, may overlap exclusions",Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+prior_latest,Latest prior outcome date used in T,Derived by professor.panel,retrospective or unsupported date,3071,excluded,excluded from features
+prior_mean_days,Mean ordinary delay among prior opportunities,Derived by professor.panel,strictly prior,3071,strong history input,provisional links
+prior_last_fail,Proxy failure on latest eligible prior notice,Derived by professor.panel,strictly prior,3071,strong history input,provisional links
+TIMELINESS_OLD,1 minus capped visible prior periods divided by three. Legacy shape with as-of inputs,Derived by professor.panel,strictly prior,1,experimental raw component,unvalidated
+TIMELINESS_NEW,prior_success divided by prior_n if positive,Derived by professor.panel,strictly prior,3071,experimental raw component,unvalidated
+T_VERIFIED,Reviewed extension rate unavailable,Derived by professor.panel,retrospective or unsupported date,7460,excluded,excluded from features
+T_COMMITMENT,Independently reviewed voluntary promise rate unavailable,Derived by professor.panel,retrospective or unsupported date,7460,excluded,excluded from features
+verified_n,Signed historical extension opportunities,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+commitment_n,Signed promise opportunities,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+overlap_n,Eligible conditional periods also present on ordinary clock,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+history_state,As-of coverage category,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T_ORDINARY,ordinary_success divided by ordinary_n,Derived by professor.panel,retrospective or unsupported date,2686,excluded,excluded from features
+n_1,Eligible opportunities in trailing 1 calendar years by prior notice,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+wins_1,Successes in trailing 1 calendar years by prior notice,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T_1,Success rate in trailing 1 calendar years by prior notice,Derived by professor.panel,strictly prior,5586,experimental raw component,unvalidated
+n_3,Eligible opportunities in trailing 3 calendar years by prior notice,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+wins_3,Successes in trailing 3 calendar years by prior notice,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T_3,Success rate in trailing 3 calendar years by prior notice,Derived by professor.panel,strictly prior,3876,experimental raw component,unvalidated
+n_5,Eligible opportunities in trailing 5 calendar years by prior notice,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+wins_5,Successes in trailing 5 calendar years by prior notice,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T_5,Success rate in trailing 5 calendar years by prior notice,Derived by professor.panel,strictly prior,3510,experimental raw component,unvalidated
+decay_n_eff,Kish effective size from half-life weights,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T_decay,1095-day half-life weighted success by earlier notice age,Derived by professor.panel,strictly prior,3071,experimental raw component,unvalidated
+T_V2,Earlier V2 nominal 15-day historical rate,Derived by professor.panel,strictly prior,2591,experimental raw component,unvalidated
+TIMELINESS_ARCHIVE,1 minus clipped stored nt_count less one divided by three,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T,Alias of TIMELINESS_NEW,Supplied fields or P1 label ledger,strictly prior,3071,experimental raw component,unvalidated
+year,Calendar year of notice,Derived by professor.panel,notice date assumed,0,controls or calendar,version unconfirmed
+month,Calendar filing month,Derived by professor.panel,notice date assumed,0,controls or calendar,version unconfirmed
+words,Natural log of one plus supplied narrative word count,Derived by professor.panel,notice date assumed,24,controls or calendar,version unconfirmed
+complete,Passes main outcome screen and matched raw component requirements,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+has_history,At least one prior eligible opportunity,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+validated,Independently validated measurement flag,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+T_change,New minus as-of legacy T,Derived by professor.panel,retrospective or unsupported date,3071,excluded,excluded from features
+missing_C,C unavailable,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+missing_I,I unavailable,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+missing_T,T unavailable,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+score_source,Component provenance,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+M0,Baseline has no numeric score,Derived by professor.panel,retrospective or unsupported date,7460,excluded,excluded from features
+M1,Retrospective MinMax mean of normalized CTI,Derived by professor.panel,retrospective or unsupported date,4747,excluded,excluded from features
+C_norm,C normalized on complete retrospective reference,Derived by professor.panel,retrospective or unsupported date,2702,excluded,excluded from features
+T_norm,T normalized on complete retrospective reference,Derived by professor.panel,retrospective or unsupported date,3071,excluded,excluded from features
+I_norm,I normalized on complete retrospective reference,Derived by professor.panel,retrospective or unsupported date,24,excluded,excluded from features
+M2,Retrospective MinMax mean of normalized CI,Derived by professor.panel,retrospective or unsupported date,2702,excluded,excluded from features
+M3,Retrospective MinMax mean of normalized TI,Derived by professor.panel,retrospective or unsupported date,3088,excluded,excluded from features
+M4,Retrospective MinMax mean of normalized CT,Derived by professor.panel,retrospective or unsupported date,4747,excluded,excluded from features
+M5,Retrospective MinMax mean of normalized C,Derived by professor.panel,retrospective or unsupported date,2702,excluded,excluded from features
+M6,Retrospective MinMax mean of normalized T,Derived by professor.panel,retrospective or unsupported date,3071,excluded,excluded from features
+M7,Retrospective MinMax mean of normalized I,Derived by professor.panel,retrospective or unsupported date,24,excluded,excluded from features
+TRUST_SCORE_OLD,As-of count penalty in an equal-weight P1 composite,Derived by professor.panel,retrospective or unsupported date,2702,excluded,excluded from features
+T_old_norm,Legacy as-of T scaled to matched retrospective bounds,Derived by professor.panel,retrospective or unsupported date,1,excluded,excluded from features
+TRUST_ARCHIVE_CONTROL,"Stored count in equal-weight P1 composite, retrospective only",Derived by professor.panel,retrospective or unsupported date,2702,excluded,excluded from features
+TRUST_V2_CONTROL,Earlier nominal reliability with fixed P1 language,Derived by professor.panel,retrospective or unsupported date,4408,excluded,excluded from features
+TRUST_SCORE_NEW,Reconstructed equal-weight M1,Derived by professor.panel,retrospective or unsupported date,4747,excluded,excluded from features
+score_change,Reconstructed minus as-of legacy score,Derived by professor.panel,retrospective or unsupported date,4747,excluded,excluded from features
+matched_split,Final chronological matched assignment,Derived by professor.panel,retrospective or unsupported date,0,excluded,excluded from features
+at,assets,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+sale,sales,Vendor-linked panel,publication unresolved,1282,excluded,"vintage, identity, unit or denominator"
+firm_age,firm age,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+sprate,credit rating field,Vendor-linked panel,publication unresolved,2697,excluded,"vintage, identity, unit or denominator"
+rd2at,R&D over assets,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+ebitdp2at,earnings before interest taxes depreciation over assets,Vendor-linked panel,publication unresolved,38,excluded,"vintage, identity, unit or denominator"
+tobQ,Tobin Q proxy,Vendor-linked panel,publication unresolved,144,excluded,"vintage, identity, unit or denominator"
+leverage2at,leverage over assets,Vendor-linked panel,publication unresolved,4,excluded,"vintage, identity, unit or denominator"
+leverage2at2,second leverage measure,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+Cash2at,cash over assets,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+MKCAP,market capitalization,Vendor-linked panel,publication unresolved,143,excluded,"vintage, identity, unit or denominator"
+M2B,market to book,Vendor-linked panel,publication unresolved,218,excluded,"vintage, identity, unit or denominator"
+capx2at,capital expenditure over assets,Vendor-linked panel,publication unresolved,54,excluded,"vintage, identity, unit or denominator"
+altz,Altman Z proxy,Vendor-linked panel,publication unresolved,1501,excluded,"vintage, identity, unit or denominator"
+ROA1,asset return variant 1,Vendor-linked panel,publication unresolved,17,excluded,"vintage, identity, unit or denominator"
+ROA2,asset return variant 2,Vendor-linked panel,publication unresolved,17,excluded,"vintage, identity, unit or denominator"
+ROE,equity return,Vendor-linked panel,publication unresolved,2945,excluded,"vintage, identity, unit or denominator"
+LntobQ,log Q,Vendor-linked panel,publication unresolved,144,excluded,"vintage, identity, unit or denominator"
+LNMKCAP,log capitalization,Vendor-linked panel,publication unresolved,143,excluded,"vintage, identity, unit or denominator"
+LNTA,log assets,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+LNSALES,log sales,Vendor-linked panel,publication unresolved,1282,excluded,"vintage, identity, unit or denominator"
+lag_firm_age,lagged firm age,Vendor-linked panel,publication unresolved,195,excluded,"vintage, identity, unit or denominator"
+lag_sprate,lagged credit rating field,Vendor-linked panel,publication unresolved,2779,excluded,"vintage, identity, unit or denominator"
+lag_at,lagged assets,Vendor-linked panel,publication unresolved,366,excluded,"vintage, identity, unit or denominator"
+lag_lnta,lagged log assets,Vendor-linked panel,publication unresolved,366,excluded,"vintage, identity, unit or denominator"
+lag_ebitdp2at,lagged earnings before interest taxes depreciation over assets,Vendor-linked panel,publication unresolved,412,excluded,"vintage, identity, unit or denominator"
+lag_tobq,lagged Tobin Q proxy,Vendor-linked panel,publication unresolved,524,excluded,"vintage, identity, unit or denominator"
+lag_ROA1,lagged asset return variant 1,Vendor-linked panel,publication unresolved,376,excluded,"vintage, identity, unit or denominator"
+lag_ROA2,lagged asset return variant 2,Vendor-linked panel,publication unresolved,376,excluded,"vintage, identity, unit or denominator"
+lag_ROE,lagged equity return,Vendor-linked panel,publication unresolved,2798,excluded,"vintage, identity, unit or denominator"
+lag_leverage2at,lagged leverage over assets,Vendor-linked panel,publication unresolved,370,excluded,"vintage, identity, unit or denominator"
+lag_leverage2at2,lagged second leverage measure,Vendor-linked panel,publication unresolved,366,excluded,"vintage, identity, unit or denominator"
+lag_Cash2at,lagged cash over assets,Vendor-linked panel,publication unresolved,366,excluded,"vintage, identity, unit or denominator"
+lag_capx2at,lagged capital expenditure over assets,Vendor-linked panel,publication unresolved,419,excluded,"vintage, identity, unit or denominator"
+lag_altz,lagged Altman Z proxy,Vendor-linked panel,publication unresolved,1747,excluded,"vintage, identity, unit or denominator"
+CURR_PRICE_CLOSE,current close,Vendor-linked panel,publication unresolved,4649,excluded,"vintage, identity, unit or denominator"
+CURR_TSO,current share count,Vendor-linked panel,publication unresolved,4843,excluded,"vintage, identity, unit or denominator"
+CURR_TSO_MC,current capitalization field,Vendor-linked panel,publication unresolved,4578,excluded,"vintage, identity, unit or denominator"
+PRIORQU_TSO_MARKCAP,prior quarter market capitalization,Vendor-linked panel,publication unresolved,1785,excluded,"vintage, identity, unit or denominator"
+exchg,exchange,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+big4,auditor group,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+IS_ACCEL_FILER,accelerated snapshot,Vendor-linked panel,publication unresolved,0,excluded,"vintage, identity, unit or denominator"
+CURR_AUD_FKEY,Supplied curr aud fkey,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+PREV_AUD_FKEY,Supplied prev aud fkey,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+AUD_AT_FILE_DATE,Supplied aud at file date,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+SIC_CODE_FKEY,Supplied sic code fkey,Vendor events,as-of unresolved,34,excluded,unverified vintage or scope
+latest_notice,Supplied latest notice,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+latest_filing,Supplied latest filing,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+accel_period,Supplied accel period,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+financial_period,Supplied financial period,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+nt_10q,Supplied nt 10q,Vendor events,as-of unresolved,0,excluded,unverified vintage or scope
+narrative_clean,"Annual narrative, training TF-IDF vocabulary only",Vendor events,notice assumed,24,text comparisons,unverified vintage or scope
+dup_period,dup period,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+dup_actual,dup actual,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+dup_notice,dup notice,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+dup_acc,dup acc,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+multi_cik,multi cik,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+multi_firm,multi firm,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+class_6,A/B signed C/D provisional success/failure E insufficient F unresolved follow-up,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+rule_id,rule id,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+strict_screen,Aligned unique identity and date sensitivity,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+schedule_basis,schedule basis,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+end_of_followup,No verified observation cutoff,build.py and P1,"descriptive only, reconstruct before use",7460,see fold design,unsigned
+annual_class,annual class,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+source_financial_period,Supplied linked date only,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+safe_prior,Historical screening before SEC disagreement filter,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+T0,"Stored count proxy, quarantined",build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
+T1,Prior distinct NT count penalty,build.py and P1,"descriptive only, reconstruct before use",1,see fold design,unsigned
+T2,Proportion of usable prior periods meeting provisional end,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+T4,Success weighted by notice age,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+C_PRIMARY,C PRIMARY,build.py and P1,"descriptive only, reconstruct before use",2702,see fold design,unsigned
+I_PRIMARY,I PRIMARY,build.py and P1,"descriptive only, reconstruct before use",24,see fold design,unsigned
+T6,Signed ordinary compliance,build.py and P1,"descriptive only, reconstruct before use",7460,see fold design,unsigned
+T7,Signed extension compliance,build.py and P1,"descriptive only, reconstruct before use",7460,see fold design,unsigned
+T8,Signed fulfillment,build.py and P1,"descriptive only, reconstruct before use",7460,see fold design,unsigned
+T5,Mean exponential excess-day discount,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+T_asof,No retrospective SEC disagreement filter,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+C_context,Six factual context flags,build.py and P1,"descriptive only, reconstruct before use",2702,see fold design,unsigned
+I_context,Six acknowledgment and response flags,build.py and P1,"descriptive only, reconstruct before use",24,see fold design,unsigned
+I_four,I without I5,build.py and P1,"descriptive only, reconstruct before use",24,see fold design,unsigned
+C_app,P1 applicability sensitivity,build.py and P1,"descriptive only, reconstruct before use",2701,see fold design,unsigned
+complexity,Comma semicolon and colon count per 100 words,build.py and P1,"descriptive only, reconstruct before use",24,see fold design,unsigned
+T3,Beta posterior mean,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+weak,Half prior concentration,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+strong,Twice prior concentration,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+lower,Conditional posterior 2.5% endpoint,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+upper,Conditional posterior 97.5% endpoint,build.py and P1,"descriptive only, reconstruct before use",3071,see fold design,unsigned
+TS_A,Arithmetic,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_B,Smoothed T,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_C,Geometric,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_D,Harmonic,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_E,Midrank,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_F,Lower endpoint T,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_G,Minimum,build.py and P1,"descriptive only, reconstruct before use",5177,see fold design,unsigned
+TS_PRIMARY,TS PRIMARY,build.py and P1,"descriptive only, reconstruct before use",4747,see fold design,unsigned
+support,N band,build.py and P1,"descriptive only, reconstruct before use",0,see fold design,unsigned
